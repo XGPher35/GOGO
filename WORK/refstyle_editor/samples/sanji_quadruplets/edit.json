@@ -1,0 +1,1235 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 21.9,
+ "font": "fonts/LuckiestGuy-Regular.ttf",
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.23,
+   "media": {
+    "src": "media/v0.mp4",
+    "kind": "video",
+    "clipIn": 0.0,
+    "rate": 1.0
+   },
+   "anchor": [
+    0.5,
+    0.32
+   ],
+   "zoom": [
+    1.08,
+    1.22
+   ]
+  },
+  {
+   "start": 1.23,
+   "end": 2.625,
+   "media": {
+    "src": "media/v18.mp4",
+    "kind": "video",
+    "clipIn": 0.1,
+    "rate": 1.0
+   },
+   "layout": "band",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "start": 2.625,
+   "end": 4.4,
+   "media": {
+    "src": "media/f13.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "grades": [
+    {
+     "type": "gray",
+     "from": 4.125
+    }
+   ],
+   "punches": [
+    4.125
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 5.405,
+   "media": {
+    "src": "media/v6.mp4",
+    "kind": "video",
+    "clipIn": 0.2,
+    "rate": 1.0
+   },
+   "layout": "band",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "glitch": [
+    4.4
+   ]
+  },
+  {
+   "start": 5.405,
+   "end": 7.835,
+   "media": {
+    "src": "media/v48.mp4",
+    "kind": "video",
+    "clipIn": 0.0,
+    "rate": 0.7
+   },
+   "layout": "band",
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "start": 7.835,
+   "end": 8.575,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "start": 8.575,
+   "end": 8.92,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.06,
+    0.62
+   ],
+   "zoom": [
+    1.45,
+    1.55
+   ],
+   "punches": [
+    8.575
+   ]
+  },
+  {
+   "start": 8.92,
+   "end": 9.225,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.9,
+    0.62
+   ],
+   "zoom": [
+    1.45,
+    1.55
+   ],
+   "punches": [
+    8.92
+   ]
+  },
+  {
+   "start": 9.225,
+   "end": 9.48,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.55,
+    0.66
+   ],
+   "zoom": [
+    1.45,
+    1.55
+   ],
+   "punches": [
+    9.225
+   ]
+  },
+  {
+   "start": 9.48,
+   "end": 9.82,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.33,
+    0.62
+   ],
+   "zoom": [
+    1.45,
+    1.55
+   ],
+   "punches": [
+    9.48
+   ]
+  },
+  {
+   "start": 9.82,
+   "end": 10.515,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "punches": [
+    9.95
+   ],
+   "shake": [
+    9.95
+   ]
+  },
+  {
+   "start": 10.515,
+   "end": 10.94,
+   "media": {
+    "src": "media/f37.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.74,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "start": 10.94,
+   "end": 11.42,
+   "media": {
+    "src": "media/f37.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.16,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "start": 11.42,
+   "end": 12.37,
+   "media": {
+    "src": "media/f40.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "start": 12.37,
+   "end": 13.2,
+   "media": {
+    "src": "media/f43.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.92,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "grades": [
+    {
+     "type": "gray",
+     "to": 12.76
+    }
+   ],
+   "punches": [
+    12.76
+   ]
+  },
+  {
+   "start": 13.2,
+   "end": 14.105,
+   "media": {
+    "src": "media/f46.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ]
+  },
+  {
+   "start": 14.105,
+   "end": 14.53,
+   "media": {
+    "src": "media/f33.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "start": 14.53,
+   "end": 14.79,
+   "media": {
+    "src": "media/f37.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.8,
+    0.35
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "grades": [
+    {
+     "type": "tint",
+     "color": "#ff2b2b"
+    }
+   ],
+   "glitch": [
+    14.53
+   ]
+  },
+  {
+   "start": 14.79,
+   "end": 15.16,
+   "media": {
+    "src": "media/v68.mp4",
+    "kind": "video",
+    "clipIn": 0.3,
+    "rate": 1.0
+   },
+   "anchor": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "grades": [
+    {
+     "type": "tint",
+     "color": "#2f7dff"
+    }
+   ],
+   "glitch": [
+    14.79
+   ]
+  },
+  {
+   "start": 15.16,
+   "end": 15.625,
+   "media": {
+    "src": "media/f40.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "grades": [
+    {
+     "type": "tint",
+     "color": "#36e04a"
+    }
+   ],
+   "glitch": [
+    15.16
+   ]
+  },
+  {
+   "start": 15.625,
+   "end": 21.07,
+   "media": {
+    "src": "media/f29.png",
+    "kind": "image"
+   },
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "blur": 10,
+   "grades": [
+    {
+     "type": "dim",
+     "amount": 0.3
+    }
+   ]
+  },
+  {
+   "start": 21.07,
+   "end": 21.9,
+   "media": {
+    "src": "media/v18.mp4",
+    "kind": "video",
+    "clipIn": 0.0,
+    "rate": 1.0
+   },
+   "anchor": [
+    0.5,
+    0.75
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "punches": [
+    21.07
+   ],
+   "glitch": [
+    21.07
+   ],
+   "shake": [
+    21.07
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "spotlight",
+   "start": 0.0,
+   "end": 1.23,
+   "cx": 0.5,
+   "cy": 0.4,
+   "rx": 0.46,
+   "ry": 0.5,
+   "darkness": 0.78
+  },
+  {
+   "type": "arrow",
+   "start": 0.42,
+   "end": 1.23,
+   "tx": 0.74,
+   "ty": 0.3,
+   "angle": -35,
+   "length": 280
+  },
+  {
+   "type": "spotlight",
+   "start": 13.2,
+   "end": 14.105,
+   "cx": 0.5,
+   "cy": 0.16,
+   "rx": 0.42,
+   "ry": 0.3,
+   "darkness": 0.7
+  },
+  {
+   "type": "arrow",
+   "start": 13.2,
+   "end": 14.105,
+   "tx": 0.62,
+   "ty": 0.27,
+   "angle": 50,
+   "length": 300,
+   "curl": -0.5
+  },
+  {
+   "type": "card",
+   "start": 1.23,
+   "end": 2.625,
+   "media": {
+    "src": "media/f29.png",
+    "kind": "image"
+   },
+   "enter": "pop",
+   "width": [
+    0.74,
+    0.86
+   ],
+   "y": 0.47,
+   "dimBehind": 0.62,
+   "border": 6
+  },
+  {
+   "type": "card",
+   "start": 2.885,
+   "end": 4.125,
+   "media": {
+    "src": "media/oda.png",
+    "kind": "image"
+   },
+   "enter": "rise",
+   "width": [
+    0.46,
+    0.6
+   ],
+   "y": 0.45,
+   "dimBehind": 0.5
+  },
+  {
+   "type": "tilt",
+   "start": 5.805,
+   "end": 7.835,
+   "media": {
+    "src": "media/f24.png",
+    "kind": "image"
+   },
+   "x": 0.29,
+   "y": 0.29,
+   "width": 0.5,
+   "angle": -8,
+   "aspect": 1.0,
+   "anchor": [
+    0.5,
+    0.45
+   ],
+   "border": 8
+  },
+  {
+   "type": "tilt",
+   "start": 6.315,
+   "end": 7.835,
+   "media": {
+    "src": "media/f25.png",
+    "kind": "image"
+   },
+   "x": 0.71,
+   "y": 0.31,
+   "width": 0.5,
+   "angle": 7,
+   "aspect": 1.0,
+   "anchor": [
+    0.5,
+    0.45
+   ],
+   "border": 8
+  },
+  {
+   "type": "tilt",
+   "start": 6.765,
+   "end": 7.835,
+   "media": {
+    "src": "media/f26.png",
+    "kind": "image"
+   },
+   "x": 0.29,
+   "y": 0.7,
+   "width": 0.5,
+   "angle": 6,
+   "aspect": 1.0,
+   "anchor": [
+    0.56,
+    0.5
+   ],
+   "border": 8
+  },
+  {
+   "type": "tilt",
+   "start": 7.36,
+   "end": 7.835,
+   "media": {
+    "src": "media/f28.png",
+    "kind": "image"
+   },
+   "x": 0.71,
+   "y": 0.71,
+   "width": 0.5,
+   "angle": -7,
+   "aspect": 1.0,
+   "anchor": [
+    0.45,
+    0.4
+   ],
+   "border": 8
+  },
+  {
+   "type": "tilt",
+   "start": 15.625,
+   "end": 19.475,
+   "media": {
+    "src": "media/oda.png",
+    "kind": "image"
+   },
+   "x": 0.33,
+   "y": 0.45,
+   "width": 0.5,
+   "angle": -6,
+   "border": 8
+  },
+  {
+   "type": "tilt",
+   "start": 17.63,
+   "end": 19.475,
+   "media": {
+    "src": "media/aoyama.jpg",
+    "kind": "image"
+   },
+   "x": 0.66,
+   "y": 0.62,
+   "width": 0.52,
+   "angle": 6,
+   "border": 8
+  },
+  {
+   "type": "card",
+   "start": 19.475,
+   "end": 21.07,
+   "media": {
+    "src": "media/aoyama.jpg",
+    "kind": "image"
+   },
+   "enter": "pop",
+   "width": [
+    0.62,
+    0.72
+   ],
+   "y": 0.54,
+   "dimBehind": 0.4
+  },
+  {
+   "type": "sticker",
+   "start": 20.21,
+   "end": 21.07,
+   "glyph": "?",
+   "items": [
+    {
+     "x": 0.27,
+     "y": 0.262,
+     "rot": -14
+    },
+    {
+     "x": 0.5,
+     "y": 0.25,
+     "rot": 3
+    },
+    {
+     "x": 0.73,
+     "y": 0.262,
+     "rot": 14
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "start": 16.57,
+   "end": 21.07,
+   "text": "Aoyama: There was a pretty funny one. Sanji, Niji, Ichiji. \u201cFor real?\u201d",
+   "highlight": "Sanji, Niji, Ichiji. \u201cFor real?\u201d",
+   "highlightAt": 19.95,
+   "label": "Oda \u00d7 Aoyama, OVER 100 Miracle Talk (2022) \u00b7 fan translation",
+   "y": 0.045
+  },
+  {
+   "type": "flash",
+   "at": 9.95,
+   "frames": 3
+  },
+  {
+   "type": "flash",
+   "at": 21.07,
+   "frames": 4
+  }
+ ],
+ "captions": {
+  "words": [
+   {
+    "text": "Why",
+    "start": 0.05,
+    "end": 0.22
+   },
+   {
+    "text": "did",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "text": "Sanji",
+    "start": 0.42,
+    "end": 0.8
+   },
+   {
+    "text": "end",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "text": "up",
+    "start": 0.96,
+    "end": 1.06
+   },
+   {
+    "text": "with",
+    "start": 1.06,
+    "end": 1.23
+   },
+   {
+    "text": "three",
+    "start": 1.23,
+    "end": 1.56,
+    "emph": true
+   },
+   {
+    "text": "identical",
+    "start": 1.56,
+    "end": 2.02,
+    "emph": true
+   },
+   {
+    "text": "brothers,",
+    "start": 2.02,
+    "end": 2.625
+   },
+   {
+    "text": "when",
+    "start": 2.625,
+    "end": 2.885
+   },
+   {
+    "text": "Oda",
+    "start": 2.885,
+    "end": 3.17
+   },
+   {
+    "text": "only",
+    "start": 3.17,
+    "end": 3.38
+   },
+   {
+    "text": "ever",
+    "start": 3.38,
+    "end": 3.56
+   },
+   {
+    "text": "planned",
+    "start": 3.56,
+    "end": 3.78
+   },
+   {
+    "text": "to",
+    "start": 3.78,
+    "end": 3.85
+   },
+   {
+    "text": "give",
+    "start": 3.85,
+    "end": 3.97
+   },
+   {
+    "text": "him",
+    "start": 3.97,
+    "end": 4.125
+   },
+   {
+    "text": "one?",
+    "start": 4.125,
+    "end": 4.4,
+    "emph": true
+   },
+   {
+    "text": "Their",
+    "start": 4.4,
+    "end": 4.62
+   },
+   {
+    "text": "names",
+    "start": 4.62,
+    "end": 4.85,
+    "emph": true
+   },
+   {
+    "text": "give",
+    "start": 4.85,
+    "end": 5.0
+   },
+   {
+    "text": "it",
+    "start": 5.0,
+    "end": 5.07
+   },
+   {
+    "text": "away,",
+    "start": 5.07,
+    "end": 5.405
+   },
+   {
+    "text": "because",
+    "start": 5.405,
+    "end": 5.805
+   },
+   {
+    "text": "Ichiji,",
+    "start": 5.805,
+    "end": 6.315
+   },
+   {
+    "text": "Niji,",
+    "start": 6.315,
+    "end": 6.765
+   },
+   {
+    "text": "Sanji",
+    "start": 6.765,
+    "end": 7.21
+   },
+   {
+    "text": "and",
+    "start": 7.21,
+    "end": 7.36
+   },
+   {
+    "text": "Yonji",
+    "start": 7.36,
+    "end": 7.835
+   },
+   {
+    "text": "literally",
+    "start": 7.835,
+    "end": 8.31,
+    "emph": true
+   },
+   {
+    "text": "count",
+    "start": 8.31,
+    "end": 8.575
+   },
+   {
+    "text": "one,",
+    "start": 8.575,
+    "end": 8.92
+   },
+   {
+    "text": "two,",
+    "start": 8.92,
+    "end": 9.225
+   },
+   {
+    "text": "three,",
+    "start": 9.225,
+    "end": 9.48
+   },
+   {
+    "text": "four",
+    "start": 9.48,
+    "end": 9.82
+   },
+   {
+    "text": "in",
+    "start": 9.82,
+    "end": 9.95
+   },
+   {
+    "text": "Japanese.",
+    "start": 9.95,
+    "end": 10.515,
+    "emph": true
+   },
+   {
+    "text": "Ichiji,",
+    "start": 10.515,
+    "end": 10.94
+   },
+   {
+    "text": "Niji",
+    "start": 10.94,
+    "end": 11.28
+   },
+   {
+    "text": "and",
+    "start": 11.28,
+    "end": 11.42
+   },
+   {
+    "text": "Yonji",
+    "start": 11.42,
+    "end": 11.875
+   },
+   {
+    "text": "even",
+    "start": 11.875,
+    "end": 12.13
+   },
+   {
+    "text": "share",
+    "start": 12.13,
+    "end": 12.37
+   },
+   {
+    "text": "Sanji's",
+    "start": 12.37,
+    "end": 12.76
+   },
+   {
+    "text": "face",
+    "start": 12.76,
+    "end": 13.08,
+    "emph": true
+   },
+   {
+    "text": "and",
+    "start": 13.08,
+    "end": 13.2
+   },
+   {
+    "text": "curly",
+    "start": 13.2,
+    "end": 13.53,
+    "emph": true
+   },
+   {
+    "text": "eyebrows,",
+    "start": 13.53,
+    "end": 14.105
+   },
+   {
+    "text": "just",
+    "start": 14.105,
+    "end": 14.34
+   },
+   {
+    "text": "with",
+    "start": 14.34,
+    "end": 14.53
+   },
+   {
+    "text": "red,",
+    "start": 14.53,
+    "end": 14.79,
+    "emph": true
+   },
+   {
+    "text": "blue",
+    "start": 14.79,
+    "end": 15.05,
+    "emph": true
+   },
+   {
+    "text": "and",
+    "start": 15.05,
+    "end": 15.16
+   },
+   {
+    "text": "green",
+    "start": 15.16,
+    "end": 15.38,
+    "emph": true
+   },
+   {
+    "text": "hair.",
+    "start": 15.38,
+    "end": 15.625
+   },
+   {
+    "text": "Oda",
+    "start": 15.625,
+    "end": 15.91
+   },
+   {
+    "text": "explained",
+    "start": 15.91,
+    "end": 16.3
+   },
+   {
+    "text": "it",
+    "start": 16.3,
+    "end": 16.39
+   },
+   {
+    "text": "in",
+    "start": 16.39,
+    "end": 16.49
+   },
+   {
+    "text": "a",
+    "start": 16.49,
+    "end": 16.57
+   },
+   {
+    "text": "2022",
+    "start": 16.57,
+    "end": 17.2,
+    "emph": true
+   },
+   {
+    "text": "talk",
+    "start": 17.2,
+    "end": 17.47
+   },
+   {
+    "text": "with",
+    "start": 17.47,
+    "end": 17.63
+   },
+   {
+    "text": "Detective",
+    "start": 17.63,
+    "end": 17.99
+   },
+   {
+    "text": "Conan",
+    "start": 17.99,
+    "end": 18.27
+   },
+   {
+    "text": "creator",
+    "start": 18.27,
+    "end": 18.61
+   },
+   {
+    "text": "Gosho",
+    "start": 18.61,
+    "end": 18.98
+   },
+   {
+    "text": "Aoyama,",
+    "start": 18.98,
+    "end": 19.475
+   },
+   {
+    "text": "who",
+    "start": 19.475,
+    "end": 19.72
+   },
+   {
+    "text": "could",
+    "start": 19.72,
+    "end": 19.95
+   },
+   {
+    "text": "not",
+    "start": 19.95,
+    "end": 20.21
+   },
+   {
+    "text": "believe",
+    "start": 20.21,
+    "end": 20.54
+   },
+   {
+    "text": "those",
+    "start": 20.54,
+    "end": 20.72
+   },
+   {
+    "text": "names",
+    "start": 20.72,
+    "end": 20.91,
+    "emph": true
+   },
+   {
+    "text": "were",
+    "start": 20.91,
+    "end": 21.07
+   },
+   {
+    "text": "real.",
+    "start": 21.07,
+    "end": 21.355,
+    "emph": true
+   }
+  ]
+ },
+ "audio": {
+  "voice": {
+   "src": "audio/voice.wav",
+   "gain": 1.0
+  },
+  "music": {
+   "src": "audio/music.wav",
+   "gain": 0.1,
+   "offset": 0.0,
+   "fadeOut": 0.5
+  },
+  "sfx": [
+   {
+    "src": "audio/sfx/deep-bass-thump-630030.wav",
+    "at": -0.027,
+    "gain": 0.6
+   },
+   {
+    "src": "audio/sfx/pop-up-notification-242502.wav",
+    "at": 0.218,
+    "gain": 0.45
+   },
+   {
+    "src": "audio/sfx/cork-pop-202230.wav",
+    "at": 1.287,
+    "gain": 0.7
+   },
+   {
+    "src": "audio/sfx/quick-air-whoosh-743010.wav",
+    "at": 2.945,
+    "gain": 0.7
+   },
+   {
+    "src": "audio/sfx/soft-impact-841274.wav",
+    "at": 4.06,
+    "gain": 0.5
+   },
+   {
+    "src": "audio/sfx/short-digital-glitch-458065.wav",
+    "at": 4.189,
+    "gain": 0.45
+   },
+   {
+    "src": "audio/sfx/swipe-whoosh-60007.wav",
+    "at": 5.847,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/short-swoosh-585257.wav",
+    "at": 6.381,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/swipe-whoosh-60007.wav",
+    "at": 6.807,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/short-swoosh-585257.wav",
+    "at": 7.426,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/soft-impact-841274.wav",
+    "at": 8.51,
+    "gain": 0.5
+   },
+   {
+    "src": "audio/sfx/soft-impact-841274.wav",
+    "at": 8.855,
+    "gain": 0.5
+   },
+   {
+    "src": "audio/sfx/soft-impact-841274.wav",
+    "at": 9.16,
+    "gain": 0.5
+   },
+   {
+    "src": "audio/sfx/soft-impact-841274.wav",
+    "at": 9.415,
+    "gain": 0.5
+   },
+   {
+    "src": "audio/sfx/hard-impact-hit-482267.wav",
+    "at": 9.927,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/soft-impact-841274.wav",
+    "at": 12.695,
+    "gain": 0.5
+   },
+   {
+    "src": "audio/sfx/pop-up-notification-242502.wav",
+    "at": 12.998,
+    "gain": 0.45
+   },
+   {
+    "src": "audio/sfx/short-digital-glitch-458065.wav",
+    "at": 14.319,
+    "gain": 0.45
+   },
+   {
+    "src": "audio/sfx/short-digital-glitch-458065.wav",
+    "at": 14.579,
+    "gain": 0.45
+   },
+   {
+    "src": "audio/sfx/short-digital-glitch-458065.wav",
+    "at": 14.949,
+    "gain": 0.45
+   },
+   {
+    "src": "audio/sfx/swipe-whoosh-60007.wav",
+    "at": 15.667,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/paper-slide-560352.wav",
+    "at": 15.778,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/short-swoosh-585257.wav",
+    "at": 17.696,
+    "gain": 0.55
+   },
+   {
+    "src": "audio/sfx/cork-pop-202230.wav",
+    "at": 19.532,
+    "gain": 0.7
+   },
+   {
+    "src": "audio/sfx/idea-ding-407258.wav",
+    "at": 19.946,
+    "gain": 0.3
+   },
+   {
+    "src": "audio/sfx/cartoon-spring-boing-731262.wav",
+    "at": 20.053,
+    "gain": 0.4
+   },
+   {
+    "src": "audio/sfx/drama-boom-802074.wav",
+    "at": 21.001,
+    "gain": 0.75
+   },
+   {
+    "src": "audio/sfx/short-digital-glitch-458065.wav",
+    "at": 20.859,
+    "gain": 0.45
+   }
+  ]
+ }
+}
