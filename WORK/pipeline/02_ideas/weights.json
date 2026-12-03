@@ -1,0 +1,107 @@
+{
+  "_note": "Tune here, rerun score_ideas.py. total = 100 * weighted mean of the five components (mode 'sum') or weighted geometric mean (mode 'product': any near-zero component sinks the idea).",
+  "mode": "sum",
+  "weights": {
+    "supply": 0.3,
+    "demand": 0.25,
+    "footage": 0.2,
+    "novelty": 0.15,
+    "source_strength": 0.1
+  },
+  "supply_floor": -1.0,
+  "supply_cap": 10.0,
+  "merge_bonus_per_extra_quote": 0.4,
+  "no_stakes_min_score": 5.0,
+  "min_words": 12,
+  "max_idea_words": 150,
+  "merge_gap": 1,
+  "max_merge": 3,
+  "demand_floor_topic": "Araki / author",
+  "demand_floor_factor": 0.6,
+  "ignore_demand_topics": [
+    "Stand (general)"
+  ],
+  "exclude_channels": [
+    "DFDaily"
+  ],
+  "footage_shot_cap": 1000,
+  "footage_asset_cap": 150,
+  "footage_shot_share": 0.7,
+  "novelty_keywords": 8,
+  "brief_max_words": 400,
+  "translation_strength": {
+    "Official": 1.0,
+    "Fan": 0.7,
+    "Not established": 0.5,
+    "Original": 0.0
+  },
+  "speaker_strength": {
+    "labelled": 1.0,
+    "quoted": 0.8,
+    "dash": 0.8,
+    "essay": 0.6
+  },
+  "merge_min_idf": 4.3,
+  "novelty_penalty": {
+    "below": 0.5,
+    "multiplier": 0.5
+  },
+  "max_per_source": 2,
+  "max_per_part": 4,
+  "merge_common_frac": 0.2,
+  "embed": {
+    "enabled": true,
+    "model": "BAAI/bge-small-en-v1.5",
+    "combine": "min",
+    "floor": 0.74,
+    "ceil": 0.9,
+    "quote_words": 80,
+    "chunk_words": 90,
+    "_note": "Semantic novelty = 1 - clip((max cosine - floor)/(ceil - floor)); bge-small cosines are compressed (median idea ~0.76, p90 ~0.82) so floor/ceil are calibrated to that. combine: min(keyword novelty, semantic novelty) or max_sim. Cache: cache/emb_cache.npz."
+  },
+  "topic_lift": {
+    "_note": "Multiplies total by views_lift ** strength for the idea's topic type (rubric: WORK/pipeline/07_analytics/topic_types.md; lifts learned by WORK/pipeline/07_analytics/learn_weights.py from own uploads). strength 0.5 = half-strength because groups are 3-6 videos; clamp bounds the multiplier; types with n < min_n get 1.0. Set enabled false to turn off. Topic ordeal needs a first-person ordeal cue (cues.ordeal); the quote lexicon's 'ordeal' stakes alone is too broad (story deaths).",
+    "enabled": true,
+    "strength": 0.5,
+    "clamp": [
+      0.75,
+      1.35
+    ],
+    "min_n": 3,
+    "cues": {
+      "ordeal": "\\b(I|me|my|we)\\b[^.?!]{0,60}\\b(almost died|nearly died|could have died|thought I (was going to|would) die|hospitali[sz]ed|in (the )?hospital|surgery|fever|fainted|collaps\\w*|heat ?stroke|got (sick|lost|hurt|injured)|was (sick|ill|exhausted|terrified|scared|robbed|attacked)|couldn'?t (breathe|sleep|move|stand)|hated (it|that|the|egypt|\\w+ so much)|so scared|terrified|panick\\w*|in pain|injur\\w*|exhausted|worst (experience|place|time)|most shocking)\\b",
+      "inspiration": "\\b(based (him|her|it|them|this|that|the \\w+)? ?on|modell?ed (him|her|it|them)? ?(on|after)|inspired (me|him)? ?by|(my|the) inspiration (for|was|came)|got the idea (for|from)|took (it|the idea) from|came from (a|an|the) (movie|film|song|painting|book|manga|novel|photo))\\b",
+      "nitpick": "\\b(mistake|by mistake|drew (it|him|her|them) wrong|got (it|that) wrong|forgot to|inconsisten\\w*|kept (shrinking|getting (taller|shorter|bigger|smaller)))\\b",
+      "series_explainer": "\\b((every|each|all (the|of the|my)?|whole|entire|across( the)?|throughout( the)?) ?(jojo )?(parts?|series|jojos|protagonists|villains|joestars|generations|bloodline)|the (joestar )?(bloodline|family line)|from part \\d+ (on|onwards|to part \\d+)|parts? \\d+ (through|to) \\d+|(the )?(series|jojo) as a whole|stands? in general|(the )?rules? of (stands|jojo))\\b",
+      "design_reason": "\\b(design(ed|ing)?|costume|outfit|hat|cap|hair(style)?|accessor\\w+|emblem|pose|silhouette|color (scheme|of))\\b"
+    },
+    "priors": {
+      "series_explainer": 1.25
+    },
+    "_priors_note": "Lift used for a type with no own-upload data yet (replaced once learn_weights has n >= min_n). series_explainer 1.25 -> x1.12 at strength 0.5: competitor evidence only (itseverwhat outliers 6 of 8 broad lore; merged_findings #5, LOW)."
+  },
+  "used_quotes": {
+    "_note": "Registry = catalog/uploads.csv quote_ids (WORK/pipeline/07_analytics/used_quotes.py). An idea quoting a registered quote gets total x used_multiplier (0 = excluded); one within `window` quote numbers of a registered quote in the same source (same interview, same story, e.g. the Death Valley trip A055-q019..q025 around A055-q021) gets x same_story_multiplier. Columns: used, used_by.",
+    "enabled": true,
+    "used_multiplier": 0.0,
+    "window": 4,
+    "same_story_multiplier": 0.5
+  },
+  "competitor_premise": {
+    "_note": "Time-aware (Nov 22, coordinator 00:15; evidence WORK/research/web_shorts_algorithm.md + web_idea_remakes.md). Per competitor Short, max cosine of the idea's top quote (quote_words) vs its transcript chunks (chunk_words/step_words). A match = cos >= near. Any match < fresh_days old -> premise=fresh, total x fresh_multiplier (still being pushed). Else a match >= fresh_days old with views >= outlier_ratio x its channel median (catalog/competitors/videos.csv) -> premise=old_winner, x old_winner_multiplier (demand bonus, capped at old_winner_cap). Else premise=old, neutral. Calibration Nov 21: swimsuit V136-q001 vs xForts rOZm_tjzdjs 0.96; idea p99 0.84. Columns premise, premise_by (channel id title age ratio), premise_cos, premise_mult.",
+    "enabled": true,
+    "near": 0.85,
+    "chunk_words": 60,
+    "step_words": 30,
+    "fresh_days": 30,
+    "fresh_multiplier": 0.5,
+    "outlier_ratio": 3.0,
+    "old_winner_multiplier": 1.15,
+    "old_winner_cap": 1.15
+  },
+  "pinned_quotes": [
+    "J011-q001",
+    "A174-q007"
+  ],
+  "_pinned_note": "Ideas quoting these always get a brief (after the top N, caps ignored). Nov 21: competitor-gap ideas from merged_findings #7 (Enya horror-film design, Josuke Part 4 naming rule)."
+}

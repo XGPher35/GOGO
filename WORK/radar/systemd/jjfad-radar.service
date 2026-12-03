@@ -1,0 +1,8 @@
+[Unit]
+Description=JJFAD Radar nightly (no AI)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/bash /home/arjit/.local/share/jjfad-radar/run_nightly.sh
+Nice=19
+TimeoutStartSec=3h

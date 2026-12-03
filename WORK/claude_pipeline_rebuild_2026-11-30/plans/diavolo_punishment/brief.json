@@ -1,0 +1,886 @@
+{
+ "slug": "diavolo_punishment",
+ "styleFamily": "dfdaily(killer-mask)+moving-hook-card",
+ "publicDir": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public",
+ "words": "words_trimmed.json",
+ "fps": 30,
+ "tailSeconds": 0.0,
+ "speed": 1.1,
+ "musicGain": 0.078,
+ "closeFinalPause": true,
+ "defaultCredit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "VO pauses capped at 0.2s (vo_trimmed.wav, 8 segments, cut only inside silences; words_trimmed.json remapped; final gap before So closed) + feel-the-funk x0.078 from 1.95 s + SFX awkward-moment.mp3@0.000s x0.75 (peak 0.033s), bamboo-hit-sound-effect.mp3@0.609s x0.8 (peak 0.667s), pop_7e9Is8L.mp3@3.262s x0.55 (peak 3.333s), pop_7e9Is8L.mp3@9.762s x0.55 (peak 9.833s), pop_7e9Is8L.mp3@14.162s x0.55 (peak 14.233s), pop_7e9Is8L.mp3@26.429s x0.55 (peak 26.500s), woosh_CgcHxGh.mp3@2.227s x0.5 (peak 2.300s), woosh_s21KzKN.mp3@3.889s x0.5 (peak 3.967s), whoosh-wind.mp3@8.604s x0.5 (peak 8.767s), woosh_CgcHxGh.mp3@10.993s x0.5 (peak 11.067s), woosh_s21KzKN.mp3@18.722s x0.5 (peak 18.800s), whoosh-wind.mp3@25.571s x0.5 (peak 25.733s); decoded SFX peaks aligned to visual frames; loudnorm I=-11.5 TP=-1; voice-only 1.1x pitch-preserving; music/SFX unstretched. trim_and_mix.py"
+ },
+ "thumbnail": {
+  "src": "images/dia_redface.jpg",
+  "frames": 2,
+  "clock": "output",
+  "text": [
+   "TOO CRUEL",
+   "FOR DIAVOLO?"
+  ],
+  "fontSize": 115,
+  "textCenterY": 1120,
+  "objectPosition": "45% 50%"
+ },
+ "creditLine": "Araki · Lucca Comics & Games 2019 Q&A · fan translation",
+ "captions": {
+  "styleFrom": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/kq/plan.json",
+  "introLastWord": -1,
+  "case": "lower",
+  "keepPunctuation": true,
+  "red": [],
+  "highlight": [
+   "cruel",
+   "coming",
+   "forever",
+   "death",
+   "far",
+   "no",
+   "evil",
+   "pain",
+   "deserved",
+   "end",
+   "humanity",
+   "negative",
+   "human",
+   "up"
+  ],
+  "styleOverride": {
+   "baselineY": 1000,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "wordScale": {
+    "punishment": 0.9,
+    "appreciable": 0.85,
+    "affirming": 0.9,
+    "no.": 1.5,
+    "cruel,": 1.3,
+    "forever,": 1.2,
+    "up.": 1.4,
+    "evil": 1.25,
+    "deserved": 1.1
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ]
+ },
+ "captionFixes": {
+  "five": "5,"
+ },
+ "strips": [
+  {
+   "id": "src",
+   "kind": "subtitle",
+   "beatId": "b07",
+   "fromWord": 53,
+   "toWord": 59,
+   "text": "Lucca Comics & Games, Oct 2019 · Q&A (fan translation)",
+   "credit": "",
+   "x": 60,
+   "y": 560,
+   "width": 960,
+   "rotate": -2,
+   "fontSize": 40
+  },
+  {
+   "id": "q1",
+   "kind": "subtitle",
+   "beatId": "b08",
+   "fromWord": 62,
+   "toWord": 83,
+   "text": "“Honestly, no. Diavolo is so evil, and has brought so much pain, that he deserved nothing but that end.”",
+   "credit": "Araki · Lucca Comics 2019",
+   "x": 80,
+   "y": 300,
+   "width": 920,
+   "rotate": -4,
+   "fontSize": 44
+  },
+  {
+   "id": "q2",
+   "kind": "subtitle",
+   "beatId": "b13",
+   "fromWord": 99,
+   "toWord": 108,
+   "text": "“…there are also negative people with their own appreciable human sides.”",
+   "credit": "Araki · Lucca Comics 2019",
+   "x": 80,
+   "y": 1180,
+   "width": 920,
+   "rotate": 4,
+   "fontSize": 44
+  }
+ ],
+ "accents": [
+  {
+   "word": 63,
+   "kind": "pulse",
+   "intensity": 0.35,
+   "event": "no"
+  },
+  {
+   "word": 69,
+   "kind": "pulse",
+   "intensity": 0.25,
+   "event": "evil"
+  },
+  {
+   "word": 10,
+   "offsetFrames": -5,
+   "kind": "build",
+   "intensity": 0.9,
+   "frames": 5,
+   "color": "#FFFFFF",
+   "event": "white build-in to Araki"
+  }
+ ],
+ "clipProvenance": {
+  "video/kc_punch, dia_* , kc_charge, ger_vs_kc": "library/sources/youtube/cbRPsXwW7M0_diavolo-clips-4k.mp4 (cuts: kc_punch 15.70, menace 0.03, scream 2.85, charge 11.9, water 19.95, shock 25.9, fear 40.35, bloody 60.5, car 64.3, dead 65.5, ger_vs_kc 53.78, redface 57.07; scaled to 1080p)",
+  "video/dia_glitch.mp4": "dia_scream + gray banded glitch 0.45 s (ffmpeg)",
+  "video/araki_*, giorno_close, kc_aura": "WORK/remotion_part5_edits/public/video; araki_fx = threshold B&W + red duotone",
+  "gifs": "Giphy via gif_search.py: Chicago Cell Block Tango, Colbert TOO FAR, Running on Empty (CREDITS.txt)",
+  "vo": "vo.wav = Gemini TTS Alnilam (generate_voice.py, vo.voice.json)"
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "startWord": 0,
+   "role": "question",
+   "hook": true,
+   "why": "DF hook (measured): ONE card (King Crimson punch) visible low on frame 1, slides up to centre in 0.15 s, then accelerating zoom until it fills the frame",
+   "layers": [
+    {
+     "src": "video/kc_punch.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.1,
+      "scaleTo": 1.2
+     },
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 3,
+       "blur": 14,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "DF: blurred copy of the card behind it"
+      }
+     ]
+    },
+    {
+     "src": "video/kc_punch.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 1.0,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": 0,
+     "entrance": {
+      "type": "slide-up",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.65,
+      "scaleTo": 4.0,
+      "ease": "easeIn",
+      "holdS": 0.165
+     }
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "startWord": 4,
+   "role": "subject",
+   "hook": true,
+   "why": "subject reveal: Diavolo screaming, glitch B&W -> colour",
+   "layers": [
+    {
+     "src": "video/dia_glitch.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.18
+     },
+     "anchorX": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "startWord": 10,
+   "role": "author",
+   "why": "he basically said Diavolo had it coming: Araki in colour, 0.2 s white/red duotone flash + punch-in + white build-in + whoosh on the cut, Chicago GIF",
+   "layers": [
+    {
+     "src": "video/araki_flash.mp4",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.42
+    },
+    {
+     "src": "video/gif_hadit.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.92,
+     "anchorX": 0.5,
+     "anchorY": 0.73,
+     "z": 2,
+     "delay": 1.14,
+     "rotate": -3,
+     "entrance": {
+      "type": "rise",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "startWord": 17,
+   "role": "context",
+   "why": "end of Part 5: Gold Experience Requiem vs King Crimson",
+   "layers": [
+    {
+     "src": "video/ger_vs_kc.mp4",
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "startWord": 24,
+   "role": "context",
+   "why": "dies over and over, forever: rapid death-loop montage (car, bloodied, dead)",
+   "layers": [
+    {
+     "src": "video/dia_car.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.45
+    },
+    {
+     "src": "video/dia_bloody.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.15
+     },
+     "z": 2,
+     "delay": 0.5
+    },
+    {
+     "src": "video/dia_dead.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.5,
+     "z": 3,
+     "delay": 1.7
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "startWord": 30,
+   "role": "context",
+   "why": "never knows when the next death is coming: frightened Diavolo close-up",
+   "layers": [
+    {
+     "src": "video/dia_fear.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15
+     },
+     "anchorX": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "startWord": 40,
+   "role": "belief",
+   "why": "fans think that's too far: shocked Diavolo + Colbert TOO FAR GIF",
+   "layers": [
+    {
+     "src": "video/dia_shock.mp4",
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "left"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.72,
+     "clipIn": 0.45
+    },
+    {
+     "src": "video/dia_shock.mp4",
+     "clipIn": 1.75,
+     "anchorX": 0.22,
+     "z": 2,
+     "delay": 1.3,
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.15
+     }
+    },
+    {
+     "src": "video/gif_toofar.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.88,
+     "anchorX": 0.5,
+     "anchorY": 0.73,
+     "z": 3,
+     "delay": 1.18,
+     "rotate": 3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "startWord": 53,
+   "role": "source",
+   "why": "Lucca Comics 2019: Araki + source bar",
+   "layers": [
+    {
+     "src": "video/araki_wide.mp4",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.6
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "startWord": 59,
+   "role": "answer",
+   "why": "DF quote layout: dim Diavolo bg + tilted Araki card + verbatim quote bar",
+   "layers": [
+    {
+     "src": "images/dia_redface.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     },
+     "anchorX": 0.45,
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg"
+      }
+     ]
+    },
+    {
+     "src": "video/araki_close.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.86,
+     "anchorX": 0.5,
+     "anchorY": 0.4,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": -4,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     },
+     "crop": [
+      300,
+      40,
+      1280,
+      720
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "startWord": 64,
+   "role": "answer",
+   "why": "so evil, so much pain: Diavolo red face (dim under quote bar)",
+   "layers": [
+    {
+     "src": "video/dia_redface.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.45,
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 2,
+       "dim": 0.4,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "startWord": 76,
+   "role": "answer",
+   "why": "deserved nothing but that end: dead Diavolo (dim under quote bar)",
+   "layers": [
+    {
+     "src": "video/dia_dead.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.18
+     },
+     "anchorX": 0.5,
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 2,
+       "dim": 0.4,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "startWord": 83,
+   "role": "turn",
+   "why": "craziest part: King Crimson charging",
+   "layers": [
+    {
+     "src": "video/kc_charge.mp4",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "startWord": 91,
+   "role": "reveal",
+   "why": "JoJo is about affirming humanity: Giorno + Araki card top",
+   "layers": [
+    {
+     "src": "video/giorno_close.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    },
+    {
+     "src": "video/araki_close.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.78,
+     "anchorX": 0.5,
+     "anchorY": 0.74,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": 3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     },
+     "crop": [
+      300,
+      40,
+      1280,
+      720
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "startWord": 98,
+   "role": "reveal",
+   "why": "DF quote layout: dim King Crimson bg + tilted card of Diavolo crawling + quote bar",
+   "layers": [
+    {
+     "src": "video/kc_aura.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     },
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg"
+      }
+     ]
+    },
+    {
+     "src": "video/dia_water.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.9,
+     "anchorX": 0.5,
+     "anchorY": 0.38,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": 4,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "startWord": 108,
+   "role": "payoff",
+   "why": "used his up: menacing Diavolo + Battery 0% GIF",
+   "layers": [
+    {
+     "src": "video/dia_menace.mp4",
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "right"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15
+     }
+    },
+    {
+     "src": "video/gif_empty.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.7,
+     "anchorX": 0.5,
+     "anchorY": 0.72,
+     "z": 2,
+     "delay": 0.84,
+     "rotate": -3,
+     "entrance": {
+      "type": "rise",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "startWord": 113,
+   "role": "payoff",
+   "why": "'So' loops to the thumbnail image",
+   "layers": [
+    {
+     "src": "images/dia_redface.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     },
+     "anchorX": 0.45
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "awkward-moment.mp3",
+   "at": 0.0,
+   "gain": 0.75,
+   "peakOffset": 0.03264583333333333,
+   "peakAt": 0.03264583333333333,
+   "targetFrame": 0,
+   "delaySamples": 0,
+   "alignment": "intro starts at zero"
+  },
+  {
+   "file": "bamboo-hit-sound-effect.mp3",
+   "at": 0.6086666666666667,
+   "gain": 0.8,
+   "peakOffset": 0.058,
+   "peakAt": 0.6666666666666667,
+   "targetFrame": 20,
+   "delaySamples": 29216,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 3.2619375,
+   "gain": 0.55,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 3.3333333333333335,
+   "targetFrame": 100,
+   "delaySamples": 156573,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 9.7619375,
+   "gain": 0.55,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 9.833333333333334,
+   "targetFrame": 295,
+   "delaySamples": 468573,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 14.1619375,
+   "gain": 0.55,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 14.233333333333334,
+   "targetFrame": 427,
+   "delaySamples": 679773,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 26.428604166666666,
+   "gain": 0.55,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 26.5,
+   "targetFrame": 795,
+   "delaySamples": 1268573,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 2.2266041666666667,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 2.3,
+   "targetFrame": 69,
+   "delaySamples": 106877,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 3.8889583333333335,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 3.966666666666667,
+   "targetFrame": 119,
+   "delaySamples": 186670,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "whoosh-wind.mp3",
+   "at": 8.603979166666667,
+   "gain": 0.5,
+   "peakOffset": 0.1626875,
+   "peakAt": 8.766666666666667,
+   "targetFrame": 263,
+   "delaySamples": 412991,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 10.993270833333334,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 11.066666666666666,
+   "targetFrame": 332,
+   "delaySamples": 527677,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 18.722291666666667,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 18.8,
+   "targetFrame": 564,
+   "delaySamples": 898670,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "whoosh-wind.mp3",
+   "at": 25.570645833333334,
+   "gain": 0.5,
+   "peakOffset": 0.1626875,
+   "peakAt": 25.733333333333334,
+   "targetFrame": 772,
+   "delaySamples": 1227391,
+   "alignment": "decoded sample peak"
+  }
+ ]
+}

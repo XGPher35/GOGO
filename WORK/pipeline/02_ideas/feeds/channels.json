@@ -1,0 +1,69 @@
+{
+  "own": [
+    {
+      "name": "own",
+      "handle": "@ItsFermiMan",
+      "channel_id": "UC_PFv5FiNt3g2a1PSofRrYg"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "xForts",
+      "handle": "@xForts"
+    },
+    {
+      "name": "Vitor",
+      "handle": "@vitoorcz"
+    },
+    {
+      "name": "ShonenAman",
+      "handle": "@ShonenAman"
+    },
+    {
+      "name": "DFDaily",
+      "handle": "@DF_Daily"
+    },
+    {
+      "name": "Og_Senpai",
+      "handle": "@OgSenpaiOnline"
+    },
+    {
+      "name": "Josuke_Channel",
+      "handle": "@JosukeChannel"
+    },
+    {
+      "name": "NoSchoolSaturday",
+      "handle": "@noschoolsaturdayfr"
+    },
+    {
+      "name": "HamonBeat",
+      "handle": "@Hamon_Beat",
+      "channel_id": "UC3i5vvIhzN7spFp9eqqXJXQ",
+      "added": "2026-11-21",
+      "reason": "JoJo specialist: narrated differences, lore and misconception explainers; medium-sized direct subject competitor.",
+      "subscriber_snapshot": 367000,
+      "latest_short_checked": "YzTaBGpPoYk",
+      "latest_short_date": "20261120"
+    },
+    {
+      "name": "Jojodoss",
+      "handle": "@Jojodoss",
+      "channel_id": "UCxIiI9x4h3z5effPFDwRXQA",
+      "added": "2026-11-21",
+      "reason": "Smaller JoJo-focused narrated lore/theory channel; tests ideas and packaging below incumbent scale.",
+      "subscriber_snapshot": 24300,
+      "latest_short_checked": "UJyoyxWYfjk",
+      "latest_short_date": "20261101"
+    },
+    {
+      "name": "NCHammer23",
+      "handle": "@NCHammer23",
+      "channel_id": "UCr8XdVBXUrjEYX3nxobTmIQ",
+      "added": "2026-11-21",
+      "reason": "Larger English anime-lore/commentary Shorts channel; adjacent Naruto-led reference for hooks and explanation craft, not JoJo topic demand.",
+      "subscriber_snapshot": 762000,
+      "latest_short_checked": "xXwdcVfrihM",
+      "latest_short_date": "20261120"
+    }
+  ]
+}

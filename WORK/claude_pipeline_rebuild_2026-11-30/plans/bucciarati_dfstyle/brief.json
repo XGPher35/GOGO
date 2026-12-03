@@ -1,0 +1,886 @@
+{
+ "slug": "bucciarati_dfstyle",
+ "styleFamily": "dfdaily(killer-mask)+moving-hook-card",
+ "publicDir": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public",
+ "words": "words_trimmed.json",
+ "fps": 30,
+ "tailSeconds": 0.0,
+ "speed": 1.1,
+ "musicGain": 0.078,
+ "closeFinalPause": true,
+ "defaultCredit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "VO pauses capped at 0.2s (vo_trimmed.wav, 7 segments, cut only inside silences; words_trimmed.json remapped; final gap before So closed) + feel-the-funk x0.078 from 1.95 s + SFX awkward-moment.mp3@0.000s x0.75 (peak 0.033s), bamboo-hit-sound-effect.mp3@1.975s x0.8 (peak 2.033s), pop_7e9Is8L.mp3@4.629s x0.55 (peak 4.700s), cha-ching-money.mp3@10.133s x0.4 (peak 10.133s), pop_7e9Is8L.mp3@15.229s x0.5 (peak 15.300s), pop_7e9Is8L.mp3@19.529s x0.55 (peak 19.600s), woosh_CgcHxGh.mp3@2.993s x0.5 (peak 3.067s), woosh_s21KzKN.mp3@4.056s x0.5 (peak 4.133s), whoosh-wind.mp3@6.971s x0.5 (peak 7.133s), woosh_CgcHxGh.mp3@12.227s x0.5 (peak 12.300s), woosh_s21KzKN.mp3@16.622s x0.5 (peak 16.700s), whoosh-wind.mp3@20.271s x0.5 (peak 20.433s), woosh_CgcHxGh.mp3@22.627s x0.5 (peak 22.700s); decoded SFX peaks aligned to visual frames; loudnorm I=-11.5 TP=-1; voice-only 1.1x pitch-preserving; music/SFX unstretched. trim_and_mix.py"
+ },
+ "thumbnail": {
+  "src": "images/01_gang-together_b.jpg",
+  "frames": 2,
+  "clock": "output",
+  "text": [
+   "THEY DIDN'T",
+   "SELL DRUGS?"
+  ],
+  "fontSize": 130,
+  "textCenterY": 1120,
+  "objectPosition": "50% 40%"
+ },
+ "creditLine": "Araki · Feelin' JOJO (Feb 1998) reader Q&A · fan translation (Raika)",
+ "captions": {
+  "styleFrom": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/kq/plan.json",
+  "introLastWord": -1,
+  "case": "lower",
+  "keepPunctuation": true,
+  "red": [],
+  "highlight": [
+   "money",
+   "drugs",
+   "wholesome",
+   "paid",
+   "ports",
+   "school",
+   "girlfriends",
+   "no",
+   "popular",
+   "girls"
+  ],
+  "styleOverride": {
+   "baselineY": 1000,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "wordScale": {
+    "bucciarati's": 0.8,
+    "surprisingly": 0.85,
+    "apparently": 0.9,
+    "girlfriends.": 0.85,
+    "restaurants,": 0.85,
+    "controlled": 0.9,
+    "according": 0.9,
+    "money": 1.3,
+    "drugs": 1.3,
+    "no,": 1.5,
+    "girls,": 1.2,
+    "popular,": 1.2
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ]
+ },
+ "captionFixes": {},
+ "strips": [
+  {
+   "id": "src",
+   "kind": "subtitle",
+   "beatId": "b03",
+   "fromWord": 13,
+   "toWord": 17,
+   "text": "Feelin' JOJO, Feb 1998 · real reader Q&A",
+   "credit": "",
+   "x": 70,
+   "y": 560,
+   "width": 940,
+   "rotate": -2,
+   "fontSize": 42
+  },
+  {
+   "id": "q1",
+   "kind": "subtitle",
+   "beatId": "b10",
+   "fromWord": 57,
+   "toWord": 67,
+   "text": "“They weren't affiliated with the gambling and drug businesses.”",
+   "credit": "Araki · Feelin' JOJO, Feb 1998",
+   "x": 90,
+   "y": 300,
+   "width": 900,
+   "rotate": -4,
+   "fontSize": 44
+  },
+  {
+   "id": "q2",
+   "kind": "subtitle",
+   "beatId": "b15",
+   "fromWord": 94,
+   "toWord": 104,
+   "text": "“They're so popular that it seems like they're always running away from girls.”",
+   "credit": "Araki · Feelin' JOJO, Feb 1998",
+   "x": 80,
+   "y": 1180,
+   "width": 920,
+   "rotate": 4,
+   "fontSize": 44
+  }
+ ],
+ "accents": [
+  {
+   "word": 93,
+   "kind": "pulse",
+   "intensity": 0.35,
+   "event": "No"
+  },
+  {
+   "word": 13,
+   "offsetFrames": -5,
+   "kind": "build",
+   "intensity": 0.9,
+   "frames": 5,
+   "color": "#FFFFFF",
+   "event": "white build-in to Araki"
+  }
+ ],
+ "clipProvenance": {
+  "video/bucc_fly.mp4": "library/sources/youtube/OUeYxX7ntMY_bucciarati-vs-prosciuttofinal.mp4 46.83–47.88 s (no subs)",
+  "video/bucc_fly2.mp4": "same source 48.5–48.9 s (unused spare)",
+  "video/araki_fx.mp4": "araki_close from 0.4 s, threshold B&W + red duotone 0.15–0.35 s (ffmpeg)",
+  "video/bucc_glitch.mp4": "bucc_close, gray banded-displacement glitch for 0.45 s then colour (ffmpeg)",
+  "other": "see plans/bucciarati_gang_money/brief.json clipProvenance",
+  "font": "Luckiest Guy (Google Fonts, Apache-2.0) via @fontsource/luckiest-guy@5.0.8"
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "startWord": 0,
+   "role": "question",
+   "hook": true,
+   "why": "DF hook (measured 12-01): card visible low (y≈86%, 65% wide) on frame 1, slides up to centre in 0.15 s, THEN accelerating zoom until it fills the frame",
+   "layers": [
+    {
+     "src": "video/bucc_fly.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.1,
+      "scaleTo": 1.2
+     },
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 3,
+       "blur": 14,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "DF: blurred copy of the card behind it"
+      }
+     ]
+    },
+    {
+     "src": "video/bucc_fly.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 1.0,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": 0,
+     "entrance": {
+      "type": "slide-up",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.65,
+      "scaleTo": 4.0,
+      "ease": "easeIn",
+      "holdS": 0.165
+     }
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "startWord": 5,
+   "role": "subject",
+   "hook": true,
+   "why": "DF subject reveal: Bucciarati glitch B&W -> colour, full screen, zoom",
+   "layers": [
+    {
+     "src": "video/bucc_glitch.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.18
+     }
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "startWord": 9,
+   "role": "subject",
+   "hook": true,
+   "why": "before they met Giorno: Giorno full screen (hard cut)",
+   "layers": [
+    {
+     "src": "video/giorno_glare.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.22
+     },
+     "anchorX": 0.35,
+     "clipIn": 0.1
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "startWord": 13,
+   "role": "author",
+   "why": "Araki's answer: natural colour, 3-frame red flash on the cut only (DF greys Oda only because his shot runs into the glitch reveal; ours doesn't)",
+   "layers": [
+    {
+     "src": "video/araki_flash.mp4",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.42
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "startWord": 17,
+   "role": "contradiction",
+   "why": "surprisingly wholesome: gang full screen + table card top + wholesome GIF card bottom",
+   "layers": [
+    {
+     "src": "images/11_gang-op_a.jpg",
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorY": 0.4
+    },
+    {
+     "src": "images/02_gang-at-table.jpg",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.8,
+     "anchorX": 0.5,
+     "anchorY": 0.24,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": -3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    },
+    {
+     "src": "video/gif_wholesome.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.55,
+     "anchorX": 0.5,
+     "anchorY": 0.73,
+     "z": 3,
+     "delay": 0.6,
+     "rotate": 3,
+     "entrance": {
+      "type": "rise",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "startWord": 19,
+   "role": "context",
+   "why": "Passione runs drugs: Diavolo full screen + boss-shadow card",
+   "layers": [
+    {
+     "src": "video/diavolo_close.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "startWord": 26,
+   "role": "belief",
+   "why": "you'd think the gang was in on it: all six faces (promo art); gang_front only showed Bucciarati's back",
+   "layers": [
+    {
+     "src": "images/01_whole-gang_a.jpg",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15
+     },
+     "anchorY": 0.35
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "startWord": 36,
+   "role": "answer",
+   "why": "paid to protect restaurants: Bucciarati in the restaurant + money GIF card",
+   "layers": [
+    {
+     "src": "images/04_bucciarati-restaurant_a.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.4,
+      "ease": "easeOut",
+      "easeSpan": 1.0
+     },
+     "anchorY": 0.3
+    },
+    {
+     "src": "video/gif_money.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.8,
+     "anchorX": 0.5,
+     "anchorY": 0.73,
+     "z": 2,
+     "delay": 1.3,
+     "rotate": 2,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "startWord": 46,
+   "role": "proof",
+   "why": "controlled the ports: Naples harbour",
+   "layers": [
+    {
+     "src": "images/05_naples-port.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.2
+     },
+     "anchorX": 0.55
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "startWord": 50,
+   "role": "proof",
+   "why": "gang work: Bucciarati fighting (moving)",
+   "layers": [
+    {
+     "src": "video/bucc_fight.mp4",
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "right"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.62
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "startWord": 57,
+   "role": "reveal",
+   "why": "DF quote layout: dim bg + tilted Bucciarati card + subtitle bar with the verbatim quote",
+   "layers": [
+    {
+     "src": "images/07_bruno-serious_a.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     },
+     "anchorX": 0.45,
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg under tilted card"
+      }
+     ]
+    },
+    {
+     "src": "images/07_bruno-serious_a.jpg",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.86,
+     "anchorX": 0.5,
+     "anchorY": 0.36,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": -4,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     },
+     "crop": [
+      300,
+      0,
+      1900,
+      1152
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "startWord": 67,
+   "role": "aside",
+   "why": "didn't go to school: Fugo teaching Narancia math",
+   "layers": [
+    {
+     "src": "images/08_narancia-math.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15
+     },
+     "anchorX": 0.62
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "startWord": 75,
+   "role": "turn",
+   "why": "craziest part: torture-dance clip",
+   "layers": [
+    {
+     "src": "video/dance.mp4",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "startWord": 83,
+   "role": "question",
+   "why": "asked about girlfriends: gang clip + Araki card top",
+   "layers": [
+    {
+     "src": "video/gb_together.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    },
+    {
+     "src": "video/araki_close.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.78,
+     "anchorX": 0.5,
+     "anchorY": 0.24,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": 3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     },
+     "crop": [
+      300,
+      40,
+      1280,
+      720
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "startWord": 91,
+   "role": "answer",
+   "why": "His answer? No: Bucciarati close-up",
+   "layers": [
+    {
+     "src": "video/bucc_close.mp4",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "startWord": 94,
+   "role": "payoff",
+   "why": "running away from girls: dim fangirls bg + Nigerundayo GIF card + quote bar",
+   "layers": [
+    {
+     "src": "images/10_jotaro-fangirls.jpg",
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "left"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     },
+     "anchorX": 0.55,
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg under tilted card"
+      }
+     ]
+    },
+    {
+     "src": "video/gif_nigerundayo.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.9,
+     "anchorX": 0.5,
+     "anchorY": 0.38,
+     "z": 2,
+     "delay": 0.0,
+     "rotate": 4,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "startWord": 104,
+   "role": "payoff",
+   "why": "each thinks he is the most popular: dance2 + Mean Girls card",
+   "layers": [
+    {
+     "src": "video/dance2.mp4",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    },
+    {
+     "src": "video/gif_popular.mp4",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.82,
+     "anchorX": 0.5,
+     "anchorY": 0.73,
+     "z": 2,
+     "delay": 1.2,
+     "rotate": -3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "startWord": 116,
+   "role": "payoff",
+   "why": "'So.' loops to the thumbnail image",
+   "layers": [
+    {
+     "src": "images/01_gang-together_b.jpg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     }
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "awkward-moment.mp3",
+   "at": 0.0,
+   "gain": 0.75,
+   "peakOffset": 0.03264583333333333,
+   "peakAt": 0.03264583333333333,
+   "targetFrame": 0,
+   "delaySamples": 0,
+   "alignment": "intro starts at zero"
+  },
+  {
+   "file": "bamboo-hit-sound-effect.mp3",
+   "at": 1.9753333333333334,
+   "gain": 0.8,
+   "peakOffset": 0.058,
+   "peakAt": 2.033333333333333,
+   "targetFrame": 61,
+   "delaySamples": 94816,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 4.628604166666666,
+   "gain": 0.55,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 4.7,
+   "targetFrame": 141,
+   "delaySamples": 222173,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "cha-ching-money.mp3",
+   "at": 10.133333333333333,
+   "gain": 0.4,
+   "peakOffset": 0.0,
+   "peakAt": 10.133333333333333,
+   "targetFrame": 304,
+   "delaySamples": 486400,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 15.228604166666667,
+   "gain": 0.5,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 15.3,
+   "targetFrame": 459,
+   "delaySamples": 730973,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "pop_7e9Is8L.mp3",
+   "at": 19.528604166666668,
+   "gain": 0.55,
+   "peakOffset": 0.07139583333333334,
+   "peakAt": 19.6,
+   "targetFrame": 588,
+   "delaySamples": 937373,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 2.9932708333333333,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 3.0666666666666664,
+   "targetFrame": 92,
+   "delaySamples": 143677,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 4.055625,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 4.133333333333334,
+   "targetFrame": 124,
+   "delaySamples": 194670,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "whoosh-wind.mp3",
+   "at": 6.970645833333333,
+   "gain": 0.5,
+   "peakOffset": 0.1626875,
+   "peakAt": 7.133333333333333,
+   "targetFrame": 214,
+   "delaySamples": 334591,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 12.226604166666666,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 12.299999999999999,
+   "targetFrame": 369,
+   "delaySamples": 586877,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 16.622291666666666,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 16.7,
+   "targetFrame": 501,
+   "delaySamples": 797870,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "whoosh-wind.mp3",
+   "at": 20.270645833333333,
+   "gain": 0.5,
+   "peakOffset": 0.1626875,
+   "peakAt": 20.433333333333334,
+   "targetFrame": 613,
+   "delaySamples": 972991,
+   "alignment": "decoded sample peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 22.626604166666667,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 22.7,
+   "targetFrame": 681,
+   "delaySamples": 1086077,
+   "alignment": "decoded sample peak"
+  }
+ ]
+}

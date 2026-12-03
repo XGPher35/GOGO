@@ -1,0 +1,395 @@
+{
+  "family": "dfdaily",
+  "status": "DRAFT. Derived from recon/recipes_report_derived.md (DF Daily, Chopper cPlcBULKi_4), which is report-derived and NOT freshly verified. Numbers marked 'ours' are our own choices or prior tests, not reference measurements. Phase C replaces this file with measured values.",
+  "global": {
+    "heroMinWidthFrac": 0.85,
+    "heroWidthFrac": 0.92,
+    "hookHeroWidthFrac": 0.96,
+    "heroTopMarginPx": 110,
+    "heroDefaultAnchorY": 0.3,
+    "hookHeroAnchorY": 0.47,
+    "heroMaxHeightFrac": 0.62,
+    "hookHeroMaxHeightFrac": 0.85,
+    "heroStripGapPx": 24,
+    "heroCropFocusY": 0.35,
+    "minZoom": 0.08,
+    "hookMinZoom": 0.38,
+    "backdrop": {
+      "blur": 26,
+      "dim": 0.5,
+      "scaleFrom": 1.08,
+      "scaleTo": 1.2,
+      "note": "image-only beats: blurred, darkened, enlarged copy of the hero (DF 'enlarged darkened bg'; KQOpening used blur 26 / brightness .5)"
+    },
+    "heroBackdrop": {
+      "blur": 8,
+      "dim": 0.35,
+      "ramp": 5,
+      "note": "base clip is softened while a hero insert is on screen (ours)"
+    },
+    "quoteFocus": {
+      "blur": 14,
+      "dim": 0.5,
+      "ramp": 6,
+      "note": "DF quote focus: bg heavy blur+dim held 0.6-1.9 s [report]; only on the quote's own beat base, capped at maxS, never over the next beat's clip",
+      "maxS": 1.9
+    },
+    "wooshCutWindowFrames": 4,
+    "popEntranceWindowFrames": 3,
+    "minDistinctEntrances": 4,
+    "maxFlashFracOfCuts": 0.2,
+    "pushDirections": [
+      "left",
+      "right"
+    ],
+    "captionPop": {
+      "scale": 0.12,
+      "decay": 1.3,
+      "note": "KQOpening used 0.10 / 1.3 on every word; we pop only loaded words (red intro + yellow highlight)"
+    },
+    "strip": {
+      "x": 65,
+      "y": 1040,
+      "width": 950,
+      "enterFrames": 5,
+      "exitFrames": 3,
+      "quoteX": 40,
+      "quoteY": 1030,
+      "quoteWidth": 1000,
+      "quoteEnterFrames": 6,
+      "quoteExitFrames": 4
+    },
+    "frame0Entrance": "pop-in",
+    "frame0MinScale": 0.9,
+    "heroMinHoldS": 0.9,
+    "heroMaxExtendS": 0.5,
+    "clipMotions": {
+      "push-in": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.1,
+        "panX": 0
+      },
+      "pull-out": {
+        "scaleFrom": 1.12,
+        "scaleTo": 1.02,
+        "panX": 0
+      },
+      "pan": {
+        "scaleFrom": 1.06,
+        "scaleTo": 1.15,
+        "panX": 140
+      },
+      "note": "base clip sustained motion types; every one keeps >= minZoom scale change (pull-out 8.9%, pan 8.5% + lateral drift)"
+    },
+    "baseEntranceSelection": "least-used allowed type so far on the base track; ties broken by role preference order"
+  },
+  "entranceFrames": {
+    "cut": 0,
+    "fade": 6,
+    "rise": 9,
+    "grow": 10,
+    "pop": 7,
+    "punch-in": 12,
+    "zoom-blur": 6,
+    "push": 6,
+    "tilt-in": 10,
+    "drop": 8,
+    "scale-reveal": 12,
+    "pop-in": 9,
+    "whip-pan": 5
+  },
+  "exitFrames": {
+    "cut": 0,
+    "fade": 6,
+    "shrink": 6,
+    "push": 6,
+    "zoom-blur": 6,
+    "whip-pan": 5
+  },
+  "accents": {
+    "flash": {
+      "frames": 4,
+      "intensity": 0.92,
+      "color": "#FFFFFF",
+      "scaleBump": 0,
+      "note": "KQ 4-frame white flash (ours, prior test)"
+    },
+    "pulse": {
+      "frames": 6,
+      "intensity": 0.22,
+      "color": "#FF2D3C",
+      "scaleBump": 0.025,
+      "note": "DF reaction red/pink pulse ~0.17-0.23 s [measured, report]"
+    },
+    "pulse-soft": {
+      "frames": 5,
+      "intensity": 0.16,
+      "color": "#FFFFFF",
+      "scaleBump": 0.015,
+      "kind": "pulse"
+    },
+    "shake": {
+      "frames": 6,
+      "intensity": 12,
+      "color": "#000000",
+      "scaleBump": 0,
+      "note": "impact on a card landing (ours)"
+    },
+    "repeatInBeatIntensity": 0.6
+  },
+  "roles": {
+    "author": {
+      "dfdaily": "mono author portrait / at-work shot on the name; plain replace / takeover; white captions continue",
+      "clipEntrances": [
+        "cut",
+        "zoom-blur",
+        "whip-pan",
+        "push"
+      ],
+      "imageEntrances": [
+        "rise",
+        "drop",
+        "grow"
+      ],
+      "imageZoom": 0.12,
+      "hookImageZoom": 0.38,
+      "imageExit": "fade",
+      "imageRotate": 0,
+      "accent": {
+        "pop": "shake",
+        "woosh": null
+      },
+      "clipMotions": [
+        "push-in",
+        "pull-out",
+        "pan"
+      ]
+    },
+    "question": {
+      "dfdaily": "small moving clip rises bottom->centre; larger clip grows over enlarged darkened bg; big white 1-word captions",
+      "clipEntrances": [
+        "push",
+        "whip-pan",
+        "zoom-blur"
+      ],
+      "imageEntrances": [
+        "grow",
+        "punch-in",
+        "rise"
+      ],
+      "imageZoom": 0.12,
+      "hookImageZoom": 0.51,
+      "imageExit": "shrink",
+      "imageRotate": 0,
+      "accent": {
+        "pop": "shake",
+        "woosh": "flash"
+      },
+      "clipMotions": [
+        "push-in",
+        "pan"
+      ]
+    },
+    "subject": {
+      "dfdaily": "moving clip full screen; insert grows",
+      "clipEntrances": [
+        "push",
+        "whip-pan",
+        "zoom-blur",
+        "cut"
+      ],
+      "imageEntrances": [
+        "grow",
+        "pop",
+        "drop"
+      ],
+      "imageZoom": 0.12,
+      "hookImageZoom": 0.4,
+      "imageExit": "shrink",
+      "imageRotate": 0,
+      "accent": {
+        "pop": "shake",
+        "woosh": null
+      },
+      "clipMotions": [
+        "pan",
+        "push-in",
+        "pull-out"
+      ]
+    },
+    "proof": {
+      "dfdaily": "detail crop / panel slightly angled over dimmed image; quote focus: bg blur+dim, strip key word yellow",
+      "clipEntrances": [
+        "push",
+        "cut",
+        "whip-pan",
+        "zoom-blur"
+      ],
+      "imageEntrances": [
+        "drop",
+        "pop",
+        "tilt-in"
+      ],
+      "imageZoom": 0.1,
+      "hookImageZoom": 0.4,
+      "imageExit": "fade",
+      "imageRotate": -2,
+      "quoteFocus": true,
+      "accent": {
+        "pop": "pulse-soft",
+        "woosh": null
+      },
+      "clipMotions": [
+        "push-in",
+        "pull-out"
+      ]
+    },
+    "comparison": {
+      "dfdaily": "tilted second image enters from upper right (side + tilt + grow), stays above",
+      "clipEntrances": [
+        "push",
+        "whip-pan",
+        "zoom-blur"
+      ],
+      "imageEntrances": [
+        "tilt-in",
+        "drop",
+        "pop"
+      ],
+      "imageZoom": 0.1,
+      "hookImageZoom": 0.4,
+      "imageExit": "shrink",
+      "imageRotate": 3,
+      "accent": {
+        "pop": "shake",
+        "woosh": null
+      },
+      "clipMotions": [
+        "pan",
+        "pull-out"
+      ]
+    },
+    "contradiction": {
+      "dfdaily": "backstory / contradiction: large face or stacked images replace the layout",
+      "clipEntrances": [
+        "push",
+        "zoom-blur",
+        "whip-pan",
+        "cut"
+      ],
+      "imageEntrances": [
+        "pop",
+        "rise",
+        "drop"
+      ],
+      "pushDirection": "up",
+      "imageZoom": 0.12,
+      "hookImageZoom": 0.4,
+      "imageExit": "shrink",
+      "imageRotate": 0,
+      "accent": {
+        "pop": "shake",
+        "woosh": null
+      },
+      "clipMotions": [
+        "pull-out",
+        "pan",
+        "push-in"
+      ]
+    },
+    "reaction": {
+      "dfdaily": "blurred bg brightens; red/pink pulse ~0.2 s; caption pop larger->settle",
+      "clipEntrances": [
+        "zoom-blur",
+        "whip-pan",
+        "push"
+      ],
+      "imageEntrances": [
+        "pop",
+        "punch-in",
+        "grow"
+      ],
+      "imageZoom": 0.12,
+      "hookImageZoom": 0.4,
+      "imageExit": "shrink",
+      "imageRotate": 0,
+      "accent": {
+        "pop": "pulse",
+        "woosh": null
+      },
+      "clipMotions": [
+        "push-in",
+        "pan"
+      ]
+    },
+    "reveal": {
+      "dfdaily": "dark blurred backdrop; reveal with name in yellow/red",
+      "clipEntrances": [
+        "zoom-blur",
+        "push",
+        "whip-pan"
+      ],
+      "imageEntrances": [
+        "punch-in",
+        "grow",
+        "scale-reveal"
+      ],
+      "imageZoom": 0.14,
+      "hookImageZoom": 0.46,
+      "imageExit": "fade",
+      "imageRotate": 0,
+      "accent": {
+        "pop": "pulse",
+        "woosh": null
+      },
+      "clipMotions": [
+        "push-in",
+        "pull-out"
+      ]
+    },
+    "payoff": {
+      "dfdaily": "small tilted card over blurred enlarged copy, grows to dominant; ends on the grow",
+      "clipEntrances": [
+        "zoom-blur",
+        "push",
+        "whip-pan"
+      ],
+      "imageEntrances": [
+        "scale-reveal",
+        "grow"
+      ],
+      "imageZoom": 0.16,
+      "hookImageZoom": 0.4,
+      "imageExit": "cut",
+      "imageRotate": 0,
+      "imageWidthFrac": 0.94,
+      "accent": {
+        "pop": "pulse",
+        "woosh": null
+      },
+      "clipMotions": [
+        "pull-out",
+        "push-in"
+      ]
+    }
+  },
+  "variation": {
+    "rules": [
+      "Entrances are chosen in time order. A layer may not repeat the previous entrance overall or the previous entrance on its own track (base clips vs hero inserts). Hero inserts take the first allowed type in the role's list; base clips take the least-used allowed type so far (ties: role order).",
+      "A base cut whose woosh SFX peak lies within wooshCutWindowFrames of the cut must use a moving entrance (not 'cut'); the woosh is carried by that transition.",
+      "A hero insert whose pop SFX peak lies within popEntranceWindowFrames after its start is synchronised to it (entrance.sfxPeak).",
+      "The outgoing base layer's exit mirrors the incoming base entrance (push -> push same direction, zoom-blur -> zoom-blur, cut -> cut). A hero insert that ends on a base cut exits with its base; otherwise it uses the role's imageExit inside its hold.",
+      "Flashes only where a role maps an SFX to 'flash', capped at maxFlashFracOfCuts of the base cuts (at least 1). A second accent in the same beat is scaled by repeatInBeatIntensity.",
+      "At least minDistinctEntrances distinct entrance types across the video, else the compile fails.",
+      "Moving clips are always 'cover' (fill the screen). Image inserts are hero >= heroMinWidthFrac or cover (full-bleed); 'card' is refused for images.",
+      "Every hero / cover layer has |scaleTo/scaleFrom - 1| >= minZoom; hook images (intro words) use the role's hookImageZoom and must be >= hookMinZoom.",
+      "Quote strips (kind quote) put a blur+dim quoteFocus on every base/backdrop layer under them; highlight words are drawn on yellow.",
+      "The video's first insert (frame 0) uses frame0Entrance (pop-in, scale >= frame0MinScale, no offset/fade) so the subject is fully visible on frame 0; hook energy comes from the sustained zoom.",
+      "Hero inserts hold >= heroMinHoldS on the OUTPUT clock. Short ones first extend their end into the next beat by <= heroMaxExtendS, up to any other hero insert or a quote strip that is not already on screen with them; then start earlier, never before their cue word (brief cueWord, default the word at their start). Inserts that still miss the minimum are reported in checks.hero_hold_short.",
+      "Quote focus (blur+dim) applies only to the base of the quote's own beat, from the strip's start for at most quoteFocus.maxS, and ends at that beat's cut. The strip itself may persist without the dim.",
+      "A layer never carries two overlapping blur/dim treatments: higher priority (quote focus > hero backdrop) wins and the other is split around it.",
+      "Base clip motion alternates push-in / pull-out / pan by role (first type in the role list that differs from the previous base clip), each >= minZoom.",
+      "After rendering, tools/luma_guard.py flags export frames with mean luma < 0.10 where the source footage is brighter."
+    ]
+  }
+}

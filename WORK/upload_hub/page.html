@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101014"><title>Fermi · Upload Copy</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#101014;color:#f6f5fa}*{box-sizing:border-box}body{margin:0}main{max-width:760px;margin:auto;padding:30px 18px 70px}header{margin-bottom:28px}header small{color:#f1c84c;letter-spacing:.14em;font-weight:700}h1{font-size:clamp(28px,7vw,40px);letter-spacing:-.035em;margin:9px 0}p{color:#b7b5c2;line-height:1.55;margin:10px 0}label{display:block;font-size:15px;font-weight:650;margin:20px 0 9px}select,textarea,button{font:inherit}select{width:100%;padding:14px;background:#222129;color:#fff;border:1px solid #45424f;border-radius:10px;font-size:16px}section{margin:22px 0;background:#1a1920;border:1px solid #36333e;border-radius:16px;padding:18px}section h2{font-size:18px;margin:0 0 14px}textarea{display:block;resize:vertical;width:100%;min-height:100px;border:0;border-radius:7px;padding:13px;background:#111116;color:#f6f5fa;line-height:1.55;font-size:16px}#description{min-height:325px}#pinned{min-height:145px}button{border:0;border-radius:9px;min-height:48px;padding:12px 20px;background:#efd25f;color:#19150a;font-weight:700;cursor:pointer;margin-top:13px;width:100%}button:active{transform:scale(.99)}select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #a899ff;outline-offset:3px}.meta{font-size:14px;color:#b7b5c2}footer{font-size:14px;color:#aaa5b4;margin-top:26px}#feedback{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#f3f0ff;color:#17131e;padding:12px 20px;border-radius:12px;max-width:90vw;box-shadow:0 5px 25px #0008}#feedback:empty{display:none}
+</style></head><body><main>
+<header><small>FERMI REQUIEM</small><h1>Your upload copy.</h1><p>Pick a video. Tap to copy, then paste into YouTube.</p></header>
+<label for="videos">Video</label><select id="videos"></select><p class="meta" id="updated"></p>
+<label for="titles">Title option</label><select id="titles"></select>
+<section><h2>Title</h2><textarea id="title" aria-label="Video title" readonly></textarea><button data-copy="title">Copy title</button></section>
+<section><h2>Description</h2><textarea id="description" aria-label="Video description" readonly></textarea><button data-copy="description">Copy description</button></section>
+<section><h2>Pinned comment</h2><textarea id="pinned" aria-label="Pinned comment" readonly></textarea><button data-copy="pinned">Copy pinned comment</button></section>
+<footer>Prepared upload text · review alongside your final video.</footer>
+</main><div id="feedback" role="status" aria-live="polite"></div>
+<script id="video-data" type="application/json">__VIDEO_DATA__</script>
+<script>
+const packs=JSON.parse(document.getElementById('video-data').textContent);
+const $=id=>document.getElementById(id);let timer;
+function notice(message){$('feedback').textContent=message;clearTimeout(timer);timer=setTimeout(()=>$('feedback').textContent='',2300)}
+function show(slug){const p=packs.find(p=>p.slug===slug)||packs[0];if(!p)return;
+ $('videos').value=p.slug;$('titles').replaceChildren(...p.titles.map((t,i)=>new Option(t,String(i))));$('title').value=p.titles[0];$('description').value=p.description;$('pinned').value=p.pinned;
+ $('updated').textContent='Updated '+new Date(p.updated).toLocaleString();history.replaceState(null,'','#'+p.slug)}
+$('videos').replaceChildren(...packs.map(p=>new Option(p.label,p.slug)));
+$('videos').onchange=e=>show(e.target.value);$('titles').onchange=e=>{$('title').value=packs.find(p=>p.slug===$('videos').value).titles[Number(e.target.value)]};
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{const el=$(b.dataset.copy);let ok=false;
+ try{await navigator.clipboard.writeText(el.value);ok=true}catch(e){el.focus();el.select();el.setSelectionRange(0,el.value.length);ok=document.execCommand('copy')}
+ notice(ok?'Copied!':'Select the text, then tap Copy.');});
+show(location.hash.slice(1));
+</script></body></html>

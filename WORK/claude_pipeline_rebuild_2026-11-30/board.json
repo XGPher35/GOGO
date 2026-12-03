@@ -1,0 +1,414 @@
+{
+  "updated": "2026-12-03 11:20",
+  "goal": "monetize by Dec 31: 10M engaged Shorts views / 90 d (2.60M on Dec 2) + 1,000 subs (652)",
+  "videos": [
+    {
+      "date": "Wed Dec 2",
+      "slot": "02:15",
+      "title": "Diavolo punishment",
+      "cat": "C5",
+      "status": "posted",
+      "plan": "diavolo_punishment",
+      "files": []
+    },
+    {
+      "date": "Fri Dec 4",
+      "slot": "10:30",
+      "title": "Araki shook Tezuka's hand and decided THIS about Gyro",
+      "cat": "C2",
+      "status": "scheduled",
+      "plan": "tezuka_soft_hands",
+      "files": [
+        "plans/tezuka_soft_hands/script_v1.md",
+        "renders/tezuka_soft_hands_v2.mp4"
+      ],
+      "note": "v2 at 1.1x approved by the creator 12-03 (\"tezuka v2 is good\"), scheduled Fri 10:30"
+    }
+  ],
+  "ideas": [],
+  "modules": [
+    {
+      "name": "1 Ideas",
+      "does": "Finds video topics: Araki quote library → ranked idea queue",
+      "state": "ok",
+      "stateText": "20 ideas queued, sources checked",
+      "files": [
+        "ideas/IDEA_QUEUE_2026-12-02.md",
+        "ideas/raw/feeling_mine_2026-12-02.md",
+        "/mnt/d/$JJFAD/library/text/quotes.csv",
+        "/mnt/d/$JJFAD/FINDINGS/fermi_handoff.md"
+      ],
+      "inp": "quotes.csv (all Araki interviews), web scoops, the creator's ideas",
+      "out": "IDEA_QUEUE (idea, quote ids, asked/wrote, category)",
+      "run": "Claude / agents search quotes.csv for strong-feeling lines",
+      "issues": [
+        "Web agents can't search Reddit or X",
+        "Filter: famous character + strong Araki feeling"
+      ]
+    },
+    {
+      "name": "2 Script",
+      "does": "~120-word voice-over; every line tied to a real quote",
+      "state": "ok",
+      "stateText": "working",
+      "files": [
+        "PIPELINE_new_video.md"
+      ],
+      "inp": "idea + quote rows",
+      "out": "plans/<slug>/script_v1.md (claim ledger) + script_text.txt",
+      "run": "Claude writes it",
+      "issues": [
+        "Rules: 'asked' only for real questions; keep his hedges; quote bars word-for-word",
+        "Creator: scripts can feel incomplete → length test from Sun Dec 6"
+      ]
+    },
+    {
+      "name": "3 Voice",
+      "does": "Records the voice-over",
+      "state": "ok",
+      "stateText": "AI voice (Alnilam) or the creator",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/remotion_kira/tools/generate_voice.py"
+      ],
+      "inp": "script_text.txt",
+      "out": "plans/<slug>/vo.wav",
+      "run": "generate_voice.py --script script_text.txt --out vo.wav (--force to redo)",
+      "issues": [
+        "Final 'So,' sometimes short/quiet: listen to the ending"
+      ]
+    },
+    {
+      "name": "4 Word timings",
+      "does": "Gets the time of every spoken word (captions + cuts)",
+      "state": "ok",
+      "stateText": "working",
+      "files": [
+        "tools/transcribe.py"
+      ],
+      "inp": "vo.wav + script",
+      "out": "words.json",
+      "run": "transcribe.py vo.wav words.json --script script_text.txt",
+      "issues": [
+        "Fix 1–2 misheard words by hand (And→In, split names); add the final 'So,' if missing"
+      ]
+    },
+    {
+      "name": "5 Footage finder",
+      "does": "Finds clips: what's on disk and online, with timestamps",
+      "state": "partial",
+      "stateText": "works, has gaps",
+      "files": [
+        "footage/footage_index.csv",
+        "footage/README.md",
+        "tools/footage_find.py",
+        "tools/dl_clip.sh",
+        "ideas/raw/footage_picks_thu_2026-12-02.md"
+      ],
+      "inp": "who / expression",
+      "out": "clip paths + in/out seconds",
+      "run": "footage_find.py <who> <expression>; creator downloads with dl_clip.sh --id <ID>",
+      "issues": [
+        "No Vanilla Ice / Cream footage",
+        "Wrong labels: F0146, F0176, F0191",
+        "Some sources have burnt subtitles → crop"
+      ]
+    },
+    {
+      "name": "6 Manga index",
+      "does": "Where each scene is in the manga (part/chapter/page)",
+      "state": "partial",
+      "stateText": "chapter rows only",
+      "files": [
+        "manga/manga_index.csv",
+        "PROMPT_gpt_manga_index_2026-12-02.md"
+      ],
+      "inp": "GPT research",
+      "out": "manga_index.csv",
+      "run": "footage_find.py --manga <words>",
+      "issues": [
+        "960 chapter rows, no scene rows yet → creator reconnects GPT with the continuation prompt"
+      ]
+    },
+    {
+      "name": "7 Brief",
+      "does": "Beat-by-beat plan of the video using editing moves",
+      "state": "ok",
+      "stateText": "working",
+      "files": [
+        "moves/library.json",
+        "PIPELINE_new_video.md",
+        "tools/new_video.sh"
+      ],
+      "inp": "words.json + clips",
+      "out": "plans/<slug>/brief.json",
+      "run": "new_video.sh <slug> scaffolds it; Claude fills beats",
+      "issues": [
+        "16:9 close-ups: use centred cards so faces show"
+      ]
+    },
+    {
+      "name": "8 Audio mix",
+      "does": "Trims pauses, speeds the voice 1.1×, adds music + sound effects",
+      "state": "ok",
+      "stateText": "ending fixed 12-02",
+      "files": [
+        "tools/trim_and_mix.py",
+        "sfx/"
+      ],
+      "inp": "brief.json + vo.wav + words.json",
+      "out": "public/audio/mix.wav, words_trimmed.json",
+      "run": "trim_and_mix.py plans/<slug>/brief.json",
+      "issues": [
+        "closeFinalPause false for AI voice"
+      ]
+    },
+    {
+      "name": "9 Compile + stills",
+      "does": "Turns the brief into a render plan; single-frame checks",
+      "state": "ok",
+      "stateText": "working",
+      "files": [
+        "renderer/tools/compile_simple.py"
+      ],
+      "inp": "brief.json",
+      "out": "plan.json",
+      "run": "compile_simple.py <brief>; render.mjs <plan> x.png --still=N (N = output frame)",
+      "issues": [
+        "Render stills 2–3 at a time"
+      ]
+    },
+    {
+      "name": "10 Render",
+      "does": "Makes the final MP4",
+      "state": "ok",
+      "stateText": "creator runs it",
+      "files": [
+        "renderer/tools/render.mjs",
+        "renders/"
+      ],
+      "inp": "plan.json",
+      "out": "renders/<slug>_v1.mp4",
+      "run": "cd renderer && node tools/render.mjs ../plans/<slug>/plan.json ../renders/<slug>_v1.mp4",
+      "issues": []
+    },
+    {
+      "name": "11 QA",
+      "does": "Checks frames + audio of the finished render",
+      "state": "ok",
+      "stateText": "working",
+      "files": [],
+      "inp": "render mp4",
+      "out": "OK / fix list",
+      "run": "Claude samples frames every 2 s + checks the last 3 s of audio",
+      "issues": [
+        "Sampled frames, not a full watch"
+      ]
+    },
+    {
+      "name": "12 Upload pack",
+      "does": "Title, description, comments, thumbnail → phone",
+      "state": "ok",
+      "stateText": "working",
+      "files": [
+        "tools/phone_send.sh",
+        "upload/"
+      ],
+      "inp": "upload/<slug>.md + thumbnail + mp4",
+      "out": "phone clipboard + files (KDE Connect)",
+      "run": "phone_send.sh upload/<slug>.md upload/<thumb>.png renders/<slug>_v1.mp4",
+      "issues": []
+    },
+    {
+      "name": "13 Stats + findings",
+      "does": "YouTube numbers + everything the creator reports",
+      "state": "ok",
+      "stateText": "F1–F7 logged",
+      "files": [
+        "FINDINGS_LOG.md",
+        "SCHEDULE_week_2026-12-02.md"
+      ],
+      "inp": "YouTube API, Studio screenshots",
+      "out": "FINDINGS_LOG entries",
+      "run": "Claude pulls stats; logs every finding the same turn",
+      "issues": [
+        "Next: 48 h stats for Bucciarati/Diavolo (Wed)"
+      ]
+    },
+    {
+      "name": "14 Maintenance",
+      "does": "Fix list for the pipeline itself",
+      "state": "partial",
+      "stateText": "written, mostly not started",
+      "files": [
+        "MAINTENANCE_PLAN_2026-12-02.md",
+        "BACKLOG.md"
+      ],
+      "inp": "GPT audits + our findings",
+      "out": "tickets T1–T14",
+      "run": "between video builds",
+      "issues": [
+        "Open decisions: riser sound, GIF count, card.gif position, manga source"
+      ]
+    },
+    {
+      "name": "R Radar (nightly)",
+      "does": "Zero-token nightly job: own stats, competitor outliers, inbox → Docs/RADAR.md",
+      "state": "building",
+      "stateText": "v1 being built (12-02)",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/radar/NEXT_SESSION.md"
+      ],
+      "inp": "YouTube API, yt-dlp, Docs/inbox/",
+      "out": "Docs/RADAR.md",
+      "run": "WORK/radar/radar.py all (nightly via systemd timer)",
+      "issues": [
+        "Reddit RSS blocked → v2",
+        "v2: comments, inbox transcripts (ReelScribe), length/cut measures"
+      ]
+    },
+    {
+      "name": "S1 Sources",
+      "does": "Fetches interview pages → library/text",
+      "state": "ok",
+      "stateText": "live (Nov)",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/pipeline/01_sources/README.md"
+      ],
+      "inp": "wiki/external pages",
+      "out": "library/text/",
+      "run": "fetch_wiki.py / fetch_external.py / fetch_notes.py R",
+      "issues": []
+    },
+    {
+      "name": "S2 Ideas engine",
+      "does": "Quotes → scored ideas + briefs; demand feeds; competitors.py",
+      "state": "partial",
+      "stateText": "live, feeds stale (Nov 21)",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/pipeline/02_ideas/README.md"
+      ],
+      "inp": "quotes.csv, feeds",
+      "out": "ideas.csv, briefs/",
+      "run": "extract_quotes → score_ideas → brief_v2; search_quotes.py R kw",
+      "issues": [
+        "Reddit feed 403",
+        "feeds now run by the radar"
+      ]
+    },
+    {
+      "name": "S3/S9 Script rules + rulebook",
+      "does": "Script method + audit rules",
+      "state": "ok",
+      "stateText": "master = docs/Fermi_Script_Rulebook.md",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/docs/Fermi_Script_Rulebook.md",
+        "/mnt/d/$JJFAD/WORK/rulebook/README.md",
+        "/mnt/d/$JJFAD/WORK/script_audit_rules.md"
+      ],
+      "inp": "—",
+      "out": "—",
+      "run": "read before scripting",
+      "issues": []
+    },
+    {
+      "name": "S4 Voice (old)",
+      "does": "Old voice tool",
+      "state": "old",
+      "stateText": "replaced by module 3 (generate_voice.py)",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/voice/README.md"
+      ],
+      "inp": "script",
+      "out": "vo",
+      "run": "—",
+      "issues": []
+    },
+    {
+      "name": "S5 Clips / clipper",
+      "does": "Clip finder/cutter + clipbank",
+      "state": "partial",
+      "stateText": "overlaps footage finder (4)",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/pipeline/05_clips/README.md",
+        "/mnt/d/$JJFAD/WORK/clipbank/README.md"
+      ],
+      "inp": "sources",
+      "out": "clips",
+      "run": "bash WORK/clipbank.sh",
+      "issues": [
+        "8 clip stores overlap → Library lane"
+      ]
+    },
+    {
+      "name": "S6 Edit (old remotion_* projects)",
+      "does": "One Remotion project per video",
+      "state": "old",
+      "stateText": "replaced by renderer (9/10)",
+      "files": [],
+      "inp": "—",
+      "out": "—",
+      "run": "—",
+      "issues": [
+        "~2 GB node_modules → Library lane"
+      ]
+    },
+    {
+      "name": "S7 Analytics",
+      "does": "Own-channel stats + retention via YouTube API",
+      "state": "ok",
+      "stateText": "live; run by the radar",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/pipeline/07_analytics/README.md"
+      ],
+      "inp": "OAuth token",
+      "out": "catalog/uploads.csv, retention/",
+      "run": "yt_stats.py R",
+      "issues": []
+    },
+    {
+      "name": "S8 Storage",
+      "does": "Catalog, intake, budget, proxies",
+      "state": "partial",
+      "stateText": "live tools, cleanup pending",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/storage/README.md",
+        "/mnt/d/$JJFAD/WORK/storage/NEXT_SESSION.md"
+      ],
+      "inp": "media",
+      "out": "catalog",
+      "run": "intake.py R [--apply], budget.py R",
+      "issues": [
+        "disk 86%"
+      ]
+    },
+    {
+      "name": "S10 Niche adapter",
+      "does": "Reuse the pipeline for channel 2",
+      "state": "broken",
+      "stateText": "not built",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/pipeline/10_niche/NEXT_SESSION.md"
+      ],
+      "inp": "niche config",
+      "out": "per-niche configs",
+      "run": "—",
+      "issues": [
+        "research again first"
+      ]
+    },
+    {
+      "name": "S– Orchestrator fr.sh / flow.sh",
+      "does": "Old one-command runners",
+      "state": "old",
+      "stateText": "retired 12-02",
+      "files": [
+        "/mnt/d/$JJFAD/WORK/fr.sh",
+        "/mnt/d/$JJFAD/WORK/flow.sh"
+      ],
+      "inp": "—",
+      "out": "—",
+      "run": "use tools/new_video.sh",
+      "issues": []
+    }
+  ]
+}

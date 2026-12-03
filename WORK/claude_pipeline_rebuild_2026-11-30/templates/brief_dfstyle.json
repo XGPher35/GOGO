@@ -1,0 +1,316 @@
+{
+ "_README": "Template for a DF-style Short (tools/new_video.sh copies it). Beats are MOVES from moves/library.json: pick a move per beat, fill its slots (assets, words, verbatim text), set the shot spec, and use \"tweak\" only for asset-specific framing (anchorX/anchorY/crop/clipIn) or a variant. Replace every CAPS placeholder and WORD# (indices from words.json); choose ONE value in each a|b|c list. Roles: H1 H2 H3 CONTEXT BELIEF ANSWER TURN PAYOFF LOOP; split a role into more beats for pace (DF changes the picture every ~1.1 s). Never repeat a non-cut base entrance on consecutive beats (see each move's baseEntrance). Hand-write \"layers\" (instead of \"move\") only for something no move covers. How a move expands: compare plans/diavolo_moves/brief.json with plans/diavolo_punishment/brief.json, or read plans/bucciarati_dfstyle/brief.json (old style, every layer written out). See PIPELINE_new_video.md step 9.",
+ "slug": "SLUG",
+ "styleFamily": "dfdaily(killer-mask)",
+ "publicDir": "ABS_PATH/plans/SLUG/public",
+ "vo": "plans/SLUG/vo.wav",
+ "words": "words_trimmed.json",
+ "fps": 30,
+ "tailSeconds": 0.0,
+ "speed": 1.1,
+ "musicGain": 0.078,
+ "closeFinalPause": true,
+ "defaultCredit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "filled by tools/trim_and_mix.py"
+ },
+ "thumbnail": {
+  "src": "images/THUMB.jpg",
+  "frames": 0,
+  "clock": "output",
+  "text": [
+   "LINE ONE",
+   "LINE TWO?"
+  ],
+  "fontSize": 120,
+  "textCenterY": 1120,
+  "objectPosition": "50% 50%",
+  "_note": "frames 0 = no thumbnail frames at the end of the video (creator 2026-12-03: custom thumbnails upload fine on the phone). Make the thumbnail separately: make_thumb.py with a REAL ARAKI PHOTO + a 2-3 word feeling question (F28)."
+ },
+ "creditLine": "Araki · SOURCE (DATE) · fan translation",
+ "captions": {
+  "styleFrom": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/kq/plan.json",
+  "introLastWord": -1,
+  "case": "lower",
+  "keepPunctuation": true,
+  "red": [],
+  "styleOverride": {
+   "baselineY": 1000,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "wordScale": {
+    "punishment": 0.9,
+    "appreciable": 0.85,
+    "affirming": 0.9,
+    "no.": 1.5,
+    "cruel,": 1.3,
+    "forever,": 1.2,
+    "up.": 1.4,
+    "evil": 1.25,
+    "deserved": 1.1
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "highlight": [
+   "KEYWORD"
+  ]
+ },
+ "captionFixes": {},
+ "strips": [],
+ "accents": [],
+ "sfxPlan": [
+  {
+   "file": "awkward-moment.mp3",
+   "atZero": true,
+   "gain": 0.75
+  }
+ ],
+ "autoWhoosh": true,
+ "noWhoosh": [
+  "b00"
+ ],
+ "clipProvenance": {
+  "CLIP": "source file + in/out seconds"
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "role": "H1",
+   "startWord": 0,
+   "why": "H1 \"When Araki was asked\": ONE flashy MOVING clip at the camera; slides up, then accelerating zoom over its blurred copy",
+   "move": "h1.card-slide-zoom",
+   "fill": {
+    "clip": "video/HOOK_CLIP.mp4"
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "optional",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "medium"
+   }
+  },
+  {
+   "id": "b01",
+   "role": "H2",
+   "startWord": "WORD#",
+   "why": "H2 the subject: glitch reveal (tools/fx.sh glitch) + glitch sound",
+   "move": "h2.glitch-reveal",
+   "fill": {
+    "clip": "video/SUBJECT_glitch.mp4"
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up"
+   }
+  },
+  {
+   "id": "b02",
+   "role": "H3",
+   "startWord": "WORD#",
+   "why": "H3 \"his answer was\": Araki red flash (tools/fx.sh redflash) + white build + whoosh/impact. Optional GIF: move [\"h3.author-redflash\", \"card.gif\"] + fill gif/gifWord",
+   "move": "h3.author-redflash",
+   "fill": {
+    "author": "video/araki_flash.mp4"
+   },
+   "shot": {
+    "who": "Araki",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up"
+   }
+  },
+  {
+   "id": "b03",
+   "role": "CONTEXT",
+   "startWord": "WORD#",
+   "why": "CONTEXT \"Now, …\": setup fact; push. Repeated/listed events: body.montage",
+   "move": "body.push",
+   "fill": {
+    "clip": "video/CONTEXT_CLIP.mp4"
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "b04",
+   "role": "BELIEF",
+   "startWord": "WORD#",
+   "why": "BELIEF \"fans think…\": clip + meme GIF card (bottom) popping on its word",
+   "move": [
+    "body.whip-pan",
+    "card.gif"
+   ],
+   "fill": {
+    "clip": "video/BELIEF_CLIP.mp4",
+    "dir": "left",
+    "gif": "video/gif_BELIEF.mp4",
+    "gifWord": "WORD#"
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up|medium",
+    "cards": [
+     {
+      "face": "none",
+      "framing": "panel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b05",
+   "role": "ANSWER",
+   "startWord": "WORD#",
+   "why": "ANSWER \"But at <source>…\": Araki + source bar",
+   "move": [
+    "body.zoom-blur",
+    "strip.source"
+   ],
+   "fill": {
+    "clip": "video/araki_wide.mp4",
+    "source": "VENUE, DATE · Q&A (fan translation)"
+   },
+   "shot": {
+    "who": "Araki",
+    "face": "required",
+    "expression": "neutral",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "b06",
+   "role": "ANSWER",
+   "startWord": "WORD#",
+   "why": "ANSWER Araki's words: dim bg + tilted card + subtitle bar with the VERBATIM quote (quotes.csv). Long quote: follow with answer.dim-under-quote beats and set quoteTo",
+   "move": "answer.quote-tilt",
+   "fill": {
+    "bg": "video/ANSWER_BG.mp4",
+    "card": "video/araki_close.mp4",
+    "quote": "“VERBATIM QUOTE from quotes.csv”",
+    "quoteCredit": "Araki · SOURCE",
+    "quoteFrom": "WORD#"
+   },
+   "tweak": {
+    "layers": [
+     null,
+     {
+      "crop": [
+       300,
+       40,
+       1280,
+       720
+      ]
+     }
+    ]
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up|medium",
+    "cards": [
+     {
+      "who": "Araki",
+      "expression": "neutral"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b07",
+   "role": "TURN",
+   "startWord": "WORD#",
+   "why": "TURN \"And the craziest part\": high-energy clip, zoom-blur (riser lands here once sfx/riser exists)",
+   "move": "body.zoom-blur",
+   "fill": {
+    "clip": "video/TURN_CLIP.mp4"
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "b08",
+   "role": "PAYOFF",
+   "startWord": "WORD#",
+   "why": "PAYOFF punchline: clip + GIF card rising on the punch word",
+   "move": [
+    "body.whip-pan",
+    "card.gif"
+   ],
+   "fill": {
+    "clip": "video/PAYOFF_CLIP.mp4",
+    "dir": "right",
+    "gif": "video/gif_PAYOFF.mp4",
+    "gifWord": "WORD#"
+   },
+   "tweak": {
+    "layers": [
+     null,
+     {
+      "heroWidthFrac": 0.75,
+      "anchorY": 0.72,
+      "entrance": {
+       "type": "rise"
+      }
+     }
+    ]
+   },
+   "shot": {
+    "who": "WHO",
+    "face": "required",
+    "expression": "smug|shocked|frightened|angry|neutral",
+    "framing": "close-up|medium",
+    "cards": [
+     {
+      "face": "none",
+      "framing": "panel"
+     }
+    ]
+   }
+  }
+ ],
+ "_sfxPlanNote": "Moves add their own sounds (glitch on H2, impact on H3, pop on GIF cards, riser on the first TURN beat, rewind on LOOP). Add extra cues here only for word hits, e.g. {\"category\": \"pop\", \"word\": N, \"gain\": 0.55} on \"no.\".",
+ "variants": {
+  "hookOrder": "default",
+  "gifCount": "GIF_COUNT (number of card.gif uses)"
+ }
+}

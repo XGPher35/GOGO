@@ -1,0 +1,132 @@
+{
+  "_doc": "Single source of truth for project paths. Paths are relative to the project root unless absolute. The root is found by WORK/fr_paths.py (env FR_ROOT, else the parent of WORK/). Change a path here, not in scripts. Readable by any tool: python3 WORK/fr_paths.py prints everything resolved.",
+  "root_hint": "/mnt/d/$JJFAD",
+  "dirs": {
+    "work": "WORK",
+    "library": "library",
+    "catalog": "catalog",
+    "text": "library/text",
+    "proxies": "library/proxies",
+    "inbox": "library/_inbox",
+    "anime": "library/sources/anime",
+    "youtube": "library/sources/youtube",
+    "audio": "library/audio",
+    "vo": "library/audio/vo",
+    "demand": "catalog/demand",
+    "scenes": "catalog/scenes",
+    "retention": "catalog/retention",
+    "trash": "_trash",
+    "exports": "All vids",
+    "projects": "projects",
+    "fr": "WORK/fr",
+    "prompts": "WORK/prompts",
+    "pipeline": "WORK/pipeline",
+    "research_tools": "WORK/research_tools",
+    "clipper": "WORK/pipeline/05_clips",
+    "video_research": "WORK/video_research",
+    "short_pilot": "WORK/short_pilot",
+    "competitor_scrape": "WORK/research_tools/competitor_scrape",
+    "competitor_depth": "WORK/research_tools/competitor_depth",
+    "competitor_videos": "WORK/research_tools/competitor_videos",
+    "scraper": "WORK/research_tools/script_scraper_robust_v2/script_scraper_robust",
+    "competitors_out": "catalog/competitors"
+  },
+  "external": {
+    "cold": "/home/arjit/jjfad_cold",
+    "venv": "/home/arjit/.venvs/jjfad",
+    "python": "/home/arjit/.venvs/jjfad/bin/python",
+    "secrets": "~/.config/jjfad",
+    "mt_model": "~/.cache/jjfad_mt/nllb600_ct2"
+  },
+  "files": {
+    "log": "WORK/log.md",
+    "fr_scripts": "WORK/ALL_FR_SCRIPTS.txt",
+    "fr_stats": "WORK/FR.md",
+    "araki_index_pdf": "WORK/Araki_JoJo_Searchable_Source_Index_2026-11-10.pdf",
+    "source_manifest": "WORK/handoffs/FR_Source_Library_Handoff_2026-11-20/FR_Source_Manifest_2026-11-20.csv",
+    "topic_lifts": "WORK/pipeline/07_analytics/topic_lifts.json",
+    "generate_voice": "WORK/remotion_kira/tools/generate_voice.py",
+    "moves_log": "catalog/moves.csv",
+    "gogo_map": "All vids/GOGO_name_number_map.csv",
+    "runbook": "WORK/RUNBOOK.md",
+    "state": "WORK/STATE.md",
+    "modules": "WORK/MODULES.md",
+    "index": "WORK/INDEX.md",
+    "script_audit_rules": "WORK/script_audit_rules.md",
+    "channels_json": "WORK/pipeline/02_ideas/feeds/channels.json",
+    "characters_json": "WORK/pipeline/02_ideas/characters.json"
+  },
+  "modules": {
+    "1": {
+      "name": "sources",
+      "dirs": [
+        "WORK/pipeline/01_sources"
+      ]
+    },
+    "2": {
+      "name": "ideas",
+      "dirs": [
+        "WORK/pipeline/02_ideas"
+      ]
+    },
+    "3": {
+      "name": "script",
+      "dirs": [
+        "WORK/pipeline/03_script",
+        "WORK/rulebook"
+      ]
+    },
+    "4": {
+      "name": "voice",
+      "dirs": [
+        "WORK/voice"
+      ]
+    },
+    "5": {
+      "name": "clips",
+      "dirs": [
+        "WORK/storage",
+        "WORK/pipeline/05_clips"
+      ]
+    },
+    "6": {
+      "name": "edit",
+      "dirs": [
+        "WORK/remotion_johnny_gyro",
+        "WORK/remotion_kira",
+        "WORK/remotion_kumano",
+        "WORK/remotion_rohan_happy_ending"
+      ]
+    },
+    "7": {
+      "name": "analytics",
+      "dirs": [
+        "WORK/pipeline/07_analytics"
+      ]
+    },
+    "8": {
+      "name": "storage",
+      "dirs": [
+        "WORK/storage"
+      ]
+    },
+    "9": {
+      "name": "rulebook",
+      "dirs": [
+        "WORK/rulebook"
+      ]
+    },
+    "10": {
+      "name": "niche",
+      "dirs": [
+        "WORK/pipeline/10_niche"
+      ]
+    },
+    "orchestrator": {
+      "name": "orchestrator",
+      "dirs": [
+        "WORK/fr"
+      ]
+    }
+  }
+}

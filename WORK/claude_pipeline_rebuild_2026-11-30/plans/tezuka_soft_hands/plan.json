@@ -1,0 +1,2955 @@
+{
+ "schemaVersion": "fermi-plan/1",
+ "slug": "tezuka_soft_hands",
+ "styleFamily": "dfdaily(killer-mask)",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "sourceFrames": 962,
+ "speed": 1.1,
+ "outputFrames": 875,
+ "publicDir": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "tools/trim_and_mix.py: 11 segments, pauses ≤0.2s, voice-only 1.1x, music x0.078 from 1.95 s, 14 SFX, loudnorm -11.5"
+ },
+ "wordTimings": {
+  "src": "plans/tezuka_soft_hands/words_trimmed.json",
+  "count": 121,
+  "clock": "seconds at 1.0x -> frames round(s*fps)"
+ },
+ "thumbnail": {
+  "src": "images/tezuka_1951.jpg",
+  "frames": 0,
+  "clock": "output",
+  "text": [
+   "SOFT",
+   "HANDS?"
+  ],
+  "fontSize": 120,
+  "textCenterY": 1120,
+  "objectPosition": "50% 50%",
+  "_note": "frames 0 = no thumbnail frames at the end of the video (creator 2026-12-03: custom thumbnails upload fine on the phone). Make the thumbnail separately: make_thumb.py with a REAL ARAKI PHOTO + a 2-3 word feeling question (F28).",
+  "fromFrame": 875,
+  "toFrame": 875
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "role": "H1",
+   "wordStart": 0,
+   "wordEnd": 4,
+   "text": "When Araki wrote about shaking",
+   "from": 0,
+   "to": 31,
+   "hook": true,
+   "layers": [
+    {
+     "id": "b00.base0",
+     "z": 1,
+     "track": "base",
+     "from": 0,
+     "to": 31,
+     "asset": {
+      "id": "araki_kq_portrait",
+      "src": "images/araki_kq_portrait.png",
+      "kind": "image",
+      "mediaW": 620,
+      "mediaH": 783,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.1,
+      "scaleTo": 1.2,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 31,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 14,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "DF: blurred copy of the card behind it",
+       "from": 0,
+       "to": 90
+      }
+     ]
+    },
+    {
+     "id": "b00.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 0,
+     "to": 31,
+     "asset": {
+      "id": "araki_kq_portrait",
+      "src": "images/araki_kq_portrait.png",
+      "kind": "image",
+      "mediaW": 620,
+      "mediaH": 783,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "slide-up",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.65,
+      "scaleTo": 4.0,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeIn",
+      "holdFrames": 5
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 31,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "hook 'When Araki wrote about shaking': the Araki desk portrait used in the KQ intro (creator 12-03)",
+   "move": "h1.card-slide-zoom",
+   "shot": {
+    "face": "optional",
+    "framing": "medium",
+    "note": "motion matters more than the face here",
+    "move": "h1.card-slide-zoom",
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b01",
+   "role": "H3",
+   "wordStart": 5,
+   "wordEnd": 7,
+   "text": "Osamu Tezuka's hand,",
+   "from": 31,
+   "to": 70,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b01.base0",
+     "z": 1,
+     "track": "base",
+     "from": 31,
+     "to": 70,
+     "asset": {
+      "id": "araki_kq_portrait",
+      "src": "images/araki_kq_portrait.png",
+      "kind": "image",
+      "mediaW": 620,
+      "mediaH": 783,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 70,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 10,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "blurred bg behind the Tezuka pop",
+       "from": 31,
+       "to": 271
+      }
+     ]
+    },
+    {
+     "id": "b01.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 31,
+     "to": 70,
+     "asset": {
+      "id": "tezuka_1951",
+      "src": "images/tezuka_1951.jpg",
+      "kind": "image",
+      "mediaW": 595,
+      "mediaH": 508,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.85,
+      "anchorX": 0.5,
+      "anchorY": 0.25,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.98,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 70,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'Osamu Tezuka's hand,': Tezuka's photo POPS in (pop sound) over the blurred Araki portrait",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Araki",
+    "expression": "neutral",
+    "cards": [
+     {
+      "face": "required",
+      "framing": "close-up|medium",
+      "move": "card.center-inset",
+      "who": "Osamu Tezuka (photo)",
+      "expression": "smug"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b01b",
+   "role": "H3",
+   "wordStart": 8,
+   "wordEnd": 11,
+   "text": "his conclusion wasn't what",
+   "from": 70,
+   "to": 101,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b01b.base0",
+     "z": 1,
+     "track": "base",
+     "from": 70,
+     "to": 101,
+     "asset": {
+      "id": "araki_close",
+      "src": "video/araki_close.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 101,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'his conclusion wasn't': Araki close (no sound; replaces the red-flash move, which carried an impact hit)",
+   "move": "body.zoom-blur",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.zoom-blur",
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b02",
+   "role": "H2",
+   "wordStart": 12,
+   "wordEnd": 14,
+   "text": "Gyro fans expect.",
+   "from": 101,
+   "to": 134,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b02.base0",
+     "z": 1,
+     "track": "base",
+     "from": 101,
+     "to": 134,
+     "asset": {
+      "id": "gyro_face",
+      "src": "video/gyro_face.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 864,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 134,
+      "direction": "up"
+     },
+     "bg": []
+    }
+   ],
+   "why": "'what Gyro fans expect.' (bamboo-free; Gyro named): Gyro close",
+   "move": "body.cut",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Gyro",
+    "expression": "smug"
+   }
+  },
+  {
+   "id": "b03",
+   "role": "CONTEXT",
+   "wordStart": 15,
+   "wordEnd": 18,
+   "text": "It was late 1980,",
+   "from": 134,
+   "to": 167,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b03.base0",
+     "z": 1,
+     "track": "base",
+     "from": 134,
+     "to": 167,
+     "asset": {
+      "id": "drawing_undo",
+      "src": "video/drawing_undo.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.2,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.3,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 167,
+      "direction": "left"
+     },
+     "bg": []
+    }
+   ],
+   "why": "'It was late 1980,': Araki drawing",
+   "move": "body.push",
+   "shot": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "move": "body.push",
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b04",
+   "role": "CONTEXT",
+   "wordStart": 19,
+   "wordEnd": 28,
+   "text": "the same year Araki was runner-up for the Tezuka Award.",
+   "from": 167,
+   "to": 240,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b04.base0",
+     "z": 1,
+     "track": "base",
+     "from": 167,
+     "to": 240,
+     "asset": {
+      "id": "araki_desk",
+      "src": "video/araki_desk.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.2,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.3,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "left",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 240,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 10,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "blurred bg behind the runner-up page",
+       "from": 167,
+       "to": 407
+      }
+     ]
+    },
+    {
+     "id": "b04.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 197,
+     "to": 240,
+     "asset": {
+      "id": "runner_up_card_en",
+      "src": "images/runner_up_card_en.png",
+      "kind": "image",
+      "mediaW": 1100,
+      "mediaH": 1180,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.7,
+      "anchorX": 0.5,
+      "anchorY": 0.24,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.98,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 240,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'runner-up for the Tezuka Award.': English card (1980 TEZUKA AWARD / RUNNER-UP / Poker Under Arms art, Japanese text cropped out) POPS in on 'runner-up'",
+   "move": [
+    "body.whip-pan",
+    "card.center-inset"
+   ],
+   "shot": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "move": "body.whip-pan",
+    "who": "Araki",
+    "expression": "neutral",
+    "cards": [
+     {
+      "face": "required",
+      "framing": "close-up|medium",
+      "move": "card.center-inset",
+      "who": "Poker Under Arms title page",
+      "expression": "neutral"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b05",
+   "role": "ANSWER",
+   "wordStart": 29,
+   "wordEnd": 38,
+   "text": "He shook the hand of the god of manga himself,",
+   "from": 240,
+   "to": 308,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b05.base0",
+     "z": 1,
+     "track": "base",
+     "from": 240,
+     "to": 308,
+     "asset": {
+      "id": "tezuka_1951",
+      "src": "images/tezuka_1951.jpg",
+      "kind": "image",
+      "mediaW": 595,
+      "mediaH": 508,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.55,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 308,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'He shook the hand of the god of manga himself,': the Tezuka photo, framed on his hand",
+   "move": "body.zoom-blur",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.zoom-blur",
+    "who": "Osamu Tezuka (hand)",
+    "expression": "smug"
+   }
+  },
+  {
+   "id": "b06",
+   "role": "ANSWER",
+   "wordStart": 39,
+   "wordEnd": 43,
+   "text": "and his first thought was:",
+   "from": 308,
+   "to": 338,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b06.base0",
+     "z": 1,
+     "track": "base",
+     "from": 308,
+     "to": 338,
+     "asset": {
+      "id": "araki_close",
+      "src": "video/araki_close.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 338,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'and his first thought was:': Araki close",
+   "move": "body.cut",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b07",
+   "role": "ANSWER",
+   "wordStart": 44,
+   "wordEnd": 53,
+   "text": "Wow, a manga artist's hand is so soft and fluffy!",
+   "from": 338,
+   "to": 418,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b07.base0",
+     "z": 1,
+     "track": "base",
+     "from": 338,
+     "to": 418,
+     "asset": {
+      "id": "speed_lines",
+      "src": "video/speed_lines.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 418,
+      "direction": "up"
+     },
+     "bg": []
+    },
+    {
+     "id": "b07.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 359,
+     "to": 418,
+     "asset": {
+      "id": "gif_squish",
+      "src": "video/gif_squish.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 270,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.84,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.3,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.98,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 418,
+      "direction": "up"
+     },
+     "bg": []
+    }
+   ],
+   "why": "'Wow, a manga artist's hand is so soft and fluffy!' (shake on 'fluffy!'): SQUISHY-toy GIF (hands squeezing) centred over speed lines (no quote strip here: ONE thing on screen, like the hits; 12-03 analysis)",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "shot": {
+    "face": "none",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "speed lines",
+    "expression": "neutral",
+    "cards": [
+     {
+      "face": "required",
+      "framing": "close-up|medium",
+      "move": "card.center-inset",
+      "who": "squishy toy in hands (GIF)",
+      "expression": "neutral"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "role": "CONTEXT",
+   "wordStart": 54,
+   "wordEnd": 63,
+   "text": "Later, he shook hands with Masutatsu Oyama, a karate master.",
+   "from": 418,
+   "to": 511,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b08.base0",
+     "z": 1,
+     "track": "base",
+     "from": 418,
+     "to": 511,
+     "asset": {
+      "id": "oyama",
+      "src": "images/oyama.jpg",
+      "kind": "image",
+      "mediaW": 827,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 511,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'Later, he shook hands with Masutatsu Oyama, a karate master.' (bamboo on 'Oyama,'): real photo of Oyama striking",
+   "move": "body.push",
+   "shot": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "move": "body.push",
+    "who": "Masutatsu Oyama (photo)",
+    "expression": "angry"
+   }
+  },
+  {
+   "id": "b09",
+   "role": "ANSWER",
+   "wordStart": 64,
+   "wordEnd": 76,
+   "text": "Again: Whoa! So he actually smashes bottles and stuff with these soft hands.",
+   "from": 511,
+   "to": 622,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b09.base0",
+     "z": 1,
+     "track": "base",
+     "from": 511,
+     "to": 622,
+     "asset": {
+      "id": "oyama",
+      "src": "images/oyama.jpg",
+      "kind": "image",
+      "mediaW": 827,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 622,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 10,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "blurred Oyama behind the bottle crop",
+       "from": 511,
+       "to": 751
+      }
+     ]
+    },
+    {
+     "id": "b09.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 557,
+     "to": 622,
+     "asset": {
+      "id": "gif_bottle_smash",
+      "src": "video/gif_bottle_smash.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 270,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.9,
+      "anchorX": 0.5,
+      "anchorY": 0.28,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.98,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 622,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'So he actually smashes bottles…': slow-mo glass-shatter GIF (Giphy XF4wJscM7BBjYyGept) POPS in on 'smashes' over the blurred Oyama photo",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "shot": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Masutatsu Oyama (photo)",
+    "expression": "angry",
+    "cards": [
+     {
+      "face": "required",
+      "framing": "close-up|medium",
+      "move": "card.center-inset",
+      "who": "glass bottle shattering (GIF)",
+      "expression": "neutral"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b10",
+   "role": "TURN",
+   "wordStart": 77,
+   "wordEnd": 86,
+   "text": "So Araki decided that all experts must have soft hands.",
+   "from": 622,
+   "to": 715,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b10.base0",
+     "z": 1,
+     "track": "base",
+     "from": 622,
+     "to": 715,
+     "asset": {
+      "id": "araki_wide",
+      "src": "video/araki_wide.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 715,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'So Araki decided that all experts must have soft hands.' (flash on 'experts'): Araki wide, deadpan",
+   "move": "body.cut",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b11",
+   "role": "TURN",
+   "wordStart": 87,
+   "wordEnd": 90,
+   "text": "And the craziest part?",
+   "from": 715,
+   "to": 745,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b11.base0",
+     "z": 1,
+     "track": "base",
+     "from": 715,
+     "to": 745,
+     "asset": {
+      "id": "gyro_eyes_wide",
+      "src": "video/gyro_eyes_wide.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.002,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.86,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 745,
+      "direction": "up"
+     },
+     "bg": []
+    }
+   ],
+   "why": "'And the craziest part?': Gyro's eyes wide",
+   "move": "body.zoom-blur",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.zoom-blur",
+    "who": "Gyro",
+    "expression": "shocked"
+   }
+  },
+  {
+   "id": "b12",
+   "role": "CONTEXT",
+   "wordStart": 91,
+   "wordEnd": 99,
+   "text": "He wrote this in a Steel Ball Run volume.",
+   "from": 745,
+   "to": 804,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b12.base0",
+     "z": 1,
+     "track": "base",
+     "from": 745,
+     "to": 804,
+     "asset": {
+      "id": "ep1_race_start",
+      "src": "video/ep1_race_start.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.002292,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 804,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'He wrote this in a Steel Ball Run volume.': the race start",
+   "move": "body.push",
+   "shot": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "move": "body.push",
+    "who": "SBR race start",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b13",
+   "role": "ANSWER",
+   "wordStart": 100,
+   "wordEnd": 108,
+   "text": "Nobody has ever told Araki he has soft hands.",
+   "from": 804,
+   "to": 870,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b13.base0",
+     "z": 1,
+     "track": "base",
+     "from": 804,
+     "to": 870,
+     "asset": {
+      "id": "araki_overhead",
+      "src": "video/araki_overhead.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.6,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 870,
+      "direction": "right"
+     },
+     "bg": []
+    }
+   ],
+   "why": "'Nobody has ever told Araki he has soft hands.': Araki overhead at the desk",
+   "move": "body.cut",
+   "shot": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b14",
+   "role": "PAYOFF",
+   "wordStart": 109,
+   "wordEnd": 115,
+   "text": "But he's sure that Gyro's hands are",
+   "from": 870,
+   "to": 913,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b14.base0",
+     "z": 1,
+     "track": "base",
+     "from": 870,
+     "to": 913,
+     "asset": {
+      "id": "trailer_gyro_balls",
+      "src": "video/trailer_gyro_balls.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.002,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "right",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 913,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'But he's sure that Gyro's hands' (bamboo on 'Gyro's'): Gyro holding his steel balls; quote strip q3",
+   "move": "body.whip-pan",
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.whip-pan",
+    "who": "Gyro (hands with steel balls)",
+    "expression": "smug"
+   }
+  },
+  {
+   "id": "b15",
+   "role": "PAYOFF",
+   "wordStart": 116,
+   "wordEnd": 120,
+   "text": "very soft and fluffy. So,",
+   "from": 913,
+   "to": 963,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b15.base0",
+     "z": 1,
+     "track": "base",
+     "from": 913,
+     "to": 963,
+     "asset": {
+      "id": "twixtor_gyro_point",
+      "src": "video/twixtor_gyro_point.mp4",
+      "kind": "video",
+      "mediaW": 3840,
+      "mediaH": 2160,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 963,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 10,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "blurred Gyro behind the squish callback",
+       "from": 913,
+       "to": 1153
+      }
+     ]
+    },
+    {
+     "id": "b15.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 921,
+     "to": 963,
+     "asset": {
+      "id": "gif_squish",
+      "src": "video/gif_squish.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 270,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.84,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.8,
+      "anchorX": 0.5,
+      "anchorY": 0.3,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.98,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 963,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'are very soft and fluffy. So,' (shake on 'fluffy.'): squishy GIF callback centred over Gyro's hands (blurred), held to the end",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "shot": {
+    "face": "required",
+    "framing": "close-up|medium",
+    "move": "body.cut",
+    "who": "Gyro (hands)",
+    "expression": "smug",
+    "cards": [
+     {
+      "face": "required",
+      "framing": "close-up|medium",
+      "move": "card.center-inset",
+      "who": "squishy toy in hands (GIF)",
+      "expression": "neutral"
+     }
+    ]
+   }
+  }
+ ],
+ "captions": {
+  "source": "plans/tezuka_soft_hands/words_trimmed.json",
+  "style": {
+   "baselineY": 1000,
+   "centerX": 540,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "intro": {
+    "font": "Montserrat",
+    "weight": 900,
+    "italic": true,
+    "size": 118,
+    "scaleX": 0.84,
+    "letterSpacing": 0,
+    "stroke": 16,
+    "baselineY": 990,
+    "colors": {
+     "yellow": "#F0E400",
+     "red": "#EC1C1C"
+    }
+   },
+   "wordScale": {
+    "conclusion": 0.85,
+    "runner-up": 0.8,
+    "masutatsu": 0.8,
+    "actually": 0.9,
+    "craziest": 0.9,
+    "tezuka's": 0.9,
+    "fluffy!": 1.2,
+    "fluffy.": 1.3,
+    "experts": 1.1
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "words": [
+   {
+    "i": 0,
+    "text": "when",
+    "from": 0,
+    "to": 3,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 1,
+    "text": "araki",
+    "from": 3,
+    "to": 13,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 2,
+    "text": "wrote",
+    "from": 13,
+    "to": 17,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 3,
+    "text": "about",
+    "from": 17,
+    "to": 23,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 4,
+    "text": "shaking",
+    "from": 23,
+    "to": 31,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 5,
+    "text": "osamu",
+    "from": 31,
+    "to": 44,
+    "style": "body",
+    "color": "#FF3B30",
+    "pop": false
+   },
+   {
+    "i": 6,
+    "text": "tezuka's",
+    "from": 44,
+    "to": 58,
+    "style": "body",
+    "color": "#FF3B30",
+    "pop": false
+   },
+   {
+    "i": 7,
+    "text": "hand,",
+    "from": 58,
+    "to": 70,
+    "style": "body",
+    "color": "#FF3B30",
+    "pop": false
+   },
+   {
+    "i": 8,
+    "text": "his",
+    "from": 70,
+    "to": 72,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 9,
+    "text": "conclusion",
+    "from": 72,
+    "to": 83,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 10,
+    "text": "wasn't",
+    "from": 83,
+    "to": 97,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 11,
+    "text": "what",
+    "from": 97,
+    "to": 101,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 12,
+    "text": "gyro",
+    "from": 101,
+    "to": 109,
+    "style": "body",
+    "color": "#FF3B30",
+    "pop": false
+   },
+   {
+    "i": 13,
+    "text": "fans",
+    "from": 109,
+    "to": 115,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 14,
+    "text": "expect.",
+    "from": 115,
+    "to": 134,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 15,
+    "text": "it",
+    "from": 134,
+    "to": 137,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 16,
+    "text": "was",
+    "from": 137,
+    "to": 140,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 17,
+    "text": "late",
+    "from": 140,
+    "to": 144,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 18,
+    "text": "1980,",
+    "from": 144,
+    "to": 167,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 19,
+    "text": "the",
+    "from": 167,
+    "to": 169,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 20,
+    "text": "same",
+    "from": 169,
+    "to": 175,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 21,
+    "text": "year",
+    "from": 175,
+    "to": 179,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 22,
+    "text": "araki",
+    "from": 179,
+    "to": 191,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 23,
+    "text": "was",
+    "from": 191,
+    "to": 197,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 24,
+    "text": "runner-up",
+    "from": 197,
+    "to": 208,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 25,
+    "text": "for",
+    "from": 208,
+    "to": 212,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 26,
+    "text": "the",
+    "from": 212,
+    "to": 214,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 27,
+    "text": "tezuka",
+    "from": 214,
+    "to": 223,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 28,
+    "text": "award.",
+    "from": 223,
+    "to": 240,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 29,
+    "text": "he",
+    "from": 240,
+    "to": 246,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 30,
+    "text": "shook",
+    "from": 246,
+    "to": 250,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 31,
+    "text": "the",
+    "from": 250,
+    "to": 256,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 32,
+    "text": "hand",
+    "from": 256,
+    "to": 262,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 33,
+    "text": "of",
+    "from": 262,
+    "to": 267,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 34,
+    "text": "the",
+    "from": 267,
+    "to": 270,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 35,
+    "text": "god",
+    "from": 270,
+    "to": 276,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 36,
+    "text": "of",
+    "from": 276,
+    "to": 281,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 37,
+    "text": "manga",
+    "from": 281,
+    "to": 287,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 38,
+    "text": "himself,",
+    "from": 287,
+    "to": 308,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 39,
+    "text": "and",
+    "from": 308,
+    "to": 310,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 40,
+    "text": "his",
+    "from": 310,
+    "to": 313,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 41,
+    "text": "first",
+    "from": 313,
+    "to": 318,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 42,
+    "text": "thought",
+    "from": 318,
+    "to": 323,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 43,
+    "text": "was:",
+    "from": 323,
+    "to": 338,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 44,
+    "text": "wow,",
+    "from": 338,
+    "to": 350,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 45,
+    "text": "a",
+    "from": 350,
+    "to": 352,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 46,
+    "text": "manga",
+    "from": 352,
+    "to": 358,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 47,
+    "text": "artist's",
+    "from": 358,
+    "to": 371,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 48,
+    "text": "hand",
+    "from": 371,
+    "to": 377,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 49,
+    "text": "is",
+    "from": 377,
+    "to": 381,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 50,
+    "text": "so",
+    "from": 381,
+    "to": 386,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 51,
+    "text": "soft",
+    "from": 386,
+    "to": 395,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 52,
+    "text": "and",
+    "from": 395,
+    "to": 400,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 53,
+    "text": "fluffy!",
+    "from": 400,
+    "to": 418,
+    "style": "body",
+    "color": "#FFD600",
+    "pop": false
+   },
+   {
+    "i": 54,
+    "text": "later,",
+    "from": 418,
+    "to": 430,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 55,
+    "text": "he",
+    "from": 430,
+    "to": 434,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 56,
+    "text": "shook",
+    "from": 434,
+    "to": 439,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 57,
+    "text": "hands",
+    "from": 439,
+    "to": 445,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 58,
+    "text": "with",
+    "from": 445,
+    "to": 451,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 59,
+    "text": "masutatsu",
+    "from": 451,
+    "to": 466,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 60,
+    "text": "oyama,",
+    "from": 466,
+    "to": 485,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 61,
+    "text": "a",
+    "from": 485,
+    "to": 487,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 62,
+    "text": "karate",
+    "from": 487,
+    "to": 494,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 63,
+    "text": "master.",
+    "from": 494,
+    "to": 511,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 64,
+    "text": "again:",
+    "from": 511,
+    "to": 525,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 65,
+    "text": "whoa!",
+    "from": 525,
+    "to": 542,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 66,
+    "text": "so",
+    "from": 542,
+    "to": 548,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 67,
+    "text": "he",
+    "from": 548,
+    "to": 550,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 68,
+    "text": "actually",
+    "from": 550,
+    "to": 556,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 69,
+    "text": "smashes",
+    "from": 556,
+    "to": 568,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 70,
+    "text": "bottles",
+    "from": 568,
+    "to": 579,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 71,
+    "text": "and",
+    "from": 579,
+    "to": 584,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 72,
+    "text": "stuff",
+    "from": 584,
+    "to": 590,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 73,
+    "text": "with",
+    "from": 590,
+    "to": 594,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 74,
+    "text": "these",
+    "from": 594,
+    "to": 597,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 75,
+    "text": "soft",
+    "from": 597,
+    "to": 605,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 76,
+    "text": "hands.",
+    "from": 605,
+    "to": 622,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 77,
+    "text": "so",
+    "from": 622,
+    "to": 628,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 78,
+    "text": "araki",
+    "from": 628,
+    "to": 637,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 79,
+    "text": "decided",
+    "from": 637,
+    "to": 645,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 80,
+    "text": "that",
+    "from": 645,
+    "to": 652,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 81,
+    "text": "all",
+    "from": 652,
+    "to": 659,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 82,
+    "text": "experts",
+    "from": 659,
+    "to": 673,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 83,
+    "text": "must",
+    "from": 673,
+    "to": 682,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 84,
+    "text": "have",
+    "from": 682,
+    "to": 690,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 85,
+    "text": "soft",
+    "from": 690,
+    "to": 698,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 86,
+    "text": "hands.",
+    "from": 698,
+    "to": 715,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 87,
+    "text": "and",
+    "from": 715,
+    "to": 718,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 88,
+    "text": "the",
+    "from": 718,
+    "to": 721,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 89,
+    "text": "craziest",
+    "from": 721,
+    "to": 728,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 90,
+    "text": "part?",
+    "from": 728,
+    "to": 745,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 91,
+    "text": "he",
+    "from": 745,
+    "to": 748,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 92,
+    "text": "wrote",
+    "from": 748,
+    "to": 752,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 93,
+    "text": "this",
+    "from": 752,
+    "to": 757,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 94,
+    "text": "in",
+    "from": 757,
+    "to": 761,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 95,
+    "text": "a",
+    "from": 761,
+    "to": 764,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 96,
+    "text": "steel",
+    "from": 764,
+    "to": 770,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 97,
+    "text": "ball",
+    "from": 770,
+    "to": 776,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 98,
+    "text": "run",
+    "from": 776,
+    "to": 785,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 99,
+    "text": "volume.",
+    "from": 785,
+    "to": 804,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 100,
+    "text": "nobody",
+    "from": 804,
+    "to": 811,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 101,
+    "text": "has",
+    "from": 811,
+    "to": 815,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 102,
+    "text": "ever",
+    "from": 815,
+    "to": 819,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 103,
+    "text": "told",
+    "from": 819,
+    "to": 824,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 104,
+    "text": "araki",
+    "from": 824,
+    "to": 836,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 105,
+    "text": "he",
+    "from": 836,
+    "to": 842,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 106,
+    "text": "has",
+    "from": 842,
+    "to": 849,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 107,
+    "text": "soft",
+    "from": 849,
+    "to": 855,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 108,
+    "text": "hands.",
+    "from": 855,
+    "to": 870,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 109,
+    "text": "but",
+    "from": 870,
+    "to": 875,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 110,
+    "text": "he's",
+    "from": 875,
+    "to": 880,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 111,
+    "text": "sure",
+    "from": 880,
+    "to": 885,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 112,
+    "text": "that",
+    "from": 885,
+    "to": 890,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 113,
+    "text": "gyro's",
+    "from": 890,
+    "to": 904,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 114,
+    "text": "hands",
+    "from": 904,
+    "to": 908,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 115,
+    "text": "are",
+    "from": 908,
+    "to": 913,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 116,
+    "text": "very",
+    "from": 913,
+    "to": 921,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 117,
+    "text": "soft",
+    "from": 921,
+    "to": 930,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 118,
+    "text": "and",
+    "from": 930,
+    "to": 936,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 119,
+    "text": "fluffy.",
+    "from": 936,
+    "to": 946,
+    "style": "body",
+    "color": "#FF3B30",
+    "pop": false
+   },
+   {
+    "i": 120,
+    "text": "so,",
+    "from": 946,
+    "to": 963,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   }
+  ]
+ },
+ "strips": [
+  {
+   "id": "q3",
+   "kind": "quote",
+   "beatId": "b14",
+   "from": 870,
+   "to": 913,
+   "heading": "",
+   "text": "“...I'm sure that Gyro's hands are very soft and fluffy.”",
+   "credit": "Araki · Steel Ball Run Vol. 5 author's note · VIZ translation",
+   "highlightWords": [
+    "soft",
+    "fluffy.”"
+   ],
+   "x": 40,
+   "y": 1030,
+   "width": 1000,
+   "enterFrames": 6,
+   "exitFrames": 4
+  }
+ ],
+ "accents": [
+  {
+   "id": "acc00",
+   "frame": 400,
+   "kind": "shake",
+   "frames": 5,
+   "intensity": 7,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 400,
+    "peakSource": "word onset (no SFX track)",
+    "event": "'fluffy!' shake"
+   }
+  },
+  {
+   "id": "acc01",
+   "frame": 659,
+   "kind": "flash",
+   "frames": 6,
+   "intensity": 0.7,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 659,
+    "peakSource": "word onset (no SFX track)",
+    "event": "'experts' flash"
+   }
+  },
+  {
+   "id": "acc02",
+   "frame": 936,
+   "kind": "shake",
+   "frames": 6,
+   "intensity": 9,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 936,
+    "peakSource": "word onset (no SFX track)",
+    "event": "final 'fluffy.' shake"
+   }
+  }
+ ],
+ "creditLines": [
+  {
+   "from": 0,
+   "to": 962,
+   "text": "Araki · Steel Ball Run Vol. 5 author's note (VIZ) · Shueisha MANGA MILLION"
+  }
+ ],
+ "provenance": {
+  "compiler": "compile_simple.py",
+  "recipe": "dfdaily(killer-mask)",
+  "brief": "plans/tezuka_soft_hands/brief.json",
+  "inputs": [
+   {
+    "path": "plans/tezuka_soft_hands/brief.json",
+    "sha256": "84550a6b9f1c918f0c9721cee9b2c346c9fa11ff4bd1fce6a4ac3537c424e332"
+   },
+   {
+    "path": "plans/tezuka_soft_hands/words_trimmed.json",
+    "sha256": "23218c011a25a4ecb03f41d5524a3115e2dbfd5d85b6e5a8d7e2e13bfa7189ac"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/audio/mix.wav",
+    "sha256": "203612a9dd76afda4a6cee2fc890d176d0780388428b0560401db2ff5076671c"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/images/araki_kq_portrait.png",
+    "sha256": "b03cdc33aeaf62835328c9607fac8ec167038b130d08b026b9d8261e30c8afb6"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/images/oyama.jpg",
+    "sha256": "2fdfd58c32a34757a4889e0ba66d3af0c5784664275474eb685cee4646c08a88"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/images/runner_up_card_en.png",
+    "sha256": "eb771a44a20582b17e26f10f0a7c87a5dacdab23b7e138f0b2f532549c561ef5"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/images/tezuka_1951.jpg",
+    "sha256": "9423f005a1704e0da331fed21a11d400ef9b9b3100cc0db8c34ffbbba0df06b6"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/araki_close.mp4",
+    "sha256": "63b53b9e1086d48b7acd9fba890a7746caec514521c8946692047d8ce778722c"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/araki_desk.mp4",
+    "sha256": "bfb586ae7ffa184f98ccd3b4683bc646758539c633c8ed373c496c2f06e8829a"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/araki_overhead.mp4",
+    "sha256": "6aae64f149f263660fa95a5801ba0b6ab8bfd0c08d2ce37faaa9762a653e0943"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/araki_wide.mp4",
+    "sha256": "239a4711c175c8e92b147b50a0aa7dcf38c8f39daa0f9c938e888e3105b760c0"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/drawing_undo.mp4",
+    "sha256": "bfb586ae7ffa184f98ccd3b4683bc646758539c633c8ed373c496c2f06e8829a"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/ep1_race_start.mp4",
+    "sha256": "518421e9a6b64c3d80e8ac6d80512613bece04fe6dee505d1cf20a46cf20bb63"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/gif_bottle_smash.mp4",
+    "sha256": "18eb9afc1fd34761cbac7bdd0fcd6e4b4499584b9b865f95f35927878bc5117b"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/gif_squish.mp4",
+    "sha256": "f34cfbdf27ca6d1287ded7acbf9923545f683cbb5e5887337762873b2ffe6678"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/gyro_eyes_wide.mp4",
+    "sha256": "3ba6fd28899cf450cf56fcb7362b2257136ee770940422adc7b7166b6faf9e01"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/gyro_face.mp4",
+    "sha256": "3559ffae414944347c15cff31e38ca62754509ffd1b552e26e8619ca3392a48d"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/speed_lines.mp4",
+    "sha256": "5b01dd69cba84ec6cf8b8414d22508bf46f553d9c4926da2c69a8e0212f9e21a"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/trailer_gyro_balls.mp4",
+    "sha256": "768dd50604c6eb093cdb2140feb615198451a2ce670bc7a1b5ba464570f6c62a"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public/video/twixtor_gyro_point.mp4",
+    "sha256": "0756d2457a49820fbaaa9b1ec5d290b51364ad3adf985034103a599007b3945b"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/moves/library.json",
+    "sha256": "be0ad872d9aee641aabcc07e8655de9b02804ea52b10b0e60a5c9bc99a068f25"
+   }
+  ]
+ },
+ "checks": {
+  "entrances": [
+   "cut",
+   "cut",
+   "zoom-blur",
+   "cut",
+   "push",
+   "whip-pan",
+   "zoom-blur",
+   "cut",
+   "cut",
+   "push",
+   "cut",
+   "cut",
+   "zoom-blur",
+   "push",
+   "cut",
+   "whip-pan",
+   "cut"
+  ]
+ },
+ "variants": {
+  "gifCount": 1,
+  "length": "~28 s at 1.2x",
+  "quoteStyle": "white strips",
+  "edit": "calm, deadpan comedy: the photos carry the joke; 1 GIF used twice (callback)",
+  "ending": "'So,' closeFinalPause"
+ }
+}

@@ -1,0 +1,18 @@
+# Diavolo's punishment (DF Daily format): build state (2026-12-01)
+- Script: script_text.txt (114 words) + claim ledger in script_v1.md. Sources: A222-q031 (Lucca 2019, real question) and A222-q020 (same event).
+- VO: vo.wav, Gemini TTS Alnilam via WORK/remotion_kira/tools/generate_voice.py (key from ~/.config/jjfad/gemini_key). Manifest: vo.voice.json. 31.5 s raw → 29.5 s trimmed → about 26.9 s at 1.1x.
+- Words: whisper base. The only fix was "a" → "it" (had it coming). The VO says "was so evil" and "JoJo was about" (the script has "is"); same meaning.
+- Footage: cbRPsXwW7M0 Diavolo 4K clip pack (cuts listed in brief clipProvenance) + part5_edits Araki/Giorno/KC.
+- GIFs: Chicago "He had it coming", Colbert "TOO FAR!", "Battery 0%".
+- Format: same as bucciarati_dfstyle.
+  - Hook: Diavolo card rises, then the King Crimson punch card flies in, then a glitch reveal.
+  - Araki in B&W/red on "had it coming"; death-loop montage.
+  - DF quote layouts with subtitle bars; Luckiest Guy captions.
+- v1 → v2 fixes (Claude):
+  - b06 dia_shock split into 2 layers (anchorX 0.72 then 0.22) to follow the moving face.
+  - b12 Araki card moved to the bottom (it covered Giorno's face).
+- Render: cd "$W/renderer" && node tools/render.mjs "$W/plans/diavolo_punishment/plan.json" "$W/renders/diavolo_vN.mp4" --concurrency=2
+- 2026-12-01 v3 (ported the Bucciarati v5/v6 fixes):
+  - Hook = ONE card (kc_punch): slide-up from y≈86%, hold 0.165 s, then easeIn 0.65→4.0 until it fills the frame, over a blurred copy of itself. The dia_redface card is removed.
+  - Hook pop SFX removed (awkward plays alone at the start).
+  - Araki = araki_flash (colour, 0.2 s white/red duotone) + punch-in + 3-frame white build-in + whoosh on the cut. The threshold araki_fx is no longer used.

@@ -1,0 +1,2874 @@
+{
+ "schemaVersion": "fermi-plan/1",
+ "slug": "diavolo_punishment",
+ "styleFamily": "dfdaily(killer-mask)+moving-hook-card",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "sourceFrames": 888,
+ "speed": 1.1,
+ "outputFrames": 808,
+ "publicDir": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "VO pauses capped at 0.2s (vo_trimmed.wav, 8 segments, cut only inside silences; words_trimmed.json remapped; final gap before So closed) + feel-the-funk x0.078 from 1.95 s + SFX awkward-moment.mp3@0.000s x0.75 (peak 0.033s), bamboo-hit-sound-effect.mp3@0.609s x0.8 (peak 0.667s), pop_7e9Is8L.mp3@3.262s x0.55 (peak 3.333s), pop_7e9Is8L.mp3@9.762s x0.55 (peak 9.833s), pop_7e9Is8L.mp3@14.162s x0.55 (peak 14.233s), pop_7e9Is8L.mp3@26.429s x0.55 (peak 26.500s), woosh_CgcHxGh.mp3@2.227s x0.5 (peak 2.300s), woosh_s21KzKN.mp3@3.889s x0.5 (peak 3.967s), whoosh-wind.mp3@8.604s x0.5 (peak 8.767s), woosh_CgcHxGh.mp3@10.993s x0.5 (peak 11.067s), woosh_s21KzKN.mp3@18.722s x0.5 (peak 18.800s), whoosh-wind.mp3@25.571s x0.5 (peak 25.733s); decoded SFX peaks aligned to visual frames; loudnorm I=-11.5 TP=-1; voice-only 1.1x pitch-preserving; music/SFX unstretched. trim_and_mix.py"
+ },
+ "wordTimings": {
+  "src": "words_trimmed.json",
+  "count": 114,
+  "clock": "seconds at 1.0x -> frames round(s*fps)"
+ },
+ "thumbnail": {
+  "src": "images/dia_redface.jpg",
+  "frames": 2,
+  "clock": "output",
+  "text": [
+   "TOO CRUEL",
+   "FOR DIAVOLO?"
+  ],
+  "fontSize": 115,
+  "textCenterY": 1120,
+  "objectPosition": "45% 50%",
+  "fromFrame": 806,
+  "toFrame": 808
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "role": "question",
+   "wordStart": 0,
+   "wordEnd": 3,
+   "text": "When Araki was asked",
+   "from": 0,
+   "to": 22,
+   "hook": true,
+   "layers": [
+    {
+     "id": "b00.base0",
+     "z": 1,
+     "track": "base",
+     "from": 0,
+     "to": 22,
+     "asset": {
+      "id": "kc_punch",
+      "src": "video/kc_punch.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.166667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.1,
+      "scaleTo": 1.2,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 22,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 14,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "DF: blurred copy of the card behind it",
+       "from": 0,
+       "to": 90
+      }
+     ]
+    },
+    {
+     "id": "b00.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 0,
+     "to": 22,
+     "asset": {
+      "id": "kc_punch",
+      "src": "video/kc_punch.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.166667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "slide-up",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.65,
+      "scaleTo": 4.0,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeIn",
+      "holdFrames": 5
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 22,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "DF hook (measured): ONE card (King Crimson punch) visible low on frame 1, slides up to centre in 0.15 s, then accelerating zoom until it fills the frame"
+  },
+  {
+   "id": "b01",
+   "role": "subject",
+   "wordStart": 4,
+   "wordEnd": 9,
+   "text": "if Diavolo's punishment was too cruel,",
+   "from": 22,
+   "to": 76,
+   "hook": true,
+   "layers": [
+    {
+     "id": "b01.base0",
+     "z": 1,
+     "track": "base",
+     "from": 22,
+     "to": 76,
+     "asset": {
+      "id": "dia_glitch",
+      "src": "video/dia_glitch.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.466667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.4,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.18,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 76,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "subject reveal: Diavolo screaming, glitch B&W -> colour"
+  },
+  {
+   "id": "b02",
+   "role": "author",
+   "wordStart": 10,
+   "wordEnd": 16,
+   "text": "he basically said Diavolo had it coming.",
+   "from": 76,
+   "to": 131,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b02.base0",
+     "z": 1,
+     "track": "base",
+     "from": 76,
+     "to": 131,
+     "asset": {
+      "id": "araki_flash",
+      "src": "video/araki_flash.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.2,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.42,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 131,
+      "direction": "up"
+     },
+     "bg": []
+    },
+    {
+     "id": "b02.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 110,
+     "to": 131,
+     "asset": {
+      "id": "gif_hadit",
+      "src": "video/gif_hadit.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 232,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.06,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.92,
+      "anchorX": 0.5,
+      "anchorY": 0.73,
+      "crop": null,
+      "rotate": -3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "rise",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 131,
+      "direction": "up"
+     },
+     "bg": []
+    }
+   ],
+   "why": "he basically said Diavolo had it coming: Araki in colour, 0.2 s white/red duotone flash + punch-in + white build-in + whoosh on the cut, Chicago GIF"
+  },
+  {
+   "id": "b03",
+   "role": "context",
+   "wordStart": 17,
+   "wordEnd": 23,
+   "text": "Now at the end of part five,",
+   "from": 131,
+   "to": 166,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b03.base0",
+     "z": 1,
+     "track": "base",
+     "from": 131,
+     "to": 166,
+     "asset": {
+      "id": "ger_vs_kc",
+      "src": "video/ger_vs_kc.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.166667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.3,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 166,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "end of Part 5: Gold Experience Requiem vs King Crimson"
+  },
+  {
+   "id": "b04",
+   "role": "context",
+   "wordStart": 24,
+   "wordEnd": 29,
+   "text": "Diavolo dies over and over, forever,",
+   "from": 166,
+   "to": 233,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b04.base0",
+     "z": 1,
+     "track": "base",
+     "from": 166,
+     "to": 233,
+     "asset": {
+      "id": "dia_car",
+      "src": "video/dia_car.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.133333,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 233,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b04.base1",
+     "z": 2,
+     "track": "base",
+     "from": 181,
+     "to": 233,
+     "asset": {
+      "id": "dia_bloody",
+      "src": "video/dia_bloody.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.7,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.15,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 233,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b04.base2",
+     "z": 3,
+     "track": "base",
+     "from": 217,
+     "to": 233,
+     "asset": {
+      "id": "dia_dead",
+      "src": "video/dia_dead.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.366667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 233,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "dies over and over, forever: rapid death-loop montage (car, bloodied, dead)"
+  },
+  {
+   "id": "b05",
+   "role": "context",
+   "wordStart": 30,
+   "wordEnd": 39,
+   "text": "and he never knows when the next death is coming.",
+   "from": 233,
+   "to": 289,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b05.base0",
+     "z": 1,
+     "track": "base",
+     "from": 233,
+     "to": 289,
+     "asset": {
+      "id": "dia_fear",
+      "src": "video/dia_fear.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 7.566667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 289,
+      "direction": "left"
+     },
+     "bg": []
+    }
+   ],
+   "why": "never knows when the next death is coming: frightened Diavolo close-up"
+  },
+  {
+   "id": "b06",
+   "role": "belief",
+   "wordStart": 40,
+   "wordEnd": 52,
+   "text": "So a lot of fans think that's too far, even for the boss.",
+   "from": 289,
+   "to": 365,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b06.base0",
+     "z": 1,
+     "track": "base",
+     "from": 289,
+     "to": 365,
+     "asset": {
+      "id": "dia_shock",
+      "src": "video/dia_shock.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.45,
+      "rate": 1.0,
+      "durationS": 3.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.72,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "left",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 365,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b06.base1",
+     "z": 2,
+     "track": "base",
+     "from": 328,
+     "to": 365,
+     "asset": {
+      "id": "dia_shock",
+      "src": "video/dia_shock.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 1.75,
+      "rate": 1.0,
+      "durationS": 3.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.22,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.15,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 365,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b06.hero2",
+     "z": 3,
+     "track": "hero",
+     "from": 324,
+     "to": 365,
+     "asset": {
+      "id": "gif_toofar",
+      "src": "video/gif_toofar.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 270,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.06,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.88,
+      "anchorX": 0.5,
+      "anchorY": 0.73,
+      "crop": null,
+      "rotate": 3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 365,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "fans think that's too far: shocked Diavolo + Colbert TOO FAR GIF"
+  },
+  {
+   "id": "b07",
+   "role": "source",
+   "wordStart": 53,
+   "wordEnd": 58,
+   "text": "But at Lucca Comics in 2019,",
+   "from": 365,
+   "to": 425,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b07.base0",
+     "z": 1,
+     "track": "base",
+     "from": 365,
+     "to": 425,
+     "asset": {
+      "id": "araki_wide",
+      "src": "video/araki_wide.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.6,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 425,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "Lucca Comics 2019: Araki + source bar"
+  },
+  {
+   "id": "b08",
+   "role": "answer",
+   "wordStart": 59,
+   "wordEnd": 63,
+   "text": "Araki's answer was, honestly, no.",
+   "from": 425,
+   "to": 482,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b08.base0",
+     "z": 1,
+     "track": "base",
+     "from": 425,
+     "to": 482,
+     "asset": {
+      "id": "dia_redface",
+      "src": "images/dia_redface.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 482,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg",
+       "from": 425,
+       "to": 695
+      }
+     ]
+    },
+    {
+     "id": "b08.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 425,
+     "to": 482,
+     "asset": {
+      "id": "araki_close",
+      "src": "video/araki_close.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.86,
+      "anchorX": 0.5,
+      "anchorY": 0.4,
+      "crop": [
+       300,
+       40,
+       1280,
+       720
+      ],
+      "rotate": -4,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 482,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "DF quote layout: dim Diavolo bg + tilted Araki card + verbatim quote bar"
+  },
+  {
+   "id": "b09",
+   "role": "answer",
+   "wordStart": 64,
+   "wordEnd": 75,
+   "text": "He said Diavolo was so evil and has brought so much pain",
+   "from": 482,
+   "to": 560,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b09.base0",
+     "z": 1,
+     "track": "base",
+     "from": 482,
+     "to": 560,
+     "asset": {
+      "id": "dia_redface",
+      "src": "video/dia_redface.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.266667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 560,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 2,
+       "dim": 0.4,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg",
+       "from": 482,
+       "to": 752
+      }
+     ]
+    }
+   ],
+   "why": "so evil, so much pain: Diavolo red face (dim under quote bar)"
+  },
+  {
+   "id": "b10",
+   "role": "answer",
+   "wordStart": 76,
+   "wordEnd": 82,
+   "text": "that he deserved nothing but that end.",
+   "from": 560,
+   "to": 620,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b10.base0",
+     "z": 1,
+     "track": "base",
+     "from": 560,
+     "to": 620,
+     "asset": {
+      "id": "dia_dead",
+      "src": "video/dia_dead.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.366667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.18,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 620,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 2,
+       "dim": 0.4,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg",
+       "from": 560,
+       "to": 830
+      }
+     ]
+    }
+   ],
+   "why": "deserved nothing but that end: dead Diavolo (dim under quote bar)"
+  },
+  {
+   "id": "b11",
+   "role": "turn",
+   "wordStart": 83,
+   "wordEnd": 90,
+   "text": "And the craziest part, at that same event,",
+   "from": 620,
+   "to": 673,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b11.base0",
+     "z": 1,
+     "track": "base",
+     "from": 620,
+     "to": 673,
+     "asset": {
+      "id": "kc_charge",
+      "src": "video/kc_charge.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.3,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 673,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "craziest part: King Crimson charging"
+  },
+  {
+   "id": "b12",
+   "role": "reveal",
+   "wordStart": 91,
+   "wordEnd": 97,
+   "text": "Araki said JoJo was about affirming humanity",
+   "from": 673,
+   "to": 740,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b12.base0",
+     "z": 1,
+     "track": "base",
+     "from": 673,
+     "to": 740,
+     "asset": {
+      "id": "giorno_close",
+      "src": "video/giorno_close.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 3.066667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 740,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b12.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 673,
+     "to": 740,
+     "asset": {
+      "id": "araki_close",
+      "src": "video/araki_close.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.78,
+      "anchorX": 0.5,
+      "anchorY": 0.74,
+      "crop": [
+       300,
+       40,
+       1280,
+       720
+      ],
+      "rotate": 3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 740,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "JoJo is about affirming humanity: Giorno + Araki card top"
+  },
+  {
+   "id": "b13",
+   "role": "reveal",
+   "wordStart": 98,
+   "wordEnd": 107,
+   "text": "because even negative people have their own appreciable human sides.",
+   "from": 740,
+   "to": 849,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b13.base0",
+     "z": 1,
+     "track": "base",
+     "from": 740,
+     "to": 849,
+     "asset": {
+      "id": "kc_aura",
+      "src": "video/kc_aura.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 6.965292,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 849,
+      "direction": "right"
+     },
+     "bg": [
+      {
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg",
+       "from": 740,
+       "to": 1010
+      }
+     ]
+    },
+    {
+     "id": "b13.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 740,
+     "to": 849,
+     "asset": {
+      "id": "dia_water",
+      "src": "video/dia_water.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 5.766667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.9,
+      "anchorX": 0.5,
+      "anchorY": 0.38,
+      "crop": null,
+      "rotate": 4,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 849,
+      "direction": "right"
+     },
+     "bg": []
+    }
+   ],
+   "why": "DF quote layout: dim King Crimson bg + tilted card of Diavolo crawling + quote bar"
+  },
+  {
+   "id": "b14",
+   "role": "payoff",
+   "wordStart": 108,
+   "wordEnd": 112,
+   "text": "Guess Diavolo used his up.",
+   "from": 849,
+   "to": 883,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b14.base0",
+     "z": 1,
+     "track": "base",
+     "from": 849,
+     "to": 883,
+     "asset": {
+      "id": "dia_menace",
+      "src": "video/dia_menace.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.666667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "right",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 883,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b14.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 874,
+     "to": 883,
+     "asset": {
+      "id": "gif_empty",
+      "src": "video/gif_empty.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 480,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.7,
+      "anchorX": 0.5,
+      "anchorY": 0.72,
+      "crop": null,
+      "rotate": -3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "rise",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 883,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "used his up: menacing Diavolo + Battery 0% GIF"
+  },
+  {
+   "id": "b15",
+   "role": "payoff",
+   "wordStart": 113,
+   "wordEnd": 113,
+   "text": "So...",
+   "from": 883,
+   "to": 886,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b15.base0",
+     "z": 1,
+     "track": "base",
+     "from": 883,
+     "to": 886,
+     "asset": {
+      "id": "dia_redface",
+      "src": "images/dia_redface.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 886,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'So' loops to the thumbnail image"
+  }
+ ],
+ "captions": {
+  "source": "words_trimmed.json",
+  "style": {
+   "baselineY": 1000,
+   "centerX": 540,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "intro": {
+    "font": "Montserrat",
+    "weight": 900,
+    "italic": true,
+    "size": 118,
+    "scaleX": 0.84,
+    "letterSpacing": 0,
+    "stroke": 16,
+    "baselineY": 990,
+    "colors": {
+     "yellow": "#F0E400",
+     "red": "#EC1C1C"
+    }
+   },
+   "wordScale": {
+    "punishment": 0.9,
+    "appreciable": 0.85,
+    "affirming": 0.9,
+    "no.": 1.5,
+    "cruel,": 1.3,
+    "forever,": 1.2,
+    "up.": 1.4,
+    "evil": 1.25,
+    "deserved": 1.1
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "words": [
+   {
+    "i": 0,
+    "text": "when",
+    "from": 0,
+    "to": 4,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 1,
+    "text": "araki",
+    "from": 4,
+    "to": 12,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 2,
+    "text": "was",
+    "from": 12,
+    "to": 17,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 3,
+    "text": "asked",
+    "from": 17,
+    "to": 22,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 4,
+    "text": "if",
+    "from": 22,
+    "to": 27,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 5,
+    "text": "diavolo's",
+    "from": 27,
+    "to": 39,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 6,
+    "text": "punishment",
+    "from": 39,
+    "to": 49,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 7,
+    "text": "was",
+    "from": 49,
+    "to": 55,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 8,
+    "text": "too",
+    "from": 55,
+    "to": 59,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 9,
+    "text": "cruel,",
+    "from": 59,
+    "to": 76,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 10,
+    "text": "he",
+    "from": 76,
+    "to": 79,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 11,
+    "text": "basically",
+    "from": 79,
+    "to": 91,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 12,
+    "text": "said",
+    "from": 91,
+    "to": 99,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 13,
+    "text": "diavolo",
+    "from": 99,
+    "to": 110,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 14,
+    "text": "had",
+    "from": 110,
+    "to": 114,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 15,
+    "text": "it",
+    "from": 114,
+    "to": 116,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 16,
+    "text": "coming.",
+    "from": 116,
+    "to": 131,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 17,
+    "text": "now",
+    "from": 131,
+    "to": 136,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 18,
+    "text": "at",
+    "from": 136,
+    "to": 139,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 19,
+    "text": "the",
+    "from": 139,
+    "to": 141,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 20,
+    "text": "end",
+    "from": 140,
+    "to": 144,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 21,
+    "text": "of",
+    "from": 144,
+    "to": 146,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 22,
+    "text": "part",
+    "from": 146,
+    "to": 149,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 23,
+    "text": "5,",
+    "from": 149,
+    "to": 166,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 24,
+    "text": "diavolo",
+    "from": 166,
+    "to": 173,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 25,
+    "text": "dies",
+    "from": 173,
+    "to": 181,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 26,
+    "text": "over",
+    "from": 181,
+    "to": 194,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 27,
+    "text": "and",
+    "from": 194,
+    "to": 200,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 28,
+    "text": "over,",
+    "from": 200,
+    "to": 217,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 29,
+    "text": "forever,",
+    "from": 217,
+    "to": 233,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 30,
+    "text": "and",
+    "from": 233,
+    "to": 237,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 31,
+    "text": "he",
+    "from": 237,
+    "to": 241,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 32,
+    "text": "never",
+    "from": 241,
+    "to": 246,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 33,
+    "text": "knows",
+    "from": 246,
+    "to": 251,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 34,
+    "text": "when",
+    "from": 251,
+    "to": 256,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 35,
+    "text": "the",
+    "from": 256,
+    "to": 259,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 36,
+    "text": "next",
+    "from": 259,
+    "to": 263,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 37,
+    "text": "death",
+    "from": 263,
+    "to": 270,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 38,
+    "text": "is",
+    "from": 270,
+    "to": 274,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 39,
+    "text": "coming.",
+    "from": 274,
+    "to": 289,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 40,
+    "text": "so",
+    "from": 289,
+    "to": 293,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 41,
+    "text": "a",
+    "from": 293,
+    "to": 295,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 42,
+    "text": "lot",
+    "from": 295,
+    "to": 299,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 43,
+    "text": "of",
+    "from": 299,
+    "to": 302,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 44,
+    "text": "fans",
+    "from": 302,
+    "to": 308,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 45,
+    "text": "think",
+    "from": 308,
+    "to": 315,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 46,
+    "text": "that's",
+    "from": 315,
+    "to": 324,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 47,
+    "text": "too",
+    "from": 324,
+    "to": 328,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 48,
+    "text": "far,",
+    "from": 328,
+    "to": 339,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 49,
+    "text": "even",
+    "from": 339,
+    "to": 343,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 50,
+    "text": "for",
+    "from": 343,
+    "to": 346,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 51,
+    "text": "the",
+    "from": 346,
+    "to": 349,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 52,
+    "text": "boss.",
+    "from": 349,
+    "to": 365,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 53,
+    "text": "but",
+    "from": 365,
+    "to": 369,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 54,
+    "text": "at",
+    "from": 369,
+    "to": 373,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 55,
+    "text": "lucca",
+    "from": 373,
+    "to": 380,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 56,
+    "text": "comics",
+    "from": 380,
+    "to": 388,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 57,
+    "text": "in",
+    "from": 388,
+    "to": 394,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 58,
+    "text": "2019,",
+    "from": 394,
+    "to": 425,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 59,
+    "text": "araki's",
+    "from": 425,
+    "to": 435,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 60,
+    "text": "answer",
+    "from": 435,
+    "to": 441,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 61,
+    "text": "was,",
+    "from": 441,
+    "to": 452,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 62,
+    "text": "honestly,",
+    "from": 452,
+    "to": 469,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 63,
+    "text": "no.",
+    "from": 469,
+    "to": 482,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 64,
+    "text": "he",
+    "from": 482,
+    "to": 490,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 65,
+    "text": "said",
+    "from": 490,
+    "to": 494,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 66,
+    "text": "diavolo",
+    "from": 494,
+    "to": 506,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 67,
+    "text": "was",
+    "from": 506,
+    "to": 511,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 68,
+    "text": "so",
+    "from": 511,
+    "to": 514,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 69,
+    "text": "evil",
+    "from": 514,
+    "to": 525,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 70,
+    "text": "and",
+    "from": 525,
+    "to": 530,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 71,
+    "text": "has",
+    "from": 530,
+    "to": 533,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 72,
+    "text": "brought",
+    "from": 533,
+    "to": 537,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 73,
+    "text": "so",
+    "from": 537,
+    "to": 546,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 74,
+    "text": "much",
+    "from": 546,
+    "to": 553,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 75,
+    "text": "pain",
+    "from": 553,
+    "to": 560,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 76,
+    "text": "that",
+    "from": 560,
+    "to": 572,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 77,
+    "text": "he",
+    "from": 572,
+    "to": 575,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 78,
+    "text": "deserved",
+    "from": 575,
+    "to": 583,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 79,
+    "text": "nothing",
+    "from": 583,
+    "to": 596,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 80,
+    "text": "but",
+    "from": 596,
+    "to": 602,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 81,
+    "text": "that",
+    "from": 602,
+    "to": 609,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 82,
+    "text": "end.",
+    "from": 609,
+    "to": 620,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 83,
+    "text": "and",
+    "from": 620,
+    "to": 625,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 84,
+    "text": "the",
+    "from": 625,
+    "to": 627,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 85,
+    "text": "craziest",
+    "from": 627,
+    "to": 635,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 86,
+    "text": "part,",
+    "from": 635,
+    "to": 647,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 87,
+    "text": "at",
+    "from": 647,
+    "to": 651,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 88,
+    "text": "that",
+    "from": 651,
+    "to": 655,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 89,
+    "text": "same",
+    "from": 655,
+    "to": 660,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 90,
+    "text": "event,",
+    "from": 660,
+    "to": 673,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 91,
+    "text": "araki",
+    "from": 673,
+    "to": 680,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 92,
+    "text": "said",
+    "from": 680,
+    "to": 686,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 93,
+    "text": "jojo",
+    "from": 686,
+    "to": 699,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 94,
+    "text": "was",
+    "from": 699,
+    "to": 706,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 95,
+    "text": "about",
+    "from": 706,
+    "to": 711,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 96,
+    "text": "affirming",
+    "from": 711,
+    "to": 725,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 97,
+    "text": "humanity",
+    "from": 725,
+    "to": 740,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 98,
+    "text": "because",
+    "from": 740,
+    "to": 755,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 99,
+    "text": "even",
+    "from": 755,
+    "to": 762,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 100,
+    "text": "negative",
+    "from": 762,
+    "to": 773,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 101,
+    "text": "people",
+    "from": 773,
+    "to": 782,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 102,
+    "text": "have",
+    "from": 782,
+    "to": 788,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 103,
+    "text": "their",
+    "from": 788,
+    "to": 793,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 104,
+    "text": "own",
+    "from": 793,
+    "to": 799,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 105,
+    "text": "appreciable",
+    "from": 799,
+    "to": 820,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 106,
+    "text": "human",
+    "from": 820,
+    "to": 830,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 107,
+    "text": "sides.",
+    "from": 830,
+    "to": 849,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 108,
+    "text": "guess",
+    "from": 849,
+    "to": 855,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 109,
+    "text": "diavolo",
+    "from": 855,
+    "to": 868,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 110,
+    "text": "used",
+    "from": 868,
+    "to": 874,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 111,
+    "text": "his",
+    "from": 874,
+    "to": 879,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 112,
+    "text": "up.",
+    "from": 879,
+    "to": 883,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 113,
+    "text": "so...",
+    "from": 883,
+    "to": 886,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   }
+  ]
+ },
+ "strips": [
+  {
+   "id": "src",
+   "kind": "subtitle",
+   "beatId": "b07",
+   "from": 365,
+   "to": 425,
+   "heading": "",
+   "text": "Lucca Comics & Games, Oct 2019 · Q&A (fan translation)",
+   "credit": "",
+   "highlightWords": [],
+   "x": 60,
+   "y": 560,
+   "width": 960,
+   "enterFrames": 6,
+   "exitFrames": 4,
+   "rotate": -2,
+   "fontSize": 40
+  },
+  {
+   "id": "q1",
+   "kind": "subtitle",
+   "beatId": "b08",
+   "from": 452,
+   "to": 620,
+   "heading": "",
+   "text": "“Honestly, no. Diavolo is so evil, and has brought so much pain, that he deserved nothing but that end.”",
+   "credit": "Araki · Lucca Comics 2019",
+   "highlightWords": [],
+   "x": 80,
+   "y": 300,
+   "width": 920,
+   "enterFrames": 6,
+   "exitFrames": 4,
+   "rotate": -4,
+   "fontSize": 44
+  },
+  {
+   "id": "q2",
+   "kind": "subtitle",
+   "beatId": "b13",
+   "from": 755,
+   "to": 849,
+   "heading": "",
+   "text": "“…there are also negative people with their own appreciable human sides.”",
+   "credit": "Araki · Lucca Comics 2019",
+   "highlightWords": [],
+   "x": 80,
+   "y": 1180,
+   "width": 920,
+   "enterFrames": 6,
+   "exitFrames": 4,
+   "rotate": 4,
+   "fontSize": 44
+  }
+ ],
+ "accents": [
+  {
+   "id": "acc00",
+   "frame": 469,
+   "kind": "pulse",
+   "frames": 6,
+   "intensity": 0.35,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 469,
+    "peakSource": "word onset (no SFX track)",
+    "event": "no"
+   }
+  },
+  {
+   "id": "acc01",
+   "frame": 514,
+   "kind": "pulse",
+   "frames": 6,
+   "intensity": 0.25,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 514,
+    "peakSource": "word onset (no SFX track)",
+    "event": "evil"
+   }
+  },
+  {
+   "id": "acc02",
+   "frame": 71,
+   "kind": "build",
+   "frames": 5,
+   "intensity": 0.9,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 76,
+    "peakSource": "word onset (no SFX track)",
+    "event": "white build-in to Araki"
+   }
+  }
+ ],
+ "creditLines": [
+  {
+   "from": 0,
+   "to": 888,
+   "text": "Araki · Lucca Comics & Games 2019 Q&A · fan translation"
+  }
+ ],
+ "provenance": {
+  "compiler": "compile_simple.py",
+  "recipe": "dfdaily(killer-mask)+moving-hook-card",
+  "brief": "brief.json",
+  "inputs": [
+   {
+    "path": "brief.json",
+    "sha256": "c4821dfbd3d9a69d8d9e8601941ebce1ad6b5cc3c380ffa13f31a6316283c9c2"
+   },
+   {
+    "path": "words_trimmed.json",
+    "sha256": "23a0bf0d51987d6ec0c496b4c9dc3ff7cebbfeface3c774fa406f417041a777b"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/audio/mix.wav",
+    "sha256": "ca37cff0c1945f00701df254af6887f9cc02dc018ae9ae0fb8d3284366376d20"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/images/dia_redface.jpg",
+    "sha256": "4139129281cfb059722817b0d0acf7b67531afd344c3df9e3e56b3f341fd7883"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/araki_close.mp4",
+    "sha256": "63b53b9e1086d48b7acd9fba890a7746caec514521c8946692047d8ce778722c"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/araki_flash.mp4",
+    "sha256": "0081846e7a6f183404e7af901adabb7d3a083764344089948d9d483da0275212"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/araki_wide.mp4",
+    "sha256": "239a4711c175c8e92b147b50a0aa7dcf38c8f39daa0f9c938e888e3105b760c0"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_bloody.mp4",
+    "sha256": "196af7303d2950665219c9424c74c7d63e60bebbfb73ebe15d507170160c96e5"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_car.mp4",
+    "sha256": "944ae195b9631cbbf816570515fa1c9a68c87b7bbceb6ec7710f0124745e5340"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_dead.mp4",
+    "sha256": "a5e46f6baf367b53980eb2a0f9599cb6b9b7415e01b23e83bd040440bded6066"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_fear.mp4",
+    "sha256": "8d8daa8d273359438e09e845ce63d9a9db833860065346de490d493688b32258"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_glitch.mp4",
+    "sha256": "72321d67d1b3cf23fdd37627e2a06617f3c783b486afae9600b19b9e1c7dda68"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_menace.mp4",
+    "sha256": "9f6ae006b3f644b76d10502a6357ff5c404b0ff8c87abf8c2af024837d03393a"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_redface.mp4",
+    "sha256": "7d49ef547cd7e1390527c3d326ac43ce6b6760d725644dea89902bee13e8f251"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_shock.mp4",
+    "sha256": "a4d7476190055ca98baad5c06ee35b22350925970d70b2afe5351588652d084b"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/dia_water.mp4",
+    "sha256": "e654f7fbf3ccb3694752a827564d1d84103aad6bb680e0de44759fe80aae12a4"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/ger_vs_kc.mp4",
+    "sha256": "0420b6e3116ba36a45c865e03779f8ccc8b52b9746bb7827630c466637417015"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/gif_empty.mp4",
+    "sha256": "af9c14704dc51d8cc0bd787e6407b0c079b26dfa7f119b2dfce6eaab2d0edd48"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/gif_hadit.mp4",
+    "sha256": "c2a26ee5a3df33996bf86b41d8ed1ccb3d70582d22fa6ec39b13d7440f07fb11"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/gif_toofar.mp4",
+    "sha256": "4bdf906986267071a3391a0be32923cdc35792720d35743b87fce85eb25349f9"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/giorno_close.mp4",
+    "sha256": "21ec7ac6d132a9d084125eeb0a9755e2d8abff8a736872399773038b25992e73"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/kc_aura.mp4",
+    "sha256": "b0553a2df6ab184418596d50fbca9b566d0aa76195f95f47dfc21852006a61e4"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/kc_charge.mp4",
+    "sha256": "43717985d1a84dda3d8606025017bcb8932105606f6885848a3edafe31460923"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/diavolo_punishment/public/video/kc_punch.mp4",
+    "sha256": "66fe97cde8f8f6ba8d18db97cfeeb05bfd5319a960edb8f44f84057fab227837"
+   }
+  ]
+ },
+ "checks": {
+  "entrances": [
+   "cut",
+   "cut",
+   "zoom-blur",
+   "push",
+   "cut",
+   "cut",
+   "whip-pan",
+   "zoom-blur",
+   "cut",
+   "cut",
+   "cut",
+   "zoom-blur",
+   "cut",
+   "cut",
+   "whip-pan",
+   "cut"
+  ]
+ }
+}

@@ -1,0 +1,1286 @@
+{
+ "_README": "Moves library. Read moves/DESIGN.md. A brief beat says \"move\": \"<id>\" (or a list: one base move + overlays), \"fill\": {slot: value}, optional \"tweak\": {\"layers\"|\"strips\"|\"accents\"|\"sfx\": [per-index dict merged into the expanded item, null = no change]}. renderer/tools/moves.py expands it into the ordinary brief grammar (layers / strips / accents / sfxPlan) that compile_simple.py and tools/trim_and_mix.py already read.",
+ "version": 3,
+ "tunedAtSpeed": 1.1,
+ "clockNote": "All times and frame counts in moves are the brief's native units (source clock), tuned at speed 1.1. At another speed, the expander multiplies every one of them by speed/1.1, once. At 1.1 nothing changes, so plans come out byte-identical to the hand-written briefs.",
+ "roles": [
+  {
+   "id": "H1",
+   "cue": "word 0: \"When Araki was asked\"",
+   "does": "stop the scroll: one moving card"
+  },
+  {
+   "id": "H2",
+   "cue": "after asked (how|if|whether|what|why|about)",
+   "does": "name the subject: glitch reveal"
+  },
+  {
+   "id": "H3",
+   "cue": "his answer | Araki's answer | he (basically) said | he answered",
+   "does": "hand-off to the authority (Araki) + tease"
+  },
+  {
+   "id": "CONTEXT",
+   "cue": "\"Now,\"",
+   "does": "setup facts the viewer needs"
+  },
+  {
+   "id": "BELIEF",
+   "cue": "(fans|people|you'd|you) (think|assume|believe)",
+   "does": "the common belief that Araki's answer breaks"
+  },
+  {
+   "id": "ANSWER",
+   "cue": "first But / according to after BELIEF",
+   "does": "source + Araki's verbatim words + proof"
+  },
+  {
+   "id": "TURN",
+   "cue": "\"And the craziest part\"",
+   "does": "second fact; may hold a second ask -> answer"
+  },
+  {
+   "id": "PAYOFF",
+   "cue": "last sentence before LOOP",
+   "does": "punchline (ours or Araki's)"
+  },
+  {
+   "id": "LOOP",
+   "cue": "final \"So\"",
+   "does": "cut back to the thumbnail image so the loop reads"
+  }
+ ],
+ "rules": {
+  "audio": [
+   "awkward-moment.mp3 at 0 s, gain 0.75, ALONE: nothing else in the first 0.25 s (trim_and_mix warns). It lives in the brief's sfxPlan (template), not in a move.",
+   "music: Feel The Funk from 1.95 s of the track, musicGain 0.078 (trim_and_mix).",
+   "voice-only atempo (1.1x, pitch-preserving); music and SFX at natural speed on the output clock (trim_and_mix).",
+   "whooshes: automatic on every base entrance of type whip-pan / zoom-blur / push (autoWhoosh, rotated across 3 files). Moves never add their own whoosh.",
+   "pops: GIF cards (card.gif) pop on their word; plain cards (Araki/character stills) get no sound.",
+   "cha-ching (money GIF): tweak the card.gif sfx to {file: cha-ching-money.mp3, gain: 0.4, align: onset}. Its peak is 0.67 s after its start, so peak alignment plays it early.",
+   "H2 glitch reveal: category \"glitch\" (falls back to bamboo-hit until sfx/glitch/ has files). H3: category \"impact\" (skipped until sfx/impact/ has files). TURN: \"riser\" on the first TURN beat (library roleSfx). LOOP: \"rewind\".",
+   "loudnorm I=-11.5 TP=-1.",
+   "Adding files to $W/sfx/<category>/ changes every later mix for that category (incl. pop, which today falls back to one file). Re-mixing an old video after that will NOT reproduce its old mix.wav.",
+   "LOOP rewind: the mix ends with the VO (amix duration=first), so a rewind longer than the final \"So\" + 2 thumbnail frames gets cut off. Pick a short (<0.4 s) rewind."
+  ],
+  "picking": [
+   "No identical non-cut base entrance on consecutive beats (compile_simple rejects it); check each move's baseEntrance.",
+   "Every layer needs >=8% zoom (compile_simple rejects less).",
+   "Full-screen layers: zoom-blur, never punch-in (punch-in starts at 80% and shows black edges).",
+   "Prep: run each slot's prep command BEFORE filling it; fx.sh warns if a clip opens on black (then set clipIn).",
+   "Shot spec (QA check 1b): every beat gets who / face (required|optional|none) / expression (smug|shocked|frightened|angry|neutral) / framing (close-up|medium|wide|panel). Moves give face+framing defaults (body moves: face required, close-up|medium); the brief adds \"shot\": {\"who\", \"expression\"}. compile_simple copies it into plan.json beats[].shot. A face-required beat fails QA if fewer than 2 of the frames at 25/50/85% show the face, or the expression contradicts the line.",
+   "DF uses ZERO memes. Our GIF cards stay (creator: 3-4), but the GIF count is an A/B variable (variants.gifCount), not a rule.",
+   "Pace target 0.9-1.2 s per visual change (DF 1.1 s): split long beats or add a card mid-beat.",
+   "DF pace by role (ROLE_SUMMARY): H1 0.5 s per beat, H2 0.65 s, CONTEXT..TURN ~1.0 s, PAYOFF 0.67 s. Cut faster at both ends.",
+   "DF does NOT loop (0/5: they end on the punchline). Our \"So,\" LOOP is ours: keep it, but it is an A/B variable.",
+   "DF Shorts run 55-63 s / 225-264 words with ANSWER the longest role (~20 s); ours ~30 s / ~115 words.",
+   "Status \"measured\" = taken from the DF refs, never rendered by us: the first use needs a creator look before it counts as \"approved\"."
+  ]
+ },
+ "moves": [
+  {
+   "id": "h1.card-slide-zoom",
+   "roles": [
+    "H1"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "hook": true,
+   "slots": {
+    "clip": {
+     "kind": "video",
+     "want": "ONE flashy MOVING clip: a character flying/punching AT the camera, >=1 s"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.1,
+      "scaleTo": 1.2
+     },
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 3,
+       "blur": 14,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "DF: blurred copy of the card behind it"
+      }
+     ]
+    },
+    {
+     "src": "$clip",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 1.0,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "delay": 0.0,
+     "rotate": 0,
+     "entrance": {
+      "type": "slide-up",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.65,
+      "scaleTo": 4.0,
+      "ease": "easeIn",
+      "holdS": 0.165
+     }
+    }
+   ],
+   "sfx": [],
+   "evidence": [
+    {
+     "ref": "dfdaily/Killer Never Takes Off Mask [su0HIM24ZnE]",
+     "t": "0.00-0.65",
+     "frames": "review/hook_compare/df/f_001..f_013.png",
+     "note": "card y 86% / 65% wide on frames 0-0.05; centre by 0.15; width 66->84% by 0.40 (~72 %/s); edge-to-edge 0.45; full frame 0.65; bg = blurred desaturated copy (sat ~9)"
+    },
+    {
+     "ref": "renders/bucciarati_df_v7.mp4, renders/diavolo_v4.mp4",
+     "note": "creator-approved builds (v5 fix: slide-up + hold 0.15 s viewer + easeIn)"
+    },
+    {
+     "ref": "review/refs/dfdaily/ROLE_SUMMARY.md + <vN>/shots.json",
+     "note": "all 5 DF: H1 = ~2 card beats of ~0.5 s (avg 0.51 s, 91% CARD, card ~86% wide, centred); white run 0.85-0.93 s into the author photo in v2/v3/v5, grey+red 0.95-1.15 s in v1, none in v4"
+    }
+   ],
+   "why": "Movement on frame 1 + an accelerating zoom gives no frame to scroll past. No pop SFX: the awkward sound must play alone at 0.",
+   "spec": {
+    "face": "optional",
+    "framing": "medium",
+    "note": "motion matters more than the face here"
+   }
+  },
+  {
+   "id": "h2.glitch-reveal",
+   "roles": [
+    "H2"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "hook": true,
+   "slots": {
+    "clip": {
+     "kind": "video",
+     "prep": "tools/fx.sh glitch <in.mp4> public/video/<subject>_glitch.mp4",
+     "want": "the subject's face, close-up, >=1 s"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.18
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "category": "glitch",
+     "at": "beat",
+     "gain": 0.8
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "dfdaily/Killer [su0HIM24ZnE]",
+     "t": "1.40-1.95",
+     "frames": "review/hook_compare/df/f_029..f_040.png",
+     "note": "greyscale horizontal glitch slices 1.40-1.60 (sat 0.16-0.21), B&W hold, colour returns at 1.95"
+    }
+   ],
+   "why": "The grey glitch -> colour snap makes the subject's name land; the bamboo hit marks it.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up"
+   }
+  },
+  {
+   "id": "h3.author-redflash",
+   "roles": [
+    "H3",
+    "H1"
+   ],
+   "shot": "author-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "zoom-blur",
+   "slots": {
+    "author": {
+     "kind": "video",
+     "prep": "tools/fx.sh redflash <araki.mp4> public/video/araki_flash.mp4 [clipIn]",
+     "default": "video/araki_flash.mp4",
+     "want": "Araki face clip, natural colour, >=1.5 s"
+    }
+   },
+   "layers": [
+    {
+     "src": "$author",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "anchorX": 0.42
+    }
+   ],
+   "accents": [
+    {
+     "at": "beat",
+     "offsetFrames": -5,
+     "kind": "build",
+     "intensity": 0.9,
+     "frames": 5,
+     "color": "#FFFFFF",
+     "event": "white build-in to Araki"
+    }
+   ],
+   "sfx": [
+    {
+     "category": "impact",
+     "at": "beat",
+     "gain": 0.6
+    }
+   ],
+   "sfxNote": "impact on the cut (skipped until sfx/impact/ has files); the whoosh comes from autoWhoosh (zoom-blur entrance)",
+   "evidence": [
+    {
+     "ref": "dfdaily/Killer [su0HIM24ZnE]",
+     "t": "0.75-1.15",
+     "frames": "review/hook_compare/df/f_016..f_023.png",
+     "note": "white ramp 0.80-0.90 (luma 169->184), hard cut to the author at 0.95, red 1.00-1.10 (sat ~30)"
+    },
+    {
+     "ref": "plans/bucciarati_dfstyle/HANDOFF.md v5/v6",
+     "note": "creator: red 3-frame tint too instant -> 0.2 s hard white/deep-red duotone; Araki NOT greyed (DF greys Oda only because a glitch follows); build accent, not flash (flash vanishes at 1.1x)"
+    },
+    {
+     "ref": "review/refs/dfdaily/ROLE_SUMMARY.md + <vN>/shots.json",
+     "note": "all 5 DF: the author photo lands 1.0-1.5 s, ~0.2-0.6 s after the VO says \"Oda\" (word 4, ~0.84 s), i.e. inside H1/H2 time, not at the H3 hand-off (3.0-3.7 s). Visuals follow the word that names them. Our H3 placement (~2.3-3 s) is later; see variants.hookOrder.author-first"
+    }
+   ],
+   "why": "White build-in + whoosh + red hit mark the hand-off to the authority; natural colour afterwards keeps him recognisable.",
+   "spec": {
+    "who": "Araki",
+    "face": "required",
+    "framing": "close-up",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "strip.source",
+   "roles": [
+    "H3",
+    "ANSWER"
+   ],
+   "shot": "quote-card",
+   "status": "approved",
+   "kind": "overlay",
+   "slots": {
+    "source": {
+     "kind": "text",
+     "verbatim": true,
+     "want": "venue, date · Q&A type (real question / written)"
+    }
+   },
+   "strips": [
+    {
+     "id": "src",
+     "kind": "subtitle",
+     "from": "beat",
+     "to": "nextBeat",
+     "text": "$source",
+     "credit": "",
+     "x": 60,
+     "y": 560,
+     "width": 960,
+     "rotate": -2,
+     "fontSize": 40
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "renders/diavolo_v4.mp4 b07, renders/bucciarati_df_v7.mp4 b03",
+     "note": "creator-approved"
+    }
+   ],
+   "why": "Names the source the moment Araki appears: it's the defence in the comments."
+  },
+  {
+   "id": "answer.quote-tilt",
+   "roles": [
+    "ANSWER",
+    "TURN",
+    "PAYOFF"
+   ],
+   "shot": "quote-card",
+   "status": "reserved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "bg": {
+     "kind": "video|image",
+     "want": "subject, full screen (gets dimmed + blurred)"
+    },
+    "card": {
+     "kind": "video|image",
+     "want": "Araki or the subject, tilted centre card"
+    },
+    "quote": {
+     "kind": "text",
+     "verbatim": true,
+     "want": "Araki's words EXACTLY as in quotes.csv, in curly quotes"
+    },
+    "quoteCredit": {
+     "kind": "text",
+     "want": "Araki · SOURCE"
+    },
+    "quoteFrom": {
+     "kind": "word",
+     "default": "beat"
+    },
+    "quoteTo": {
+     "kind": "word",
+     "default": "nextBeat"
+    }
+   },
+   "layers": [
+    {
+     "src": "$bg",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     },
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg"
+      }
+     ]
+    },
+    {
+     "src": "$card",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.86,
+     "anchorX": 0.5,
+     "anchorY": 0.4,
+     "delay": 0.0,
+     "rotate": -4,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ],
+   "strips": [
+    {
+     "id": "q#",
+     "kind": "subtitle",
+     "from": "$quoteFrom",
+     "to": "$quoteTo",
+     "text": "$quote",
+     "credit": "$quoteCredit",
+     "x": 80,
+     "y": 300,
+     "width": 920,
+     "rotate": -4,
+     "fontSize": 44
+    }
+   ],
+   "variants": "bar at the bottom: tweak strips [{y: 1180, rotate: 4}] and card [{anchorY: 0.38, rotate: 4}]",
+   "evidence": [
+    {
+     "ref": "renders/diavolo_v4.mp4 b08/b13, renders/bucciarati_df_v7.mp4 b10/b15",
+     "note": "creator-approved; NOT yet measured against DF (deliverable 5)"
+    },
+    {
+     "ref": "review/refs/dfdaily/ROLE_SUMMARY.md + <vN>/shots.json",
+     "note": "NOT a DF move: DF shows no verbatim quote bars over a dimmed layout; Oda's answer is carried by the VO + author photo/b-roll + character cards. Ours, creator-approved; keep, but it is an A/B candidate vs answer.author-broll"
+    }
+   ],
+   "why": "Verbatim words on screen while the VO says them: credibility + a reason to pause.",
+   "spec": {
+    "face": "optional",
+    "framing": "close-up|medium",
+    "note": "bg is dimmed; the card carries the face",
+    "cards": [
+     {
+      "face": "required",
+      "framing": "close-up|medium"
+     }
+    ]
+   },
+   "reservedUntil": "RETIRED by creator 2026-12-02 night: dim/blurred bg + small text bar + tilted Araki card = \"boring\". Use hand-written strips kind:\"quote\" (white card, bold text, yellow highlightWords) over a colourful, cutting body.cut beat, like jotaro_kakyoin_v6 / iggy_v3."
+  },
+  {
+   "id": "answer.dim-under-quote",
+   "roles": [
+    "ANSWER",
+    "TURN"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "clip": {
+     "kind": "video|image",
+     "want": "the subject the quote is about"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     },
+     "treatments": [
+      {
+       "fromS": 0,
+       "toS": 9,
+       "blur": 2,
+       "dim": 0.4,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "renders/diavolo_v4.mp4 b09/b10",
+     "note": "creator-approved"
+    }
+   ],
+   "why": "Keeps cutting every ~1 s while a long quote bar stays readable on top.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "card.gif",
+   "roles": [
+    "H3",
+    "BELIEF",
+    "ANSWER",
+    "PAYOFF"
+   ],
+   "shot": "meme",
+   "status": "approved",
+   "kind": "overlay",
+   "slots": {
+    "gif": {
+     "kind": "video",
+     "prep": "tools/fx.sh gifloop <giphy.mp4> public/video/gif_<name>.mp4 [crop]",
+     "want": "reaction meme that says the line's emotion; no contradicting caption; not political"
+    },
+    "gifWord": {
+     "kind": "word",
+     "want": "the word the card lands on"
+    }
+   },
+   "layers": [
+    {
+     "src": "$gif",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.85,
+     "anchorX": 0.5,
+     "anchorY": 0.73,
+     "delayWord": "$gifWord",
+     "rotate": -3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "category": "pop",
+     "at": "layer:0",
+     "gain": 0.55
+    }
+   ],
+   "variants": "top card: tweak {anchorY: 0.24, rotate: 3}; entrance rise/drop instead of pop for variety; cha-ching: tweak sfx [{file: cha-ching-money.mp3, gain: 0.4, align: onset}] (a \"file\" beats the category)",
+   "evidence": [
+    {
+     "ref": "renders/diavolo_v4.mp4 b02/b06/b14, renders/bucciarati_df_v7.mp4 b04/b07/b15/b16",
+     "note": "creator-approved; cha-ching onset fix 2026-12-01"
+    },
+    {
+     "ref": "review/asset_audit/df_census/df_census.md",
+     "note": "DF: 0 memes in 5 videos (A/B variable variants.gifCount)"
+    }
+   ],
+   "why": "The joke lands on the exact word; the pop gives the eye a beat.",
+   "spec": {
+    "face": "none",
+    "framing": "panel",
+    "note": "meme"
+   }
+  },
+  {
+   "id": "card.plain",
+   "roles": [
+    "TURN",
+    "ANSWER",
+    "CONTEXT"
+   ],
+   "shot": "author-clip",
+   "status": "approved",
+   "kind": "overlay",
+   "slots": {
+    "card": {
+     "kind": "video|image",
+     "want": "Araki or a character, tilted card over the clip"
+    }
+   },
+   "layers": [
+    {
+     "src": "$card",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.78,
+     "anchorX": 0.5,
+     "anchorY": 0.24,
+     "delay": 0.0,
+     "rotate": 3,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "renders/diavolo_v4.mp4 b12 (bottom), renders/bucciarati_df_v7.mp4 b13 (top)",
+     "note": "creator-approved; keep it off faces in the clip below"
+    }
+   ],
+   "why": "Shows who is speaking without leaving the scene.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up"
+   }
+  },
+  {
+   "id": "body.cut",
+   "roles": [
+    "*"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "clip": {
+     "kind": "video|image"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "why": "Default DF body shot: hard cut, full screen, slow push-in.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "body.zoom-blur",
+   "roles": [
+    "*"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "zoom-blur",
+   "slots": {
+    "clip": {
+     "kind": "video|image"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "sfxNote": "auto whoosh",
+   "why": "Energy jump at a sentence start (\"But…\", \"And the craziest part\").",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "body.whip-pan",
+   "roles": [
+    "*"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "whip-pan",
+   "slots": {
+    "clip": {
+     "kind": "video|image"
+    },
+    "dir": {
+     "kind": "enum",
+     "default": "right",
+     "want": "left|right"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "$dir"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "sfxNote": "auto whoosh",
+   "why": "Lateral energy, good into a reaction or punchline.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "body.push",
+   "roles": [
+    "*"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "push",
+   "slots": {
+    "clip": {
+     "kind": "video|image"
+    },
+    "dir": {
+     "kind": "enum",
+     "default": "up",
+     "want": "up|left|right"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "$dir"
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "sfxNote": "auto whoosh",
+   "why": "Scene change (\"Now, …\").",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "body.recut",
+   "roles": [
+    "*"
+   ],
+   "shot": "subject-clip",
+   "status": "approved",
+   "kind": "overlay",
+   "slots": {
+    "clip": {
+     "kind": "video",
+     "want": "same clip as the base layer"
+    },
+    "recutIn": {
+     "kind": "seconds"
+    },
+    "recutAt": {
+     "kind": "seconds",
+     "want": "delay after the beat start"
+    },
+    "recutAnchorX": {
+     "kind": "number"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "clipIn": "$recutIn",
+     "anchorX": "$recutAnchorX",
+     "delay": "$recutAt",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.15
+     }
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "plans/diavolo_punishment/HANDOFF.md v2",
+     "note": "dia_shock face moves across frame: 2 layers anchorX 0.72 then 0.22"
+    }
+   ],
+   "why": "Follows a moving face that one cover crop can't hold.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   }
+  },
+  {
+   "id": "body.montage",
+   "roles": [
+    "CONTEXT",
+    "*"
+   ],
+   "shot": "montage",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "clip": {
+     "kind": "video"
+    },
+    "clip2": {
+     "kind": "video"
+    },
+    "clip3": {
+     "kind": "video"
+    },
+    "cut2": {
+     "kind": "seconds"
+    },
+    "cut3": {
+     "kind": "seconds"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    },
+    {
+     "src": "$clip2",
+     "delay": "$cut2",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.15
+     }
+    },
+    {
+     "src": "$clip3",
+     "delay": "$cut3",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "renders/diavolo_v4.mp4 b04",
+     "note": "death-loop montage, creator-approved"
+    }
+   ],
+   "why": "Rapid hard cuts for a repeated or listed event (\"over and over\").",
+   "spec": {
+    "face": "optional",
+    "framing": "close-up|medium|wide"
+   }
+  },
+  {
+   "id": "loop.thumbnail",
+   "roles": [
+    "LOOP"
+   ],
+   "shot": "thumbnail",
+   "status": "approved",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "thumb": {
+     "kind": "image",
+     "want": "the SAME image as thumbnail.src"
+    }
+   },
+   "layers": [
+    {
+     "src": "$thumb",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1
+     }
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "README production rules 3 + 11",
+     "note": "video ends at the real end of \"So\" + 30 ms, then 2 output-clock thumbnail frames"
+    }
+   ],
+   "why": "\"So,\" + the thumbnail image restarts the loop seamlessly.",
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   },
+   "sfx": [
+    {
+     "category": "rewind",
+     "at": "beat",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "manga.page-full",
+   "roles": [
+    "ANSWER",
+    "TURN",
+    "H2",
+    "LOOP"
+   ],
+   "shot": "manga-page",
+   "status": "reserved",
+   "reservedUntil": "the creator picks a manga source (ANALYSIS_2026-12-01 §C); then kumiko panels + upscale + panel index",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "page": {
+     "kind": "image",
+     "want": "B/W manga page of the exact scene the line talks about, short side >=1080"
+    }
+   },
+   "layers": [
+    {
+     "src": "$page",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "anchorY": 0.0,
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.04,
+      "panY": -260,
+      "ease": "linear"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "category": "paper",
+     "at": "beat",
+     "gain": 0.6
+    }
+   ],
+   "durationS": [
+    1.2,
+    1.8
+   ],
+   "spec": {
+    "face": "optional",
+    "framing": "panel"
+   },
+   "evidence": [
+    {
+     "ref": "review/asset_audit/df_census/df_census.md",
+     "note": "DF: full-frame B/W pages ~1.5 s, untinted, little pan/zoom, never tilted; 5.3% of runtime (v1 13.8%)"
+    },
+    {
+     "ref": "review/refs/dfdaily/ROLE_SUMMARY.md + <vN>/shots.json",
+     "note": "grey runs on full B/W pages: v1 20.08-21.48 s (ANSWER, 1.4 s), v3 13.73-16.88 s (BELIEF: the fan's sketch, 3.1 s)"
+    }
+   ],
+   "why": "The real scene from the manga = the most truthful visual for what Araki describes; the audience likes panels. Test 15-25% of runtime."
+  },
+  {
+   "id": "manga.panel-card",
+   "roles": [
+    "ANSWER",
+    "TURN",
+    "PAYOFF"
+   ],
+   "shot": "manga-panel",
+   "status": "reserved",
+   "reservedUntil": "the creator picks a manga source (ANALYSIS_2026-12-01 §C); then kumiko panels + upscale + panel index",
+   "kind": "overlay",
+   "slots": {
+    "panel": {
+     "kind": "image",
+     "want": "one cropped panel (kumiko), face visible"
+    },
+    "panelWord": {
+     "kind": "word"
+    }
+   },
+   "layers": [
+    {
+     "src": "$panel",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.86,
+     "anchorX": 0.5,
+     "anchorY": 0.38,
+     "delayWord": "$panelWord",
+     "rotate": 0,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "category": "paper",
+     "at": "layer:0",
+     "gain": 0.55
+    }
+   ],
+   "spec": {
+    "face": "required",
+    "framing": "panel"
+   },
+   "evidence": [
+    {
+     "ref": "review/asset_audit/df_census/df_census.md",
+     "note": "DF: cropped single panels as cards, untilted"
+    }
+   ],
+   "why": "Panel as proof over the anime clip."
+  },
+  {
+   "id": "card.center-inset",
+   "roles": [
+    "CONTEXT",
+    "BELIEF",
+    "ANSWER",
+    "TURN",
+    "PAYOFF"
+   ],
+   "shot": "subject-clip",
+   "status": "measured",
+   "kind": "overlay",
+   "slots": {
+    "card": {
+     "kind": "video|image",
+     "want": "the character the line names, face visible"
+    },
+    "cardWord": {
+     "kind": "word",
+     "default": null,
+     "want": "optional: the word it appears on"
+    }
+   },
+   "layers": [
+    {
+     "src": "$card",
+     "track": "hero",
+     "fit": "hero",
+     "heroWidthFrac": 0.86,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "delayWord": "$cardWord",
+     "rotate": 0,
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 0.98,
+      "scaleTo": 1.06,
+      "ease": "easeInOut"
+     }
+    }
+   ],
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   },
+   "evidence": [
+    {
+     "ref": "review/refs/dfdaily (5 DF refs, tools/ref_analyze.py + census + roles)",
+     "note": "CARD layout = 42.5% of DF runtime (133 rows, 94 with a face); card width median 81-92% and centre y 44-51% in every role (ROLE_SUMMARY); cards barely grow (median 0-6% start->end; we keep 8% for the compile rule). Captions sit ON the card centre (DF captions at y~48%). Ours sit top/bottom (0.24/0.73): A/B."
+    }
+   ],
+   "why": "Keeps the named character on screen over a second, related clip: a visual change every ~1 s without leaving the scene."
+  },
+  {
+   "id": "transition.dip-dark",
+   "roles": [
+    "CONTEXT",
+    "BELIEF",
+    "ANSWER",
+    "TURN"
+   ],
+   "shot": "transition",
+   "status": "measured",
+   "kind": "overlay",
+   "slots": {},
+   "accents": [
+    {
+     "at": "beat",
+     "offsetFrames": -4,
+     "kind": "build",
+     "intensity": 0.9,
+     "frames": 4,
+     "color": "#000000",
+     "event": "DF dip to dark into the cut"
+    }
+   ],
+   "evidence": [
+    {
+     "ref": "review/refs/dfdaily (5 DF refs, tools/ref_analyze.py + census + roles)",
+     "note": "38 dark dips (mean luma < 22, 0.05-0.35 s) across the 5 refs: CONTEXT 8, BELIEF 9, ANSWER 11, TURN 8; many are blurred dark frames between shots. Implemented as a black `build` accent: the overlay (z 25) darkens the picture, and the captions (z 30) stay visible, as in DF (\"dark frame, caption only\")."
+    }
+   ],
+   "why": "A beat of darkness resets the eye before the next fact; cheaper than a whoosh-heavy transition."
+  },
+  {
+   "id": "answer.author-broll",
+   "roles": [
+    "ANSWER",
+    "TURN",
+    "H3"
+   ],
+   "shot": "author-clip",
+   "status": "measured",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "author": {
+     "kind": "video",
+     "want": "Araki at work: drawing hands, at the desk, interview (natural colour)"
+    }
+   },
+   "layers": [
+    {
+     "src": "$author",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "spec": {
+    "who": "Araki",
+    "face": "optional",
+    "framing": "medium|close-up",
+    "expression": "neutral"
+   },
+   "evidence": [
+    {
+     "ref": "review/refs/dfdaily (5 DF refs, tools/ref_analyze.py + census + roles)",
+     "note": "PHOTO_REAL = 7.8% of DF runtime; 10 of 23 photo beats are in ANSWER (author photo / drawing hands, ~1-2 s): v2 21.0-24.0 s, v4 11.5-14.0 s, v5 22.5-24.5 s"
+    }
+   ],
+   "why": "Re-anchors the answer to the author while the VO says \"Here's what Oda/Araki said\"."
+  },
+  {
+   "id": "belief.grey-imagined",
+   "roles": [
+    "BELIEF",
+    "CONTEXT",
+    "ANSWER"
+   ],
+   "shot": "subject-clip",
+   "status": "measured",
+   "kind": "base",
+   "baseEntrance": "cut",
+   "slots": {
+    "clip": {
+     "kind": "video|image",
+     "prep": "tools/fx.sh grey <in.mp4> public/video/<name>_grey.mp4",
+     "want": "the scene the fan imagines / the claim being doubted"
+    }
+   },
+   "layers": [
+    {
+     "src": "$clip",
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12
+     }
+    }
+   ],
+   "spec": {
+    "face": "required",
+    "framing": "close-up|medium"
+   },
+   "evidence": [
+    {
+     "ref": "review/refs/dfdaily (5 DF refs, tools/ref_analyze.py + census + roles)",
+     "note": "greyscale-filtered anime (not manga) 0.5-3 s: v3 13.73-16.88 (BELIEF, the fan's guess), v5 17.0-19.0 (CONTEXT), v4 25.6-28.1 (ANSWER->TURN, then back to colour inside one card), v2 15.5-17.0 (colour cards over a grey background). 2.7% of runtime."
+    }
+   ],
+   "why": "Grey marks \"imagined / what fans assume\"; colour returns with the real answer."
+  }
+ ],
+ "roleSfx": {},
+ "sfxCategories": {
+  "dir": "$W/sfx/<category>/ (mp3/wav/ogg/flac, rotated in file-name order)",
+  "map": {
+   "glitch": "H2 glitch reveal",
+   "impact": "H3 red flash",
+   "riser": "TURN",
+   "rewind": "LOOP",
+   "pop": "GIF cards",
+   "paper": "manga moves",
+   "rumble": "villain beats",
+   "shutter": "source/quote bar",
+   "whoosh": "autoWhoosh"
+  },
+  "fallback": "pop -> pop_7e9Is8L.mp3, glitch -> bamboo-hit-sound-effect.mp3, whoosh -> the 3 current files; others skipped with a note (tools/trim_and_mix.py)"
+ },
+ "variants": {
+  "_how": "Set brief \"variants\": {\"hookOrder\": \"...\", \"gifCount\": N}. compile_simple copies it into plan.json for the retention join (deliverable 6). Defaults when absent: hookOrder=default, gifCount=count of card.gif.",
+  "hookOrder": {
+   "default": "H1 card (h1.card-slide-zoom) -> H2 glitch subject (h2.glitch-reveal) -> H3 Araki red flash (h3.author-redflash). Araki lands ~2-3 s.",
+   "author-first": "UNTESTED. DF order: card -> author at 1.0-1.5 s -> glitch subject (all 5 DF refs). DF's line names the author ~1 s in (\"A fan once asked Oda if Killer…\"). Our line does not fit: \"When Araki was asked if/how <subject>\" names the subject at 0.65-0.87 s viewer time (Diavolo 0.82, Bucciarati 0.87), BEFORE the author slot, and the visuals must follow the VO. So this variant needs a script variant first: e.g. \"A fan once asked Araki whether <subject>…\", where \"Araki\" lands ~0.8-1.0 s and the subject after it. Then: beat A role H1 h1.card-slide-zoom from word 0; beat B role H1 h3.author-redflash starting on \"Araki\"; beat C role H2 h2.glitch-reveal on the subject word; the H3 beat uses body.cut / card.plain with Araki (one red flash per video). Check the timings in words_trimmed.json (÷ speed) before building."
+  },
+  "gifCount": "A/B variable. DF uses ZERO memes; the creator wants 3-4 GIF cards. Log the count; compare against 0-1 later."
+ },
+ "analysis": {
+  "refs": "review/refs/<set>/ (dfdaily done 2026-12-01)",
+  "run": "transcribe.py -> tools/ref_analyze.py (census id, or \"new\" + one Haiku label pass: review/refs/PROMPT_label_shots.md) -> one Haiku role pass for all videos (review/refs/PROMPT_roles_haiku.md) -> tools/ref_roles.py -> Claude turns ROLE_SUMMARY patterns into \"measured\" moves"
+ },
+ "_roleSfxNote": "2026-12-02 creator: no automatic riser on TURN; add a riser by hand only where asked (sfxPlan {\"category\":\"riser\",\"word\":N})."
+}

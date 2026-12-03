@@ -1,0 +1,813 @@
+{
+ "_README": "Template for a DF-style Short (tools/new_video.sh copies it). Beats are MOVES from moves/library.json: pick a move per beat, fill its slots (assets, words, verbatim text), set the shot spec, and use \"tweak\" only for asset-specific framing (anchorX/anchorY/crop/clipIn) or a variant. Replace every CAPS placeholder and WORD# (indices from words.json); choose ONE value in each a|b|c list. Roles: H1 H2 H3 CONTEXT BELIEF ANSWER TURN PAYOFF LOOP; split a role into more beats for pace (DF changes the picture every ~1.1 s). Never repeat a non-cut base entrance on consecutive beats (see each move's baseEntrance). Hand-write \"layers\" (instead of \"move\") only for something no move covers. How a move expands: compare plans/diavolo_moves/brief.json with plans/diavolo_punishment/brief.json, or read plans/bucciarati_dfstyle/brief.json (old style, every layer written out). See PIPELINE_new_video.md step 9.",
+ "styleFamily": "dfdaily(killer-mask)",
+ "fps": 30,
+ "musicGain": 0.078,
+ "captions": {
+  "styleFrom": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/kq/plan.json",
+  "introLastWord": -1,
+  "case": "lower",
+  "keepPunctuation": true,
+  "red": [],
+  "styleOverride": {
+   "baselineY": 1000,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "wordScale": {
+    "conclusion": 0.85,
+    "runner-up": 0.8,
+    "masutatsu": 0.8,
+    "actually": 0.9,
+    "craziest": 0.9,
+    "tezuka's": 0.9,
+    "fluffy!": 1.2,
+    "fluffy.": 1.3,
+    "experts": 1.1
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "highlight": [
+   "soft",
+   "fluffy!",
+   "fluffy.",
+   "experts"
+  ],
+  "colorWords": {
+   "0": "#FFD600",
+   "1": "#FFD600",
+   "2": "#FFD600",
+   "3": "#FFD600",
+   "4": "#FFD600",
+   "5": "#FF3B30",
+   "6": "#FF3B30",
+   "7": "#FF3B30",
+   "8": "#FFD600",
+   "9": "#FFD600",
+   "10": "#FFD600",
+   "11": "#FFD600",
+   "12": "#FF3B30",
+   "13": "#FFD600",
+   "14": "#FFD600",
+   "53": "#FFD600",
+   "119": "#FF3B30"
+  }
+ },
+ "autoWhoosh": true,
+ "_sfxPlanNote": "Moves add their own sounds (glitch on H2, impact on H3, pop on GIF cards, riser on the first TURN beat, rewind on LOOP). Add extra cues here only for word hits, e.g. {\"category\": \"pop\", \"word\": N, \"gain\": 0.55} on \"no.\".",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "tools/trim_and_mix.py: 11 segments, pauses ≤0.2s, voice-only 1.1x, music x0.078 from 1.95 s, 14 SFX, loudnorm -11.5"
+ },
+ "thumbnail": {
+  "src": "images/tezuka_1951.jpg",
+  "frames": 0,
+  "clock": "output",
+  "text": [
+   "SOFT",
+   "HANDS?"
+  ],
+  "fontSize": 120,
+  "textCenterY": 1120,
+  "objectPosition": "50% 50%",
+  "_note": "frames 0 = no thumbnail frames at the end of the video (creator 2026-12-03: custom thumbnails upload fine on the phone). Make the thumbnail separately: make_thumb.py with a REAL ARAKI PHOTO + a 2-3 word feeling question (F28)."
+ },
+ "slug": "tezuka_soft_hands",
+ "publicDir": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/tezuka_soft_hands/public",
+ "vo": "plans/tezuka_soft_hands/vo.wav",
+ "words": "words_trimmed.json",
+ "tailSeconds": 0.3,
+ "speed": 1.1,
+ "closeFinalPause": true,
+ "endTail": 0.3,
+ "defaultCredit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; photos: Wikimedia Commons",
+ "creditLine": "Araki · Steel Ball Run Vol. 5 author's note (VIZ) · Shueisha MANGA MILLION",
+ "captionFixes": {},
+ "strips": [
+  {
+   "id": "q3",
+   "kind": "quote",
+   "beatId": "b14",
+   "fromWord": 109,
+   "toWord": 116,
+   "text": "“...I'm sure that Gyro's hands are very soft and fluffy.”",
+   "credit": "Araki · Steel Ball Run Vol. 5 author's note · VIZ translation",
+   "highlightWords": [
+    "soft",
+    "fluffy.”"
+   ]
+  }
+ ],
+ "accents": [
+  {
+   "word": 53,
+   "offsetFrames": 0,
+   "kind": "shake",
+   "intensity": 7,
+   "frames": 5,
+   "color": "#FFFFFF",
+   "event": "'fluffy!' shake"
+  },
+  {
+   "word": 82,
+   "offsetFrames": 0,
+   "kind": "flash",
+   "intensity": 0.7,
+   "frames": 6,
+   "color": "#FFFFFF",
+   "event": "'experts' flash"
+  },
+  {
+   "word": 119,
+   "offsetFrames": 0,
+   "kind": "shake",
+   "intensity": 9,
+   "frames": 6,
+   "color": "#FFFFFF",
+   "event": "final 'fluffy.' shake"
+  }
+ ],
+ "sfxPlan": [
+  {
+   "file": "awkward-moment.mp3",
+   "atZero": true,
+   "gain": 0.75
+  },
+  {
+   "category": "pop",
+   "word": 5,
+   "gain": 0.6
+  },
+  {
+   "category": "pop",
+   "word": 24,
+   "gain": 0.6
+  },
+  {
+   "category": "pop",
+   "word": 47,
+   "gain": 0.6
+  },
+  {
+   "category": "pop",
+   "word": 69,
+   "gain": 0.6
+  },
+  {
+   "category": "pop",
+   "word": 117,
+   "gain": 0.6
+  }
+ ],
+ "noWhoosh": [
+  "b00"
+ ],
+ "clipProvenance": {
+  "tezuka_1951.jpg": "Wikimedia Commons: Osamu_Tezuka_1951_Scan10008-2.JPG (Osamu Tezuka, 1951)",
+  "oyama.jpg": "Wikimedia Commons: Masutatsu_Oyama_karate.jpg",
+  "gif_squish.mp4": "Giphy 3ohjUP8CgsfQt5vkTC (memes/CREDITS.txt)",
+  "gyro_*/ep1_*/twixtor_gyro_point/trailer_gyro_*/jg_ride/araki_*/drawing_undo/speed_lines": "plans/johnny_gyro_cried/public/video",
+  "trailer_gyro_balls": "WORK/remotion_johnny_gyro/public/video",
+  "araki_desk": "plans/dragonball_bubble/public/video",
+  "araki_kq_portrait.png": "WORK/remotion_killer_queen/public/images/hook_araki_portrait.png (KQ intro)",
+  "poker_under_arms.png": "library/sources/images/_unsorted/poker-under-arms-wsj.png (WSJ title page, \"第20回手塚賞準入選作品\")",
+  "oyama_bottle.png": "crop of oyama.jpg (hand chopping a bottle neck), upscaled + sharpened"
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "role": "H1",
+   "startWord": 0,
+   "why": "hook 'When Araki wrote about shaking': the Araki desk portrait used in the KQ intro (creator 12-03)",
+   "move": "h1.card-slide-zoom",
+   "fill": {
+    "clip": "images/araki_kq_portrait.png"
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b01",
+   "role": "H3",
+   "startWord": 5,
+   "why": "'Osamu Tezuka's hand,': Tezuka's photo POPS in (pop sound) over the blurred Araki portrait",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "fill": {
+    "clip": "images/araki_kq_portrait.png",
+    "card": "images/tezuka_1951.jpg",
+    "cardWord": 5
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral",
+    "cards": [
+     {
+      "who": "Osamu Tezuka (photo)",
+      "expression": "smug"
+     }
+    ]
+   },
+   "tweak": {
+    "layers": [
+     {
+      "treatments": [
+       {
+        "fromS": 0,
+        "toS": 8,
+        "blur": 10,
+        "dim": 0.3,
+        "ramp": 0,
+        "reason": "blurred bg behind the Tezuka pop"
+       }
+      ]
+     },
+     {
+      "heroWidthFrac": 0.85,
+      "anchorY": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "id": "b01b",
+   "role": "H3",
+   "startWord": 8,
+   "why": "'his conclusion wasn't': Araki close (no sound; replaces the red-flash move, which carried an impact hit)",
+   "move": "body.zoom-blur",
+   "fill": {
+    "clip": "video/araki_close.mp4"
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "b02",
+   "role": "H2",
+   "startWord": 12,
+   "why": "'what Gyro fans expect.' (bamboo-free; Gyro named): Gyro close",
+   "move": "body.cut",
+   "fill": {
+    "clip": "video/gyro_face.mp4"
+   },
+   "shot": {
+    "who": "Gyro",
+    "expression": "smug"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "b03",
+   "role": "CONTEXT",
+   "startWord": 15,
+   "why": "'It was late 1980,': Araki drawing",
+   "move": "body.push",
+   "fill": {
+    "clip": "video/drawing_undo.mp4",
+    "dir": "up"
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral",
+    "face": "optional"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "b04",
+   "role": "CONTEXT",
+   "startWord": 19,
+   "why": "'runner-up for the Tezuka Award.': English card (1980 TEZUKA AWARD / RUNNER-UP / Poker Under Arms art, Japanese text cropped out) POPS in on 'runner-up'",
+   "move": [
+    "body.whip-pan",
+    "card.center-inset"
+   ],
+   "fill": {
+    "clip": "video/araki_desk.mp4",
+    "dir": "left",
+    "card": "images/runner_up_card_en.png",
+    "cardWord": 24
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral",
+    "face": "optional",
+    "cards": [
+     {
+      "who": "Poker Under Arms title page",
+      "expression": "neutral"
+     }
+    ]
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.3,
+      "treatments": [
+       {
+        "fromS": 0,
+        "toS": 8,
+        "blur": 10,
+        "dim": 0.3,
+        "ramp": 0,
+        "reason": "blurred bg behind the runner-up page"
+       }
+      ]
+     },
+     {
+      "heroWidthFrac": 0.7,
+      "anchorY": 0.24
+     }
+    ]
+   }
+  },
+  {
+   "id": "b05",
+   "role": "ANSWER",
+   "startWord": 29,
+   "why": "'He shook the hand of the god of manga himself,': the Tezuka photo, framed on his hand",
+   "move": "body.zoom-blur",
+   "fill": {
+    "clip": "images/tezuka_1951.jpg"
+   },
+   "shot": {
+    "who": "Osamu Tezuka (hand)",
+    "expression": "smug"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "id": "b06",
+   "role": "ANSWER",
+   "startWord": 39,
+   "why": "'and his first thought was:': Araki close",
+   "move": "body.cut",
+   "fill": {
+    "clip": "video/araki_close.mp4"
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "b07",
+   "role": "ANSWER",
+   "startWord": 44,
+   "why": "'Wow, a manga artist's hand is so soft and fluffy!' (shake on 'fluffy!'): SQUISHY-toy GIF (hands squeezing) centred over speed lines (no quote strip here: ONE thing on screen, like the hits; 12-03 analysis)",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "fill": {
+    "clip": "video/speed_lines.mp4",
+    "card": "video/gif_squish.mp4",
+    "cardWord": 47
+   },
+   "shot": {
+    "who": "speed lines",
+    "expression": "neutral",
+    "face": "none",
+    "cards": [
+     {
+      "who": "squishy toy in hands (GIF)",
+      "expression": "neutral"
+     }
+    ]
+   },
+   "tweak": {
+    "layers": [
+     null,
+     {
+      "heroWidthFrac": 1.0,
+      "anchorY": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "role": "CONTEXT",
+   "startWord": 54,
+   "why": "'Later, he shook hands with Masutatsu Oyama, a karate master.' (bamboo on 'Oyama,'): real photo of Oyama striking",
+   "move": "body.push",
+   "fill": {
+    "clip": "images/oyama.jpg",
+    "dir": "up"
+   },
+   "shot": {
+    "who": "Masutatsu Oyama (photo)",
+    "expression": "angry",
+    "face": "optional"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "b09",
+   "role": "ANSWER",
+   "startWord": 64,
+   "why": "'So he actually smashes bottles…': slow-mo glass-shatter GIF (Giphy XF4wJscM7BBjYyGept) POPS in on 'smashes' over the blurred Oyama photo",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "fill": {
+    "clip": "images/oyama.jpg",
+    "card": "video/gif_bottle_smash.mp4",
+    "cardWord": 69
+   },
+   "shot": {
+    "who": "Masutatsu Oyama (photo)",
+    "expression": "angry",
+    "face": "optional",
+    "cards": [
+     {
+      "who": "glass bottle shattering (GIF)",
+      "expression": "neutral"
+     }
+    ]
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.45,
+      "treatments": [
+       {
+        "fromS": 0,
+        "toS": 8,
+        "blur": 10,
+        "dim": 0.3,
+        "ramp": 0,
+        "reason": "blurred Oyama behind the bottle crop"
+       }
+      ]
+     },
+     {
+      "heroWidthFrac": 0.9,
+      "anchorY": 0.28
+     }
+    ]
+   }
+  },
+  {
+   "id": "b10",
+   "role": "TURN",
+   "startWord": 77,
+   "why": "'So Araki decided that all experts must have soft hands.' (flash on 'experts'): Araki wide, deadpan",
+   "move": "body.cut",
+   "fill": {
+    "clip": "video/araki_wide.mp4"
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral"
+   }
+  },
+  {
+   "id": "b11",
+   "role": "TURN",
+   "startWord": 87,
+   "why": "'And the craziest part?': Gyro's eyes wide",
+   "move": "body.zoom-blur",
+   "fill": {
+    "clip": "video/gyro_eyes_wide.mp4"
+   },
+   "shot": {
+    "who": "Gyro",
+    "expression": "shocked"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.86
+     }
+    ]
+   }
+  },
+  {
+   "id": "b12",
+   "role": "CONTEXT",
+   "startWord": 91,
+   "why": "'He wrote this in a Steel Ball Run volume.': the race start",
+   "move": "body.push",
+   "fill": {
+    "clip": "video/ep1_race_start.mp4",
+    "dir": "up"
+   },
+   "shot": {
+    "who": "SBR race start",
+    "expression": "neutral",
+    "face": "optional"
+   }
+  },
+  {
+   "id": "b13",
+   "role": "ANSWER",
+   "startWord": 100,
+   "why": "'Nobody has ever told Araki he has soft hands.': Araki overhead at the desk",
+   "move": "body.cut",
+   "fill": {
+    "clip": "video/araki_overhead.mp4"
+   },
+   "shot": {
+    "who": "Araki",
+    "expression": "neutral",
+    "face": "optional"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "b14",
+   "role": "PAYOFF",
+   "startWord": 109,
+   "why": "'But he's sure that Gyro's hands' (bamboo on 'Gyro's'): Gyro holding his steel balls; quote strip q3",
+   "move": "body.whip-pan",
+   "fill": {
+    "clip": "video/trailer_gyro_balls.mp4",
+    "dir": "right"
+   },
+   "shot": {
+    "who": "Gyro (hands with steel balls)",
+    "expression": "smug"
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "b15",
+   "role": "PAYOFF",
+   "startWord": 116,
+   "why": "'are very soft and fluffy. So,' (shake on 'fluffy.'): squishy GIF callback centred over Gyro's hands (blurred), held to the end",
+   "move": [
+    "body.cut",
+    "card.center-inset"
+   ],
+   "fill": {
+    "clip": "video/twixtor_gyro_point.mp4",
+    "card": "video/gif_squish.mp4",
+    "cardWord": 117
+   },
+   "shot": {
+    "who": "Gyro (hands)",
+    "expression": "smug",
+    "cards": [
+     {
+      "who": "squishy toy in hands (GIF)",
+      "expression": "neutral"
+     }
+    ]
+   },
+   "tweak": {
+    "layers": [
+     {
+      "anchorX": 0.5,
+      "treatments": [
+       {
+        "fromS": 0,
+        "toS": 8,
+        "blur": 10,
+        "dim": 0.3,
+        "ramp": 0,
+        "reason": "blurred Gyro behind the squish callback"
+       }
+      ]
+     },
+     {
+      "heroWidthFrac": 0.8,
+      "anchorY": 0.3
+     }
+    ]
+   }
+  }
+ ],
+ "variants": {
+  "gifCount": 1,
+  "length": "~28 s at 1.2x",
+  "quoteStyle": "white strips",
+  "edit": "calm, deadpan comedy: the photos carry the joke; 1 GIF used twice (callback)",
+  "ending": "'So,' closeFinalPause"
+ },
+ "sfx": [
+  {
+   "file": "awkward-moment.mp3",
+   "at": 0.0,
+   "gain": 0.75,
+   "peakOffset": 0.03264583333333333,
+   "peakAt": 0.03264583333333333,
+   "targetFrame": 0,
+   "delaySamples": 0,
+   "alignment": "zero"
+  },
+  {
+   "file": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/sfx/pop/pop_01_hard_click.wav",
+   "at": 0.9286875,
+   "gain": 0.6,
+   "peakOffset": 0.004645833333333333,
+   "peakAt": 0.9333333333333333,
+   "targetFrame": 28,
+   "delaySamples": 44577,
+   "alignment": "peak"
+  },
+  {
+   "file": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/sfx/pop/pop_02_bubble.wav",
+   "at": 5.838916666666667,
+   "gain": 0.6,
+   "peakOffset": 0.12775,
+   "peakAt": 5.966666666666667,
+   "targetFrame": 179,
+   "delaySamples": 280268,
+   "alignment": "peak"
+  },
+  {
+   "file": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/sfx/pop/pop_03_dry.wav",
+   "at": 10.8234375,
+   "gain": 0.6,
+   "peakOffset": 0.043229166666666666,
+   "peakAt": 10.866666666666667,
+   "targetFrame": 326,
+   "delaySamples": 519525,
+   "alignment": "peak"
+  },
+  {
+   "file": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/sfx/pop/pop_01_hard_click.wav",
+   "at": 16.862020833333332,
+   "gain": 0.6,
+   "peakOffset": 0.004645833333333333,
+   "peakAt": 16.866666666666667,
+   "targetFrame": 506,
+   "delaySamples": 809377,
+   "alignment": "peak"
+  },
+  {
+   "file": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/sfx/pop/pop_02_bubble.wav",
+   "at": 27.805583333333335,
+   "gain": 0.6,
+   "peakOffset": 0.12775,
+   "peakAt": 27.933333333333334,
+   "targetFrame": 838,
+   "delaySamples": 1334668,
+   "alignment": "peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 2.0266041666666665,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 2.0999999999999996,
+   "targetFrame": 63,
+   "delaySamples": 97277,
+   "alignment": "peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 3.988958333333333,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 4.066666666666666,
+   "targetFrame": 122,
+   "delaySamples": 191470,
+   "alignment": "peak"
+  },
+  {
+   "file": "whoosh-wind.mp3",
+   "at": 4.903979166666667,
+   "gain": 0.5,
+   "peakOffset": 0.1626875,
+   "peakAt": 5.066666666666666,
+   "targetFrame": 152,
+   "delaySamples": 235391,
+   "alignment": "peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 7.193270833333333,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 7.266666666666667,
+   "targetFrame": 218,
+   "delaySamples": 345277,
+   "alignment": "peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 12.588958333333334,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 12.666666666666668,
+   "targetFrame": 380,
+   "delaySamples": 604270,
+   "alignment": "peak"
+  },
+  {
+   "file": "whoosh-wind.mp3",
+   "at": 21.503979166666667,
+   "gain": 0.5,
+   "peakOffset": 0.1626875,
+   "peakAt": 21.666666666666668,
+   "targetFrame": 650,
+   "delaySamples": 1032191,
+   "alignment": "peak"
+  },
+  {
+   "file": "woosh_CgcHxGh.mp3",
+   "at": 22.493270833333334,
+   "gain": 0.5,
+   "peakOffset": 0.07339583333333333,
+   "peakAt": 22.566666666666666,
+   "targetFrame": 677,
+   "delaySamples": 1079677,
+   "alignment": "peak"
+  },
+  {
+   "file": "woosh_s21KzKN.mp3",
+   "at": 26.288958333333333,
+   "gain": 0.5,
+   "peakOffset": 0.07770833333333334,
+   "peakAt": 26.366666666666667,
+   "targetFrame": 791,
+   "delaySamples": 1261870,
+   "alignment": "peak"
+  }
+ ],
+ "_sfxRule": "creator 12-03: NO hit unless something pops on screen. Pops only on card pop-ins: Tezuka photo (5), runner-up page (24), squish GIF (47), bottle crop (69), squish callback (117)."
+}

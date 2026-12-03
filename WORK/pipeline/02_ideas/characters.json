@@ -1,0 +1,641 @@
+{
+ "_note": "name -> [part label, [spellings]]. Part labels: Part 1..9, OVA, Rohan, Baoh, Other.",
+ "characters": {
+  "Jonathan Joestar": [
+   "Part 1",
+   [
+    "Jonathan",
+    "Jonathan Joestar",
+    "Jonathan Joestar"
+   ]
+  ],
+  "Dio Brando": [
+   "Part 1",
+   [
+    "Dio",
+    "DIO",
+    "Dio Brando",
+    "Dio Brand"
+   ]
+  ],
+  "Erina Pendleton": [
+   "Part 1",
+   [
+    "Erina"
+   ]
+  ],
+  "Will A. Zeppeli": [
+   "Part 1",
+   [
+    "Zeppeli",
+    "Will Zeppeli",
+    "Will A. Zeppeli",
+    "Zeppelli"
+   ]
+  ],
+  "Speedwagon": [
+   "Part 1",
+   [
+    "Speedwagon",
+    "Robert E.O. Speedwagon"
+   ]
+  ],
+  "Tarkus": [
+   "Part 1",
+   [
+    "Tarkus"
+   ]
+  ],
+  "Bruford": [
+   "Part 1",
+   [
+    "Bruford"
+   ]
+  ],
+  "Joseph Joestar": [
+   "Part 2",
+   [
+    "Joseph Joestar",
+    "Joseph",
+    "Joseph Joestar"
+   ]
+  ],
+  "Caesar Zeppeli": [
+   "Part 2",
+   [
+    "Caesar",
+    "Cesar",
+    "Caesar Zeppeli"
+   ]
+  ],
+  "Lisa Lisa": [
+   "Part 2",
+   [
+    "Lisa Lisa",
+    "Lisa-Lisa",
+    "Elizabeth Joestar"
+   ]
+  ],
+  "Straizo": [
+   "Part 2",
+   [
+    "Straizo",
+    "Stroheim",
+    "Rudol von Stroheim"
+   ]
+  ],
+  "Kars": [
+   "Part 2",
+   [
+    "Kars"
+   ]
+  ],
+  "Wamuu": [
+   "Part 2",
+   [
+    "Wamuu",
+    "Wammu"
+   ]
+  ],
+  "Esidisi": [
+   "Part 2",
+   [
+    "Esidisi",
+    "Aesidisi"
+   ]
+  ],
+  "Santana": [
+   "Part 2",
+   [
+    "Santana"
+   ]
+  ],
+  "Jotaro Kujo": [
+   "Part 3",
+   [
+    "Jotaro",
+    "Jotaro Kujo",
+    "Kujo Jotaro"
+   ]
+  ],
+  "Kakyoin": [
+   "Part 3",
+   [
+    "Kakyoin",
+    "Noriaki Kakyoin",
+    "Kakyouin"
+   ]
+  ],
+  "Polnareff": [
+   "Part 3",
+   [
+    "Polnareff",
+    "Jean Pierre Polnareff"
+   ]
+  ],
+  "Avdol": [
+   "Part 3",
+   [
+    "Avdol",
+    "Muhammad Avdol",
+    "Abdul"
+   ]
+  ],
+  "Iggy": [
+   "Part 3",
+   [
+    "Iggy"
+   ]
+  ],
+  "Star Platinum": [
+   "Part 3",
+   [
+    "Star Platinum"
+   ]
+  ],
+  "The World": [
+   "Part 3",
+   [
+    "The World",
+    "Za Warudo"
+   ]
+  ],
+  "Hol Horse": [
+   "Part 3",
+   [
+    "Hol Horse"
+   ]
+  ],
+  "J. Geil": [
+   "Part 3",
+   [
+    "J. Geil",
+    "J Geil"
+   ]
+  ],
+  "Vanilla Ice": [
+   "Part 3",
+   [
+    "Vanilla Ice"
+   ]
+  ],
+  "Hierophant Green": [
+   "Part 3",
+   [
+    "Hierophant Green"
+   ]
+  ],
+  "Silver Chariot": [
+   "Part 3",
+   [
+    "Silver Chariot"
+   ]
+  ],
+  "Holy Kujo": [
+   "Part 3",
+   [
+    "Holy Kujo",
+    "Holly Kujo"
+   ]
+  ],
+  "Josuke Higashikata": [
+   "Part 4",
+   [
+    "Josuke",
+    "Josuke Higashikata",
+    "Jousuke"
+   ]
+  ],
+  "Okuyasu": [
+   "Part 4",
+   [
+    "Okuyasu",
+    "Okuyasu Nijimura"
+   ]
+  ],
+  "Koichi Hirose": [
+   "Part 4",
+   [
+    "Koichi",
+    "Koichi Hirose"
+   ]
+  ],
+  "Rohan Kishibe": [
+   "Rohan",
+   [
+    "Rohan",
+    "Rohan Kishibe",
+    "Kishibe Rohan"
+   ]
+  ],
+  "Yoshikage Kira": [
+   "Part 4",
+   [
+    "Kira",
+    "Yoshikage Kira"
+   ]
+  ],
+  "Yukako": [
+   "Part 4",
+   [
+    "Yukako",
+    "Yamagishi"
+   ]
+  ],
+  "Reimi": [
+   "Part 4",
+   [
+    "Reimi"
+   ]
+  ],
+  "Crazy Diamond": [
+   "Part 4",
+   [
+    "Crazy Diamond"
+   ]
+  ],
+  "Killer Queen": [
+   "Part 4",
+   [
+    "Killer Queen"
+   ]
+  ],
+  "Heaven's Door": [
+   "Rohan",
+   [
+    "Heaven's Door",
+    "Heavens Door"
+   ]
+  ],
+  "Tonio": [
+   "Part 4",
+   [
+    "Tonio"
+   ]
+  ],
+  "Morioh": [
+   "Part 4",
+   [
+    "Morioh"
+   ]
+  ],
+  "Giorno Giovanna": [
+   "Part 5",
+   [
+    "Giorno",
+    "Giorno Giovanna",
+    "Giogio"
+   ]
+  ],
+  "Bruno Bucciarati": [
+   "Part 5",
+   [
+    "Bucciarati",
+    "Bruno Bucciarati",
+    "Buccellati"
+   ]
+  ],
+  "Mista": [
+   "Part 5",
+   [
+    "Mista",
+    "Guido Mista"
+   ]
+  ],
+  "Narancia": [
+   "Part 5",
+   [
+    "Narancia"
+   ]
+  ],
+  "Abbacchio": [
+   "Part 5",
+   [
+    "Abbacchio",
+    "Leone Abbacchio"
+   ]
+  ],
+  "Fugo": [
+   "Part 5",
+   [
+    "Fugo",
+    "Pannacotta Fugo"
+   ]
+  ],
+  "Trish Una": [
+   "Part 5",
+   [
+    "Trish",
+    "Trish Una"
+   ]
+  ],
+  "Diavolo": [
+   "Part 5",
+   [
+    "Diavolo",
+    "Doppio"
+   ]
+  ],
+  "Gold Experience": [
+   "Part 5",
+   [
+    "Gold Experience"
+   ]
+  ],
+  "King Crimson": [
+   "Part 5",
+   [
+    "King Crimson"
+   ]
+  ],
+  "Sticky Fingers": [
+   "Part 5",
+   [
+    "Sticky Fingers"
+   ]
+  ],
+  "Passione": [
+   "Part 5",
+   [
+    "Passione"
+   ]
+  ],
+  "Jolyne Cujoh": [
+   "Part 6",
+   [
+    "Jolyne",
+    "Jolyne Cujoh",
+    "Jolyne Kujo"
+   ]
+  ],
+  "Ermes": [
+   "Part 6",
+   [
+    "Ermes"
+   ]
+  ],
+  "Foo Fighters": [
+   "Part 6",
+   [
+    "Foo Fighters",
+    "F.F."
+   ]
+  ],
+  "Weather Report": [
+   "Part 6",
+   [
+    "Weather Report"
+   ]
+  ],
+  "Anasui": [
+   "Part 6",
+   [
+    "Anasui",
+    "Narciso Anasui"
+   ]
+  ],
+  "Emporio": [
+   "Part 6",
+   [
+    "Emporio",
+    "Emporio Alnino"
+   ]
+  ],
+  "Pucci": [
+   "Part 6",
+   [
+    "Pucci",
+    "Enrico Pucci"
+   ]
+  ],
+  "Stone Free": [
+   "Part 6",
+   [
+    "Stone Free"
+   ]
+  ],
+  "Made in Heaven": [
+   "Part 6",
+   [
+    "Made in Heaven"
+   ]
+  ],
+  "Johnny Joestar": [
+   "Part 7",
+   [
+    "Johnny",
+    "Johnny Joestar"
+   ]
+  ],
+  "Gyro Zeppeli": [
+   "Part 7",
+   [
+    "Gyro",
+    "Gyro Zeppeli"
+   ]
+  ],
+  "Diego Brando": [
+   "Part 7",
+   [
+    "Diego",
+    "Diego Brando",
+    "DIO (Part 7)"
+   ]
+  ],
+  "Funny Valentine": [
+   "Part 7",
+   [
+    "Valentine",
+    "Funny Valentine",
+    "Funny Valentine"
+   ]
+  ],
+  "Lucy Steel": [
+   "Part 7",
+   [
+    "Lucy Steel"
+   ]
+  ],
+  "Hot Pants": [
+   "Part 7",
+   [
+    "Hot Pants"
+   ]
+  ],
+  "Mountain Tim": [
+   "Part 7",
+   [
+    "Mountain Tim"
+   ]
+  ],
+  "Sandman": [
+   "Part 7",
+   [
+    "Sandman"
+   ]
+  ],
+  "Tusk": [
+   "Part 7",
+   [
+    "Tusk"
+   ]
+  ],
+  "Slow Dancer": [
+   "Part 7",
+   [
+    "Slow Dancer"
+   ]
+  ],
+  "Silver Bullet": [
+   "Part 7",
+   [
+    "Silver Bullet"
+   ]
+  ],
+  "Pocoloco": [
+   "Part 7",
+   [
+    "Pocoloco"
+   ]
+  ],
+  "Steel Ball Run": [
+   "Part 7",
+   [
+    "Steel Ball Run",
+    "SBR"
+   ]
+  ],
+  "Gappy": [
+   "Part 8",
+   [
+    "Gappy"
+   ]
+  ],
+  "Yasuho Hirose": [
+   "Part 8",
+   [
+    "Yasuho",
+    "Yasuho Hirose"
+   ]
+  ],
+  "Tsurugi Higashikata": [
+   "Part 8",
+   [
+    "Tsurugi"
+   ]
+  ],
+  "Jobin": [
+   "Part 8",
+   [
+    "Jobin"
+   ]
+  ],
+  "Satoru Akefu": [
+   "Part 8",
+   [
+    "Akefu",
+    "Satoru Akefu"
+   ]
+  ],
+  "Wall Eyes": [
+   "Part 8",
+   [
+    "Wall Eyes",
+    "Wonder of U",
+    "Wonder of You"
+   ]
+  ],
+  "Soft & Wet": [
+   "Part 8",
+   [
+    "Soft & Wet",
+    "Soft and Wet"
+   ]
+  ],
+  "Jodio Joestar": [
+   "Part 9",
+   [
+    "Jodio",
+    "JodiO",
+    "Jodio Joestar"
+   ]
+  ],
+  "Dragona": [
+   "Part 9",
+   [
+    "Dragona"
+   ]
+  ],
+  "Hermes": [
+   "Part 9",
+   [
+    "Hermes Costello"
+   ]
+  ],
+  "Baoh": [
+   "Baoh",
+   [
+    "Baoh",
+    "Ikuro Hashizawa"
+   ]
+  ],
+  "Cool Shock B.T.": [
+   "Other",
+   [
+    "Cool Shock",
+    "Cool Shock B.T.",
+    "Devil Boy B.T."
+   ]
+  ],
+  "Gorgeous Irene": [
+   "Other",
+   [
+    "Gorgeous Irene"
+   ]
+  ],
+  "Tezuka": [
+   "Other",
+   [
+    "Tezuka",
+    "Osamu Tezuka"
+   ]
+  ],
+  "Purple Haze": [
+   "Part 5",
+   [
+    "Purple Haze"
+   ]
+  ],
+  "OVA": [
+   "OVA",
+   [
+    "OVA",
+    "OAV"
+   ]
+  ],
+  "Hamon": [
+   "Part 1",
+   [
+    "Hamon"
+   ]
+  ]
+ },
+ "series": {
+  "Phantom Blood": "Part 1",
+  "Battle Tendency": "Part 2",
+  "Stardust Crusaders": "Part 3",
+  "Diamond is Unbreakable": "Part 4",
+  "Diamond Is Unbreakable": "Part 4",
+  "Golden Wind": "Part 5",
+  "Vento Aureo": "Part 5",
+  "Stone Ocean": "Part 6",
+  "Steel Ball Run": "Part 7",
+  "JoJolion": "Part 8",
+  "JOJOLands": "Part 9",
+  "The JOJOLands": "Part 9",
+  "Thus Spoke Rohan": "Rohan",
+  "Rohan at the Louvre": "Rohan",
+  "Rohan Kishibe": "Rohan",
+  "Baoh": "Baoh"
+ }
+}

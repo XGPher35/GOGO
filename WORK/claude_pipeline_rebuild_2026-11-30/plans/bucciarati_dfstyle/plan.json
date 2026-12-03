@@ -1,0 +1,2911 @@
+{
+ "schemaVersion": "fermi-plan/1",
+ "slug": "bucciarati_dfstyle",
+ "styleFamily": "dfdaily(killer-mask)+moving-hook-card",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "sourceFrames": 836,
+ "speed": 1.1,
+ "outputFrames": 760,
+ "publicDir": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public",
+ "audio": {
+  "src": "audio/mix.wav",
+  "speedBaked": true,
+  "volume": 1,
+  "notes": "VO pauses capped at 0.2s (vo_trimmed.wav, 7 segments, cut only inside silences; words_trimmed.json remapped; final gap before So closed) + feel-the-funk x0.078 from 1.95 s + SFX awkward-moment.mp3@0.000s x0.75 (peak 0.033s), bamboo-hit-sound-effect.mp3@1.975s x0.8 (peak 2.033s), pop_7e9Is8L.mp3@4.629s x0.55 (peak 4.700s), cha-ching-money.mp3@10.133s x0.4 (peak 10.133s), pop_7e9Is8L.mp3@15.229s x0.5 (peak 15.300s), pop_7e9Is8L.mp3@19.529s x0.55 (peak 19.600s), woosh_CgcHxGh.mp3@2.993s x0.5 (peak 3.067s), woosh_s21KzKN.mp3@4.056s x0.5 (peak 4.133s), whoosh-wind.mp3@6.971s x0.5 (peak 7.133s), woosh_CgcHxGh.mp3@12.227s x0.5 (peak 12.300s), woosh_s21KzKN.mp3@16.622s x0.5 (peak 16.700s), whoosh-wind.mp3@20.271s x0.5 (peak 20.433s), woosh_CgcHxGh.mp3@22.627s x0.5 (peak 22.700s); decoded SFX peaks aligned to visual frames; loudnorm I=-11.5 TP=-1; voice-only 1.1x pitch-preserving; music/SFX unstretched. trim_and_mix.py"
+ },
+ "wordTimings": {
+  "src": "words_trimmed.json",
+  "count": 117,
+  "clock": "seconds at 1.0x -> frames round(s*fps)"
+ },
+ "thumbnail": {
+  "src": "images/01_gang-together_b.jpg",
+  "frames": 2,
+  "clock": "output",
+  "text": [
+   "THEY DIDN'T",
+   "SELL DRUGS?"
+  ],
+  "fontSize": 130,
+  "textCenterY": 1120,
+  "objectPosition": "50% 40%",
+  "fromFrame": 758,
+  "toFrame": 760
+ },
+ "beats": [
+  {
+   "id": "b00",
+   "role": "question",
+   "wordStart": 0,
+   "wordEnd": 4,
+   "text": "When Araki was asked how",
+   "from": 0,
+   "to": 29,
+   "hook": true,
+   "layers": [
+    {
+     "id": "b00.base0",
+     "z": 1,
+     "track": "base",
+     "from": 0,
+     "to": 29,
+     "asset": {
+      "id": "bucc_fly",
+      "src": "video/bucc_fly.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.083333,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.1,
+      "scaleTo": 1.2,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 29,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 14,
+       "dim": 0.3,
+       "ramp": 0,
+       "reason": "DF: blurred copy of the card behind it",
+       "from": 0,
+       "to": 90
+      }
+     ]
+    },
+    {
+     "id": "b00.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 0,
+     "to": 29,
+     "asset": {
+      "id": "bucc_fly",
+      "src": "video/bucc_fly.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.083333,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "slide-up",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.65,
+      "scaleTo": 4.0,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeIn",
+      "holdFrames": 5
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 29,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "DF hook (measured 12-01): card visible low (y≈86%, 65% wide) on frame 1, slides up to centre in 0.15 s, THEN accelerating zoom until it fills the frame"
+  },
+  {
+   "id": "b01",
+   "role": "subject",
+   "wordStart": 5,
+   "wordEnd": 8,
+   "text": "Bucciarati's gang made money",
+   "from": 29,
+   "to": 67,
+   "hook": true,
+   "layers": [
+    {
+     "id": "b01.base0",
+     "z": 1,
+     "track": "base",
+     "from": 29,
+     "to": 67,
+     "asset": {
+      "id": "bucc_glitch",
+      "src": "video/bucc_glitch.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.376375,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.18,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 67,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "DF subject reveal: Bucciarati glitch B&W -> colour, full screen, zoom"
+  },
+  {
+   "id": "b02",
+   "role": "subject",
+   "wordStart": 9,
+   "wordEnd": 12,
+   "text": "before they met Giorno,",
+   "from": 67,
+   "to": 101,
+   "hook": true,
+   "layers": [
+    {
+     "id": "b02.base0",
+     "z": 1,
+     "track": "base",
+     "from": 67,
+     "to": 101,
+     "asset": {
+      "id": "giorno_glare",
+      "src": "video/giorno_glare.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.1,
+      "rate": 1.0,
+      "durationS": 3.366667,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.35,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.05,
+      "scaleTo": 1.22,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 101,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "before they met Giorno: Giorno full screen (hard cut)"
+  },
+  {
+   "id": "b03",
+   "role": "author",
+   "wordStart": 13,
+   "wordEnd": 16,
+   "text": "and Araki's answer was",
+   "from": 101,
+   "to": 137,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b03.base0",
+     "z": 1,
+     "track": "base",
+     "from": 101,
+     "to": 137,
+     "asset": {
+      "id": "araki_flash",
+      "src": "video/araki_flash.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.2,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.42,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "push",
+      "frames": 6,
+      "start": 137,
+      "direction": "up"
+     },
+     "bg": []
+    }
+   ],
+   "why": "Araki's answer: natural colour, 3-frame red flash on the cut only (DF greys Oda only because his shot runs into the glitch reveal; ours doesn't)"
+  },
+  {
+   "id": "b04",
+   "role": "contradiction",
+   "wordStart": 17,
+   "wordEnd": 18,
+   "text": "surprisingly wholesome.",
+   "from": 137,
+   "to": 176,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b04.base0",
+     "z": 1,
+     "track": "base",
+     "from": 137,
+     "to": 176,
+     "asset": {
+      "id": "11_gang-op_a",
+      "src": "images/11_gang-op_a.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 2148,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.4,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "push",
+      "frames": 6,
+      "direction": "up",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 176,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b04.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 137,
+     "to": 176,
+     "asset": {
+      "id": "02_gang-at-table",
+      "src": "images/02_gang-at-table.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.8,
+      "anchorX": 0.5,
+      "anchorY": 0.24,
+      "crop": null,
+      "rotate": -3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 176,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b04.hero2",
+     "z": 3,
+     "track": "hero",
+     "from": 155,
+     "to": 176,
+     "asset": {
+      "id": "gif_wholesome",
+      "src": "video/gif_wholesome.mp4",
+      "kind": "video",
+      "mediaW": 466,
+      "mediaH": 424,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.55,
+      "anchorX": 0.5,
+      "anchorY": 0.73,
+      "crop": null,
+      "rotate": 3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "rise",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 176,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "surprisingly wholesome: gang full screen + table card top + wholesome GIF card bottom"
+  },
+  {
+   "id": "b05",
+   "role": "context",
+   "wordStart": 19,
+   "wordEnd": 25,
+   "text": "Now, Passione runs drugs all over Italy,",
+   "from": 176,
+   "to": 235,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b05.base0",
+     "z": 1,
+     "track": "base",
+     "from": 176,
+     "to": 235,
+     "asset": {
+      "id": "diavolo_close",
+      "src": "video/diavolo_close.mp4",
+      "kind": "video",
+      "mediaW": 3840,
+      "mediaH": 2160,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 7.8,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 235,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "Passione runs drugs: Diavolo full screen + boss-shadow card"
+  },
+  {
+   "id": "b06",
+   "role": "belief",
+   "wordStart": 26,
+   "wordEnd": 35,
+   "text": "so you'd think Bucciarati's gang was in on it, too,",
+   "from": 235,
+   "to": 295,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b06.base0",
+     "z": 1,
+     "track": "base",
+     "from": 235,
+     "to": 295,
+     "asset": {
+      "id": "01_whole-gang_a",
+      "src": "images/01_whole-gang_a.jpg",
+      "kind": "image",
+      "mediaW": 2000,
+      "mediaH": 2310,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.35,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 295,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "you'd think the gang was in on it: all six faces (promo art); gang_front only showed Bucciarati's back"
+  },
+  {
+   "id": "b07",
+   "role": "answer",
+   "wordStart": 36,
+   "wordEnd": 45,
+   "text": "but according to Araki, they got paid to protect restaurants,",
+   "from": 295,
+   "to": 376,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b07.base0",
+     "z": 1,
+     "track": "base",
+     "from": 295,
+     "to": 376,
+     "asset": {
+      "id": "04_bucciarati-restaurant_a",
+      "src": "images/04_bucciarati-restaurant_a.jpg",
+      "kind": "image",
+      "mediaW": 2000,
+      "mediaH": 1926,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.3,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.4,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeOut",
+      "easeSpan": 1.0
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 376,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b07.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 334,
+     "to": 376,
+     "asset": {
+      "id": "gif_money",
+      "src": "video/gif_money.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 576,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.8,
+      "anchorX": 0.5,
+      "anchorY": 0.73,
+      "crop": null,
+      "rotate": 2,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 376,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "paid to protect restaurants: Bucciarati in the restaurant + money GIF card"
+  },
+  {
+   "id": "b08",
+   "role": "proof",
+   "wordStart": 46,
+   "wordEnd": 49,
+   "text": "they controlled the ports,",
+   "from": 376,
+   "to": 406,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b08.base0",
+     "z": 1,
+     "track": "base",
+     "from": 376,
+     "to": 406,
+     "asset": {
+      "id": "05_naples-port",
+      "src": "images/05_naples-port.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 1440,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.55,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.2,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 406,
+      "direction": "right"
+     },
+     "bg": []
+    }
+   ],
+   "why": "controlled the ports: Naples harbour"
+  },
+  {
+   "id": "b09",
+   "role": "proof",
+   "wordStart": 50,
+   "wordEnd": 56,
+   "text": "and did what he called gang work,",
+   "from": 406,
+   "to": 445,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b09.base0",
+     "z": 1,
+     "track": "base",
+     "from": 406,
+     "to": 445,
+     "asset": {
+      "id": "bucc_fight",
+      "src": "video/bucc_fight.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.961292,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.62,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "right",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 445,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "gang work: Bucciarati fighting (moving)"
+  },
+  {
+   "id": "b10",
+   "role": "reveal",
+   "wordStart": 57,
+   "wordEnd": 66,
+   "text": "and they weren't involved in gambling or drugs at all.",
+   "from": 445,
+   "to": 505,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b10.base0",
+     "z": 1,
+     "track": "base",
+     "from": 445,
+     "to": 505,
+     "asset": {
+      "id": "07_bruno-serious_a",
+      "src": "images/07_bruno-serious_a.jpg",
+      "kind": "image",
+      "mediaW": 2000,
+      "mediaH": 1126,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.45,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 505,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg under tilted card",
+       "from": 445,
+       "to": 715
+      }
+     ]
+    },
+    {
+     "id": "b10.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 445,
+     "to": 505,
+     "asset": {
+      "id": "07_bruno-serious_a",
+      "src": "images/07_bruno-serious_a.jpg",
+      "kind": "image",
+      "mediaW": 2000,
+      "mediaH": 1126,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.86,
+      "anchorX": 0.5,
+      "anchorY": 0.36,
+      "crop": [
+       300,
+       0,
+       1900,
+       1152
+      ],
+      "rotate": -4,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 505,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "DF quote layout: dim bg + tilted Bucciarati card + subtitle bar with the verbatim quote"
+  },
+  {
+   "id": "b11",
+   "role": "aside",
+   "wordStart": 67,
+   "wordEnd": 74,
+   "text": "Of course, they didn't go to school either.",
+   "from": 505,
+   "to": 551,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b11.base0",
+     "z": 1,
+     "track": "base",
+     "from": 505,
+     "to": 551,
+     "asset": {
+      "id": "08_narancia-math",
+      "src": "images/08_narancia-math.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.62,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.15,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 551,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "didn't go to school: Fugo teaching Narancia math"
+  },
+  {
+   "id": "b12",
+   "role": "turn",
+   "wordStart": 75,
+   "wordEnd": 82,
+   "text": "And the craziest part? In the same Q&A,",
+   "from": 551,
+   "to": 605,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b12.base0",
+     "z": 1,
+     "track": "base",
+     "from": 551,
+     "to": 605,
+     "asset": {
+      "id": "dance",
+      "src": "video/dance.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.769433,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 605,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "craziest part: torture-dance clip"
+  },
+  {
+   "id": "b13",
+   "role": "question",
+   "wordStart": 83,
+   "wordEnd": 90,
+   "text": "Araki was asked if they all had girlfriends.",
+   "from": 605,
+   "to": 647,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b13.base0",
+     "z": 1,
+     "track": "base",
+     "from": 605,
+     "to": 647,
+     "asset": {
+      "id": "gb_together",
+      "src": "video/gb_together.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.377375,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 647,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b13.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 605,
+     "to": 647,
+     "asset": {
+      "id": "araki_close",
+      "src": "video/araki_close.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 2.6,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.78,
+      "anchorX": 0.5,
+      "anchorY": 0.24,
+      "crop": [
+       300,
+       40,
+       1280,
+       720
+      ],
+      "rotate": 3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 647,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "asked about girlfriends: gang clip + Araki card top"
+  },
+  {
+   "id": "b14",
+   "role": "answer",
+   "wordStart": 91,
+   "wordEnd": 93,
+   "text": "His answer? No,",
+   "from": 647,
+   "to": 674,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b14.base0",
+     "z": 1,
+     "track": "base",
+     "from": 647,
+     "to": 674,
+     "asset": {
+      "id": "bucc_close",
+      "src": "video/bucc_close.mp4",
+      "kind": "video",
+      "mediaW": 1280,
+      "mediaH": 720,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 1.376375,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.2,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "whip-pan",
+      "frames": 5,
+      "start": 674,
+      "direction": "left"
+     },
+     "bg": []
+    }
+   ],
+   "why": "His answer? No: Bucciarati close-up"
+  },
+  {
+   "id": "b15",
+   "role": "payoff",
+   "wordStart": 94,
+   "wordEnd": 103,
+   "text": "because they're so popular they're always running away from girls,",
+   "from": 674,
+   "to": 749,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b15.base0",
+     "z": 1,
+     "track": "base",
+     "from": 674,
+     "to": 749,
+     "asset": {
+      "id": "10_jotaro-fangirls",
+      "src": "images/10_jotaro-fangirls.jpg",
+      "kind": "image",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.55,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "whip-pan",
+      "frames": 5,
+      "direction": "left",
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 749,
+      "direction": null
+     },
+     "bg": [
+      {
+       "blur": 6,
+       "dim": 0.55,
+       "ramp": 0,
+       "reason": "DF quote layout: dim bg under tilted card",
+       "from": 674,
+       "to": 944
+      }
+     ]
+    },
+    {
+     "id": "b15.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 674,
+     "to": 749,
+     "asset": {
+      "id": "gif_nigerundayo",
+      "src": "video/gif_nigerundayo.mp4",
+      "kind": "video",
+      "mediaW": 472,
+      "mediaH": 268,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.9,
+      "anchorX": 0.5,
+      "anchorY": 0.38,
+      "crop": null,
+      "rotate": 4,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "start": 749,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "running away from girls: dim fangirls bg + Nigerundayo GIF card + quote bar"
+  },
+  {
+   "id": "b16",
+   "role": "payoff",
+   "wordStart": 104,
+   "wordEnd": 115,
+   "text": "but apparently every single one of them thinks he's the most popular,",
+   "from": 749,
+   "to": 830,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b16.base0",
+     "z": 1,
+     "track": "base",
+     "from": 749,
+     "to": 830,
+     "asset": {
+      "id": "dance2",
+      "src": "video/dance2.mp4",
+      "kind": "video",
+      "mediaW": 1920,
+      "mediaH": 1080,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.5045,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "zoom-blur",
+      "frames": 6,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.12,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 830,
+      "direction": null
+     },
+     "bg": []
+    },
+    {
+     "id": "b16.hero1",
+     "z": 2,
+     "track": "hero",
+     "from": 785,
+     "to": 830,
+     "asset": {
+      "id": "gif_popular",
+      "src": "video/gif_popular.mp4",
+      "kind": "video",
+      "mediaW": 480,
+      "mediaH": 270,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": 4.0,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "hero",
+      "heroWidthFrac": 0.82,
+      "anchorX": 0.5,
+      "anchorY": 0.73,
+      "crop": null,
+      "rotate": -3,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "pop",
+      "frames": 5,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 0.96,
+      "scaleTo": 1.06,
+      "panX": 0,
+      "panY": 0,
+      "ease": "easeInOut"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 830,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "each thinks he is the most popular: dance2 + Mean Girls card"
+  },
+  {
+   "id": "b17",
+   "role": "payoff",
+   "wordStart": 116,
+   "wordEnd": 116,
+   "text": "so.",
+   "from": 830,
+   "to": 834,
+   "hook": false,
+   "layers": [
+    {
+     "id": "b17.base0",
+     "z": 1,
+     "track": "base",
+     "from": 830,
+     "to": 834,
+     "asset": {
+      "id": "01_gang-together_b",
+      "src": "images/01_gang-together_b.jpg",
+      "kind": "image",
+      "mediaW": 828,
+      "mediaH": 1200,
+      "clipIn": 0.0,
+      "rate": 1.0,
+      "durationS": null,
+      "credit": "JoJo imagery © Hirohiko Araki / Shueisha / David Production; memes via Giphy (library/sources/memes/CREDITS.txt)",
+      "illustrative": true
+     },
+     "layout": {
+      "fit": "cover",
+      "heroWidthFrac": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "crop": null,
+      "rotate": 0,
+      "shadow": false
+     },
+     "entrance": {
+      "type": "cut",
+      "frames": 0,
+      "direction": null,
+      "sfxPeak": null
+     },
+     "motion": {
+      "scaleFrom": 1.0,
+      "scaleTo": 1.1,
+      "panX": 0,
+      "panY": 0,
+      "ease": "linear"
+     },
+     "exit": {
+      "type": "cut",
+      "frames": 0,
+      "start": 834,
+      "direction": null
+     },
+     "bg": []
+    }
+   ],
+   "why": "'So.' loops to the thumbnail image"
+  }
+ ],
+ "captions": {
+  "source": "words_trimmed.json",
+  "style": {
+   "baselineY": 1000,
+   "centerX": 540,
+   "body": {
+    "font": "Luckiest Guy",
+    "weight": 400,
+    "size": 104,
+    "letterSpacing": 0,
+    "stroke": 22,
+    "fill": "#FFFFFF",
+    "highlight": "#FFFFFF"
+   },
+   "intro": {
+    "font": "Montserrat",
+    "weight": 900,
+    "italic": true,
+    "size": 118,
+    "scaleX": 0.84,
+    "letterSpacing": 0,
+    "stroke": 16,
+    "baselineY": 990,
+    "colors": {
+     "yellow": "#F0E400",
+     "red": "#EC1C1C"
+    }
+   },
+   "wordScale": {
+    "bucciarati's": 0.8,
+    "surprisingly": 0.85,
+    "apparently": 0.9,
+    "girlfriends.": 0.85,
+    "restaurants,": 0.85,
+    "controlled": 0.9,
+    "according": 0.9,
+    "money": 1.3,
+    "drugs": 1.3,
+    "no,": 1.5,
+    "girls,": 1.2,
+    "popular,": 1.2
+   }
+  },
+  "pop": {
+   "scale": 0.1,
+   "decay": 1.0
+  },
+  "fonts": [
+   {
+    "family": "Luckiest Guy",
+    "src": "fonts/luckiest-guy.woff",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "family": "Montserrat",
+    "src": "fonts/montserrat-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "words": [
+   {
+    "i": 0,
+    "text": "when",
+    "from": 0,
+    "to": 3,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 1,
+    "text": "araki",
+    "from": 3,
+    "to": 12,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 2,
+    "text": "was",
+    "from": 12,
+    "to": 17,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 3,
+    "text": "asked",
+    "from": 17,
+    "to": 22,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 4,
+    "text": "how",
+    "from": 22,
+    "to": 29,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 5,
+    "text": "bucciarati's",
+    "from": 29,
+    "to": 48,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 6,
+    "text": "gang",
+    "from": 48,
+    "to": 51,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 7,
+    "text": "made",
+    "from": 51,
+    "to": 58,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 8,
+    "text": "money",
+    "from": 58,
+    "to": 67,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 9,
+    "text": "before",
+    "from": 67,
+    "to": 76,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 10,
+    "text": "they",
+    "from": 76,
+    "to": 82,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 11,
+    "text": "met",
+    "from": 82,
+    "to": 86,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 12,
+    "text": "giorno,",
+    "from": 86,
+    "to": 101,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 13,
+    "text": "and",
+    "from": 101,
+    "to": 105,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 14,
+    "text": "araki's",
+    "from": 105,
+    "to": 124,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 15,
+    "text": "answer",
+    "from": 124,
+    "to": 132,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 16,
+    "text": "was",
+    "from": 132,
+    "to": 137,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 17,
+    "text": "surprisingly",
+    "from": 137,
+    "to": 157,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 18,
+    "text": "wholesome.",
+    "from": 157,
+    "to": 176,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 19,
+    "text": "now,",
+    "from": 176,
+    "to": 183,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 20,
+    "text": "passione",
+    "from": 183,
+    "to": 191,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 21,
+    "text": "runs",
+    "from": 191,
+    "to": 200,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 22,
+    "text": "drugs",
+    "from": 200,
+    "to": 208,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 23,
+    "text": "all",
+    "from": 208,
+    "to": 217,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 24,
+    "text": "over",
+    "from": 217,
+    "to": 224,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 25,
+    "text": "italy,",
+    "from": 224,
+    "to": 235,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 26,
+    "text": "so",
+    "from": 235,
+    "to": 239,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 27,
+    "text": "you'd",
+    "from": 239,
+    "to": 246,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 28,
+    "text": "think",
+    "from": 246,
+    "to": 248,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 29,
+    "text": "bucciarati's",
+    "from": 248,
+    "to": 266,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 30,
+    "text": "gang",
+    "from": 266,
+    "to": 271,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 31,
+    "text": "was",
+    "from": 271,
+    "to": 275,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 32,
+    "text": "in",
+    "from": 275,
+    "to": 278,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 33,
+    "text": "on",
+    "from": 278,
+    "to": 281,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 34,
+    "text": "it,",
+    "from": 281,
+    "to": 287,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 35,
+    "text": "too,",
+    "from": 287,
+    "to": 295,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 36,
+    "text": "but",
+    "from": 295,
+    "to": 298,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 37,
+    "text": "according",
+    "from": 298,
+    "to": 310,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 38,
+    "text": "to",
+    "from": 310,
+    "to": 315,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 39,
+    "text": "araki,",
+    "from": 315,
+    "to": 331,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 40,
+    "text": "they",
+    "from": 331,
+    "to": 333,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 41,
+    "text": "got",
+    "from": 333,
+    "to": 337,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 42,
+    "text": "paid",
+    "from": 337,
+    "to": 344,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 43,
+    "text": "to",
+    "from": 344,
+    "to": 348,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 44,
+    "text": "protect",
+    "from": 348,
+    "to": 353,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 45,
+    "text": "restaurants,",
+    "from": 353,
+    "to": 376,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 46,
+    "text": "they",
+    "from": 376,
+    "to": 378,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 47,
+    "text": "controlled",
+    "from": 378,
+    "to": 386,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 48,
+    "text": "the",
+    "from": 386,
+    "to": 391,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 49,
+    "text": "ports,",
+    "from": 391,
+    "to": 406,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 50,
+    "text": "and",
+    "from": 406,
+    "to": 408,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 51,
+    "text": "did",
+    "from": 408,
+    "to": 413,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 52,
+    "text": "what",
+    "from": 413,
+    "to": 417,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 53,
+    "text": "he",
+    "from": 417,
+    "to": 420,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 54,
+    "text": "called",
+    "from": 420,
+    "to": 425,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 55,
+    "text": "gang",
+    "from": 425,
+    "to": 432,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 56,
+    "text": "work,",
+    "from": 432,
+    "to": 445,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 57,
+    "text": "and",
+    "from": 445,
+    "to": 451,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 58,
+    "text": "they",
+    "from": 451,
+    "to": 456,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 59,
+    "text": "weren't",
+    "from": 456,
+    "to": 461,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 60,
+    "text": "involved",
+    "from": 461,
+    "to": 466,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 61,
+    "text": "in",
+    "from": 466,
+    "to": 470,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 62,
+    "text": "gambling",
+    "from": 470,
+    "to": 478,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 63,
+    "text": "or",
+    "from": 478,
+    "to": 485,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 64,
+    "text": "drugs",
+    "from": 485,
+    "to": 491,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 65,
+    "text": "at",
+    "from": 491,
+    "to": 496,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 66,
+    "text": "all.",
+    "from": 496,
+    "to": 505,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 67,
+    "text": "of",
+    "from": 505,
+    "to": 508,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 68,
+    "text": "course,",
+    "from": 508,
+    "to": 517,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 69,
+    "text": "they",
+    "from": 517,
+    "to": 520,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 70,
+    "text": "didn't",
+    "from": 520,
+    "to": 527,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 71,
+    "text": "go",
+    "from": 527,
+    "to": 530,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 72,
+    "text": "to",
+    "from": 530,
+    "to": 532,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 73,
+    "text": "school",
+    "from": 532,
+    "to": 538,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 74,
+    "text": "either.",
+    "from": 538,
+    "to": 551,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 75,
+    "text": "and",
+    "from": 551,
+    "to": 553,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 76,
+    "text": "the",
+    "from": 553,
+    "to": 555,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 77,
+    "text": "craziest",
+    "from": 555,
+    "to": 564,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 78,
+    "text": "part?",
+    "from": 564,
+    "to": 579,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 79,
+    "text": "in",
+    "from": 579,
+    "to": 581,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 80,
+    "text": "the",
+    "from": 580,
+    "to": 584,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 81,
+    "text": "same",
+    "from": 584,
+    "to": 588,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 82,
+    "text": "q&a,",
+    "from": 588,
+    "to": 605,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 83,
+    "text": "araki",
+    "from": 605,
+    "to": 611,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 84,
+    "text": "was",
+    "from": 611,
+    "to": 616,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 85,
+    "text": "asked",
+    "from": 616,
+    "to": 621,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 86,
+    "text": "if",
+    "from": 621,
+    "to": 625,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 87,
+    "text": "they",
+    "from": 625,
+    "to": 627,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 88,
+    "text": "all",
+    "from": 627,
+    "to": 630,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 89,
+    "text": "had",
+    "from": 630,
+    "to": 634,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 90,
+    "text": "girlfriends.",
+    "from": 634,
+    "to": 647,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 91,
+    "text": "his",
+    "from": 647,
+    "to": 650,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 92,
+    "text": "answer?",
+    "from": 650,
+    "to": 664,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 93,
+    "text": "no,",
+    "from": 664,
+    "to": 674,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 94,
+    "text": "because",
+    "from": 674,
+    "to": 679,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 95,
+    "text": "they're",
+    "from": 679,
+    "to": 684,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 96,
+    "text": "so",
+    "from": 684,
+    "to": 688,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 97,
+    "text": "popular",
+    "from": 688,
+    "to": 700,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 98,
+    "text": "they're",
+    "from": 700,
+    "to": 708,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 99,
+    "text": "always",
+    "from": 708,
+    "to": 714,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 100,
+    "text": "running",
+    "from": 714,
+    "to": 723,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 101,
+    "text": "away",
+    "from": 723,
+    "to": 731,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 102,
+    "text": "from",
+    "from": 731,
+    "to": 737,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 103,
+    "text": "girls,",
+    "from": 737,
+    "to": 749,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 104,
+    "text": "but",
+    "from": 749,
+    "to": 754,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 105,
+    "text": "apparently",
+    "from": 754,
+    "to": 764,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 106,
+    "text": "every",
+    "from": 764,
+    "to": 772,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 107,
+    "text": "single",
+    "from": 772,
+    "to": 778,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 108,
+    "text": "one",
+    "from": 778,
+    "to": 783,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 109,
+    "text": "of",
+    "from": 783,
+    "to": 786,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 110,
+    "text": "them",
+    "from": 786,
+    "to": 789,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 111,
+    "text": "thinks",
+    "from": 789,
+    "to": 796,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 112,
+    "text": "he's",
+    "from": 796,
+    "to": 806,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 113,
+    "text": "the",
+    "from": 806,
+    "to": 808,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 114,
+    "text": "most",
+    "from": 808,
+    "to": 813,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   },
+   {
+    "i": 115,
+    "text": "popular,",
+    "from": 813,
+    "to": 830,
+    "style": "body",
+    "color": "yellow",
+    "pop": true
+   },
+   {
+    "i": 116,
+    "text": "so.",
+    "from": 830,
+    "to": 834,
+    "style": "body",
+    "color": "white",
+    "pop": false
+   }
+  ]
+ },
+ "strips": [
+  {
+   "id": "src",
+   "kind": "subtitle",
+   "beatId": "b03",
+   "from": 101,
+   "to": 137,
+   "heading": "",
+   "text": "Feelin' JOJO, Feb 1998 · real reader Q&A",
+   "credit": "",
+   "highlightWords": [],
+   "x": 70,
+   "y": 560,
+   "width": 940,
+   "enterFrames": 6,
+   "exitFrames": 4,
+   "rotate": -2,
+   "fontSize": 42
+  },
+  {
+   "id": "q1",
+   "kind": "subtitle",
+   "beatId": "b10",
+   "from": 445,
+   "to": 505,
+   "heading": "",
+   "text": "“They weren't affiliated with the gambling and drug businesses.”",
+   "credit": "Araki · Feelin' JOJO, Feb 1998",
+   "highlightWords": [],
+   "x": 90,
+   "y": 300,
+   "width": 900,
+   "enterFrames": 6,
+   "exitFrames": 4,
+   "rotate": -4,
+   "fontSize": 44
+  },
+  {
+   "id": "q2",
+   "kind": "subtitle",
+   "beatId": "b15",
+   "from": 674,
+   "to": 749,
+   "heading": "",
+   "text": "“They're so popular that it seems like they're always running away from girls.”",
+   "credit": "Araki · Feelin' JOJO, Feb 1998",
+   "highlightWords": [],
+   "x": 80,
+   "y": 1180,
+   "width": 920,
+   "enterFrames": 6,
+   "exitFrames": 4,
+   "rotate": 4,
+   "fontSize": 44
+  }
+ ],
+ "accents": [
+  {
+   "id": "acc00",
+   "frame": 664,
+   "kind": "pulse",
+   "frames": 6,
+   "intensity": 0.35,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 664,
+    "peakSource": "word onset (no SFX track)",
+    "event": "No"
+   }
+  },
+  {
+   "id": "acc01",
+   "frame": 96,
+   "kind": "build",
+   "frames": 5,
+   "intensity": 0.9,
+   "color": "#FFFFFF",
+   "scaleBump": 0.04,
+   "sfx": {
+    "index": -1,
+    "name": "",
+    "peakFrame": 101,
+    "peakSource": "word onset (no SFX track)",
+    "event": "white build-in to Araki"
+   }
+  }
+ ],
+ "creditLines": [
+  {
+   "from": 0,
+   "to": 836,
+   "text": "Araki · Feelin' JOJO (Feb 1998) reader Q&A · fan translation (Raika)"
+  }
+ ],
+ "provenance": {
+  "compiler": "compile_simple.py",
+  "recipe": "dfdaily(killer-mask)+moving-hook-card",
+  "brief": "brief.json",
+  "inputs": [
+   {
+    "path": "brief.json",
+    "sha256": "8adbdb4e0648f4221ec9ac04158de9e0e86c5e1a6524220cd24dcfb745391eb2"
+   },
+   {
+    "path": "words_trimmed.json",
+    "sha256": "9cc93e3b9a0aebb67cb99f4bb990eb945472c69fd99d0b83c9db04e94c28fe70"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/audio/mix.wav",
+    "sha256": "c83daaacf157a5e902fd21a1863c8137be8baaa5a8740b058305971d5fa69510"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/01_gang-together_b.jpg",
+    "sha256": "c1c7569249ae671b16288805731b343bffb50fd9cb4cc7b6de24c16ea69b062e"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/01_whole-gang_a.jpg",
+    "sha256": "29a9174cc56b8ab6be754b5799645b24d6ee36e486b9659150ac9e46970c66ae"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/02_gang-at-table.jpg",
+    "sha256": "655e67fcbbd3f57077653b26dbffa0f9acc693f8f512562bd304c10451e4c2e4"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/04_bucciarati-restaurant_a.jpg",
+    "sha256": "94ba15586361f50aa295bd3d0f77fa450c42363fceab657780cd31cefb133d29"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/05_naples-port.jpg",
+    "sha256": "f6a08017f997fa7d73e66f4d01e3a2d75608e0b1a378651c8c7d11e4824b0960"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/07_bruno-serious_a.jpg",
+    "sha256": "2784d5394a9caee97a010d78e395307f29f45dc85c55949896309897dd7e6376"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/08_narancia-math.jpg",
+    "sha256": "80433fa300519478f2610899fff45b306b66bd85c71a236391c918c903ec6c2f"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/10_jotaro-fangirls.jpg",
+    "sha256": "13b538aeda3205d86583f1e580c1734c7ef92c356ba8c25544842fe70075363d"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/images/11_gang-op_a.jpg",
+    "sha256": "32c3b886a158da219d853d2e2a33d6038d0a37b491d86a3853dd4d7c5af959ee"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/araki_close.mp4",
+    "sha256": "63b53b9e1086d48b7acd9fba890a7746caec514521c8946692047d8ce778722c"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/araki_flash.mp4",
+    "sha256": "0081846e7a6f183404e7af901adabb7d3a083764344089948d9d483da0275212"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/bucc_close.mp4",
+    "sha256": "bd44675314f3ef4a75b9a81118ca4f646fc2eee5fd753e0526746034c5163dcb"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/bucc_fight.mp4",
+    "sha256": "6be937e068ee1143347b5fc568f1e7b3e076ce3c5ac1c00f0b33f03435dc990a"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/bucc_fly.mp4",
+    "sha256": "a7ebbc33fb288067d47ce6d5ca774a47b563bda9ade57df21ff6b3894ebee378"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/bucc_glitch.mp4",
+    "sha256": "8cf7ad8ac4e88381ed2b6f940fc02abad30bb7cfd2538fbaa851caee81e77bfb"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/dance.mp4",
+    "sha256": "4bd44ebe5dba6476652d11c05173287d86f8d700e8dc07478911336b9ea202fb"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/dance2.mp4",
+    "sha256": "967f7f2702a9f29a102bf292d19a4dbc183d17304a4df13e904b40a9a53b9b25"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/diavolo_close.mp4",
+    "sha256": "9456bd4ddd1c3a17a731b92737b6edcdc26cf58e4402dfb243bb9abf0a3dcbce"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/gb_together.mp4",
+    "sha256": "04f03a8d41dd06dcc108d21d573579e4769cbe97d22c26589029eae21a11f4bb"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/gif_money.mp4",
+    "sha256": "542cdc74351a16b7151d0c5122ad5e7c5792530ef995d111df91c6e03b549ec4"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/gif_nigerundayo.mp4",
+    "sha256": "f460cae0d04cbed71e60d58397c2c6fdb0803f009ee56827cd4285b8d31edb63"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/gif_popular.mp4",
+    "sha256": "51aca44835b6cf58f6952b06f51e22205b07cef47e73338a9e07dfa308ed3a42"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/gif_wholesome.mp4",
+    "sha256": "3e05f8d5d00128b711a4a5a7a944a39fd0397e75f3eb91edf1a822109884e1ed"
+   },
+   {
+    "path": "/mnt/d/$JJFAD/WORK/claude_pipeline_rebuild_2026-11-30/plans/bucciarati_dfstyle/public/video/giorno_glare.mp4",
+    "sha256": "751372ec91d579f340246714639200d794da3498f76aba75663e2491b9f7da3d"
+   }
+  ]
+ },
+ "checks": {
+  "entrances": [
+   "cut",
+   "cut",
+   "cut",
+   "zoom-blur",
+   "push",
+   "cut",
+   "zoom-blur",
+   "cut",
+   "cut",
+   "whip-pan",
+   "cut",
+   "cut",
+   "zoom-blur",
+   "cut",
+   "cut",
+   "whip-pan",
+   "zoom-blur",
+   "cut"
+  ]
+ }
+}
