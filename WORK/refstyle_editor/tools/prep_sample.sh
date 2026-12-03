@@ -31,7 +31,7 @@ SA="$ASSETS/packs/shonenaman-sfx-20261030/wav"
 CR="$ASSETS/packs/creator-sfx-20261026/wav"
 for f in "$SA/quick-air-whoosh-743010.wav" "$SA/stick-whoosh-352719.wav" "$SA/soft-impact-841274.wav" \
          "$SA/hard-impact-hit-482267.wav" "$SA/harsh-glitch-237607.wav" "$SA/idea-ding-407258.wav" \
-         "$SA/flip-page-188485.wav" "$SA/paper-slide-560352.wav" "$SA/drama-boom-802074.wav" \
+         "$SA/flip-page-188485.wav" "$SA/drama-boom-802074.wav" \
          "$SA/crowd-gasp-763875.wav" "$SA/tv-switch-83698.wav" \
          "$CR/cork-pop-202230.wav" "$CR/pop-up-notification-242502.wav" "$CR/cartoon-spring-boing-731262.wav" \
          "$CR/short-digital-glitch-458065.wav" "$CR/camera-shutter-170229-limit6db.wav" \

@@ -212,7 +212,8 @@ def sound(edit):
             add(o['start'] + 0.1, tilt_whoosh[n_tilt % 2], 0.55)
             n_tilt += 1
         elif k == 'quote':
-            add(o['start'] + 0.08, 'paper-slide-560352.wav', 0.55)
+            # No slide sound on the strip: "Paper Slide" removed by the creator, 2026-12-04 (its slow
+            # build put it under Oda's card before the strip appeared).
             add(o['highlightAt'], 'idea-ding-407258.wav', 0.3)
         elif k == 'sticker':
             add(o['start'] + 0.05, 'cartoon-spring-boing-731262.wav', 0.4)
@@ -220,7 +221,7 @@ def sound(edit):
             big = o['at'] == edit['shots'][-1]['start']
             add(o['at'], 'drama-boom-802074.wav' if big else 'hard-impact-hit-482267.wav', 0.75 if big else 0.55)
     for s in edit['shots']:
-        for i, t in enumerate(s.get('glitch', [])):
+        for t in s.get('glitch', []):
             add(t, 'short-digital-glitch-458065.wav', 0.45)
     busy = [t for t, _, _ in ev]
     for s in edit['shots']:

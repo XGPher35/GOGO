@@ -9,7 +9,7 @@ Caption font, colour and pop curve come from the local ShonenAman Toriyama recon
 references show.
 
 Each element is one file under `src/elements/` and one block of `edit.json` fields. They were built
-and checked in this order. "Sample" gives the time in `renders/sanji_quadruplets_refstyle_v1.mp4`.
+and checked in this order. "Sample" gives the time in `renders/sanji_quadruplets_refstyle_v2.mp4`.
 
 | # | Element | Seen in | File / edit.json | Sample |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ and checked in this order. "Sample" gives the time in `renders/sanji_quadruplets
 | E7 | **Source strip with highlighter.** A white text strip at the top, quoting the source verbatim, with a yellow sweep over the phrase as the voice reaches it. A grey source line underneath. | R2 6.5–9.3 | `QuoteStrip.tsx` · `overlays[type=quote]` | 16.57 Aoyama's line, highlight on "not" 19.95 |
 | E8 | **Reaction stickers.** Glyphs or small images that pop in one by one, then bob and wobble. | R1 19.75–20.8 ("? ? ?"), 9.25–10.5 & 18.5–19.5 (logo sticker) | `Sticker.tsx` · `overlays[type=sticker]` | 20.21 "? ? ?" on "believe" |
 | E9 | **Hit effects on words.** Zoom punch, 0.25 s shake, RGB-split glitch with shoved slices (~6 frames), 3–4-frame white flash under the captions. | R2 16.0–16.3 (split/slice), R1 8.25–9.0 (streak glitch) | `Fx.tsx` · `shots[].punches/shake/glitch`, `overlays[type=flash]` | punches on each count word · flash 9.95 · glitches 4.40, 14.53–15.16, 21.07 |
-| E10 | **Sound.** Voice untouched from 0 s, a quiet music bed with a fade-out, one SFX per visual hit (pop = card, whoosh = slide/rise, glitch = glitch, impact/boom = flash). Each SFX is shifted by its measured peak so the loud part lands on the frame. Final two-pass loudnorm. | house rule (SFX peak on the visual frame); refs not listened to | `SoundTrack.tsx`, `build.py:sound()`, `tools/finish.sh` · `audio` | whole video |
+| E10 | **Sound.** Voice untouched from 0 s, a quiet music bed with a fade-out, one SFX per visual hit (pop = card, whoosh = slide/rise, glitch = glitch, impact/boom = flash). The source strip has no slide sound: the creator removed "Paper Slide" on 2026-12-04. Each SFX is shifted by its measured peak so the loud part lands on the frame. Final two-pass loudnorm. | house rule (SFX peak on the visual frame); refs not listened to | `SoundTrack.tsx`, `build.py:sound()`, `tools/finish.sh` · `audio` | whole video |
 
 ## Not implemented yet
 - **Green-screen VFX overlays** (R1 20.8–21.4 fire/explosion over the panel, R1 22.0 debris particles):

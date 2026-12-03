@@ -1196,11 +1196,6 @@
     "gain": 0.55
    },
    {
-    "src": "audio/sfx/paper-slide-560352.wav",
-    "at": 15.778,
-    "gain": 0.55
-   },
-   {
     "src": "audio/sfx/short-swoosh-585257.wav",
     "at": 17.696,
     "gain": 0.55

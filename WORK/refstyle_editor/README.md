@@ -16,8 +16,8 @@ cd WORK/refstyle_editor
 python3 samples/sanji_quadruplets/build.py              # -> samples/sanji_quadruplets/edit.json
 ./node_modules/.bin/tsc --noEmit
 ./tools/render.sh samples/sanji_quadruplets/edit.json renders/sample_raw.mp4          # ~45 s
-./tools/finish.sh renders/sample_raw.mp4 renders/sanji_quadruplets_refstyle_v1.mp4    # loudnorm -14 LUFS
-./tools/sheet.sh renders/sanji_quadruplets_refstyle_v1.mp4 renders/sheet.png 3 11     # review sheet
+./tools/finish.sh renders/sample_raw.mp4 renders/sanji_quadruplets_refstyle_v2.mp4    # loudnorm -14 LUFS
+./tools/sheet.sh renders/sanji_quadruplets_refstyle_v2.mp4 renders/sheet.png 3 11     # review sheet
 ```
 Partial checks: `render.sh ... --frames=36-134` (a range) or `render.sh ... out.png --still=40`.
 Run renders one at a time: each one starts its own headless Chrome.
